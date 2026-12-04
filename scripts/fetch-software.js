@@ -10,7 +10,7 @@ const PER_PAGE = 25;
 const QUERIES_PER_RUN = 10;
 
 // Opsional: isi link afiliasi/rujukan di sini berdasarkan ID software atau nama (lowercase)
-// Contoh: "gh_123456": "https://link-afiliasi-kamu.example/software"
+// Contoh: "sw_123456": "https://link-afiliasi-kamu.example/software"
 const AFFILIATE_OVERRIDES = {
   // "seed_capcut_info": "https://s.shopee.co.id/..."
 };
@@ -70,7 +70,7 @@ const SEED_SOFTWARE = [
   {
     id: "seed_capcut_info",
     name: "CapCut — Katalog Panduan & Info Editor Video",
-    developer: "Bytedance / Penyedia Resmi",
+    developer: "ByteDance / Penyedia Resmi",
     category: "desain-video-audio",
     category_label: "02. Desain, Video & Audio",
     platforms: ["Android", "iOS", "Windows", "macOS", "Web"],
@@ -165,7 +165,7 @@ function resolveTargetUrl(id, title, fallbackUrl) {
 
 function buildRichSoftwareDescription(meta) {
   const rawDesc = cleanText(meta.raw_description || meta.description || "");
-  const devStr = meta.developer || "Pengembang Resmi";
+  const devStr = meta.developer || "Pengembang Tercatat";
   const catLabel = meta.category_label || meta.category || "08. Perangkat Lunak Lainnya";
   const topicStr = meta.topic_query || catLabel;
   const platStr = Array.isArray(meta.platforms) && meta.platforms.length > 0 ? meta.platforms.join(", ") : "Multi-Platform";
@@ -216,6 +216,17 @@ function loadExistingSoftware() {
   }
 
   return collected;
+}
+
+function sortSoftwareNewestFirst(items) {
+  return [...items].sort((a, b) => {
+    const timeA = Date.parse((a && (a.updated_at || a.added_at)) || 0) || 0;
+    const timeB = Date.parse((b && (b.updated_at || b.added_at)) || 0) || 0;
+    if (timeB !== timeA) return timeB - timeA;
+    const numA = Number(String((a && a.id) || "").replace(/\D+/g, "")) || 0;
+    const numB = Number(String((b && b.id) || "").replace(/\D+/g, "")) || 0;
+    return numB - numA;
+  });
 }
 
 function writeShards(allItems) {
@@ -296,7 +307,7 @@ async function fetchFromGitHubCatalog(qItem, pageNum) {
       .map((r) => {
         const id = `sw_${r.id}`;
         const name = cleanText(r.full_name || r.name);
-        const developer = cleanText((r.owner && r.owner.login) || "Pengembang Resmi");
+        const developer = cleanText((r.owner && r.owner.login) || "Pengembang Tercatat");
         const platforms = detectPlatforms(r);
         const license = detectLicense(r);
         const rawDesc = cleanText(r.description || "");
@@ -332,11 +343,17 @@ async function run() {
   const existing = loadExistingSoftware();
   const mapById = new Map();
 
-  for (const item of existing) {
+  existing.forEach((item, index) => {
     if (item && item.id && !mapById.has(String(item.id))) {
-      mapById.set(String(item.id), item);
+      const fallbackMs = Date.now() - ((existing.length - index) * 1000);
+      const fallbackIso = new Date(fallbackMs).toISOString();
+      mapById.set(String(item.id), {
+        added_at: item.added_at || fallbackIso,
+        updated_at: item.updated_at || item.added_at || fallbackIso,
+        ...item
+      });
     }
-  }
+  });
 
   const state = readJsonSafe(STATE_PATH, { cursor: 0, pages: {} });
   let cursor = typeof state.cursor === "number" ? state.cursor : 0;
@@ -354,8 +371,13 @@ async function run() {
     if (fetched.length > 0) {
       for (const sw of fetched) {
         const k = String(sw.id);
+        const nowIso = new Date().toISOString();
         if (!mapById.has(k)) {
-          mapById.set(k, sw);
+          mapById.set(k, {
+            ...sw,
+            added_at: nowIso,
+            updated_at: nowIso
+          });
           added++;
         } else {
           const prev = mapById.get(k);
@@ -367,7 +389,9 @@ async function run() {
             info_url: resolveTargetUrl(k, sw.name, prev.official_url || sw.info_url),
             raw_description: (sw.raw_description && sw.raw_description.length > (prev.raw_description || "").length)
               ? sw.raw_description
-              : prev.raw_description
+              : prev.raw_description,
+            added_at: prev.added_at || nowIso,
+            updated_at: nowIso
           };
           merged.description = buildRichSoftwareDescription(merged);
           mapById.set(k, merged);
@@ -386,18 +410,21 @@ async function run() {
   if (mapById.size === 0) {
     for (const seed of SEED_SOFTWARE) {
       const targetUrl = resolveTargetUrl(seed.id, seed.name, seed.official_url);
+      const nowIso = new Date().toISOString();
       const item = {
         ...seed,
         info_url: targetUrl,
-        description: buildRichSoftwareDescription(seed)
+        description: buildRichSoftwareDescription(seed),
+        added_at: nowIso,
+        updated_at: nowIso
       };
       mapById.set(item.id, item);
       added++;
     }
   }
 
-  const allSoftware = Array.from(mapById.values());
-  fs.writeFileSync(STATE_PATH, JSON.stringify({ cursor, pages }, null, 2) + "\n", "utf8");
+  const allSoftware = sortSoftwareNewestFirst(Array.from(mapById.values()));
+  fs.writeFileSync(STATE_PATH, JSON.stringify({ cursor, pages, last_run: new Date().toISOString() }, null, 2) + "\n", "utf8");
   const shards = writeShards(allSoftware);
 
   console.log(`Selesai. Total: ${allSoftware.length} software, Baru: ${added}, Diperbarui: ${updated}, Shards: ${shards.join(", ")}`);
