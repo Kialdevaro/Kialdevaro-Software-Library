@@ -1,18 +1,18 @@
 {
-  "cursor": 2,
+  "cursor": 12,
   "pages": {
     "produktivitas-catatan::note taking app": 4,
     "produktivitas-catatan::productivity tool desktop": 4,
-    "produktivitas-catatan::task manager open source": 3,
-    "desain-video-audio::video editor open source": 3,
-    "desain-video-audio::image editor tool": 3,
-    "desain-video-audio::audio synthesizer studio": 3,
-    "developer-ai-otomasi::ai assistant local": 3,
-    "developer-ai-otomasi::workflow automation tool": 3,
-    "developer-ai-otomasi::developer cli utility": 3,
-    "android-mobile-utility::android utility tool": 3,
-    "android-mobile-utility::terminal utility tool": 3,
-    "android-mobile-utility::file manager tool": 3,
+    "produktivitas-catatan::task manager open source": 4,
+    "desain-video-audio::video editor open source": 4,
+    "desain-video-audio::image editor tool": 4,
+    "desain-video-audio::audio synthesizer studio": 4,
+    "developer-ai-otomasi::ai assistant local": 4,
+    "developer-ai-otomasi::workflow automation tool": 4,
+    "developer-ai-otomasi::developer cli utility": 4,
+    "android-mobile-utility::android utility tool": 4,
+    "android-mobile-utility::terminal utility tool": 4,
+    "android-mobile-utility::file manager tool": 4,
     "game-overlay-media::game launcher open source": 3,
     "game-overlay-media::screen recorder tool": 3,
     "game-overlay-media::media player desktop": 3,
@@ -26,5 +26,5 @@
     "software-lainnya::open source software": 3,
     "software-lainnya::desktop application": 3
   },
-  "last_run": "2026-12-05T02:10:48.920Z"
+  "last_run": "2026-12-05T12:49:03.693Z"
 }
