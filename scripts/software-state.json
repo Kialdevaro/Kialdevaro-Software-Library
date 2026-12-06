@@ -1,14 +1,14 @@
 {
-  "cursor": 22,
+  "cursor": 8,
   "pages": {
-    "produktivitas-catatan::note taking app": 4,
-    "produktivitas-catatan::productivity tool desktop": 4,
-    "produktivitas-catatan::task manager open source": 4,
-    "desain-video-audio::video editor open source": 4,
-    "desain-video-audio::image editor tool": 4,
-    "desain-video-audio::audio synthesizer studio": 4,
-    "developer-ai-otomasi::ai assistant local": 4,
-    "developer-ai-otomasi::workflow automation tool": 4,
+    "produktivitas-catatan::note taking app": 5,
+    "produktivitas-catatan::productivity tool desktop": 5,
+    "produktivitas-catatan::task manager open source": 5,
+    "desain-video-audio::video editor open source": 5,
+    "desain-video-audio::image editor tool": 5,
+    "desain-video-audio::audio synthesizer studio": 5,
+    "developer-ai-otomasi::ai assistant local": 5,
+    "developer-ai-otomasi::workflow automation tool": 5,
     "developer-ai-otomasi::developer cli utility": 4,
     "android-mobile-utility::android utility tool": 4,
     "android-mobile-utility::terminal utility tool": 4,
@@ -23,8 +23,8 @@
     "web-browser-ekstensi::browser extension tool": 4,
     "web-browser-ekstensi::static site generator": 4,
     "software-lainnya::cross platform utility": 4,
-    "software-lainnya::open source software": 3,
-    "software-lainnya::desktop application": 3
+    "software-lainnya::open source software": 4,
+    "software-lainnya::desktop application": 4
   },
-  "last_run": "2026-12-05T22:33:35.436Z"
+  "last_run": "2026-12-06T04:58:39.163Z"
 }
