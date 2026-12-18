@@ -1,0 +1,109 @@
+[
+  {
+    "added_at": "2026-12-04T04:55:06.816Z",
+    "updated_at": "2026-12-04T04:55:06.816Z",
+    "id": "sw_1373848579",
+    "name": "1nc0gn30/audiocipher-stego-engine",
+    "developer": "1nc0gn30",
+    "category": "desain-video-audio",
+    "category_label": "02. Desain, Video & Audio",
+    "platforms": [
+      "Web"
+    ],
+    "license": "Open Source",
+    "language": "Python",
+    "stars": 0,
+    "topic_query": "audio synthesizer studio",
+    "thumbnail": "https://avatars.githubusercontent.com/u/131911486?v=4",
+    "info_url": "https://github.com/1nc0gn30/audiocipher-stego-engine",
+    "official_url": "https://github.com/1nc0gn30/audiocipher-stego-engine",
+    "raw_description": "Acoustic Keyed Cipher, WAV PCM LSB Steganographer, Morse Synthesizer, and Studio (design influenced by Material 3)",
+    "description": "Perangkat lunak \"1nc0gn30/audiocipher-stego-engine\" dikembangkan oleh 1nc0gn30 dan ditempatkan pada kategori 02. Desain, Video & Audio berdasarkan topik penelusuran \"audio synthesizer studio\".\n\nRingkasan fungsi dan catatan katalog: Acoustic Keyed Cipher, WAV PCM LSB Steganographer, Morse Synthesizer, and Studio (design influenced by Material 3)\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Web; lisensi: Open Source). Bahasa pemrograman utama tercatat Python. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-04T04:55:06.815Z",
+    "updated_at": "2026-12-04T04:55:06.815Z",
+    "id": "sw_1477583832",
+    "name": "isn-123/Audio-upload",
+    "developer": "isn-123",
+    "category": "desain-video-audio",
+    "category_label": "02. Desain, Video & Audio",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "Open Source",
+    "language": "Python",
+    "stars": 0,
+    "topic_query": "audio synthesizer studio",
+    "thumbnail": "https://avatars.githubusercontent.com/u/265807003?v=4",
+    "info_url": "https://github.com/isn-123/Audio-upload",
+    "official_url": "https://github.com/isn-123/Audio-upload",
+    "raw_description": "Audio-only automated novel audiobook synthesizer, studio masterer, and Hugging Face / Telegram uploader",
+    "description": "Perangkat lunak \"isn-123/Audio-upload\" dikembangkan oleh isn-123 dan ditempatkan pada kategori 02. Desain, Video & Audio berdasarkan topik penelusuran \"audio synthesizer studio\".\n\nRingkasan fungsi dan catatan katalog: Audio-only automated novel audiobook synthesizer, studio masterer, and Hugging Face / Telegram uploader\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Open Source). Bahasa pemrograman utama tercatat Python. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-04T04:54:59.190Z",
+    "updated_at": "2026-12-04T04:54:59.190Z",
+    "id": "sw_1335518634",
+    "name": "openamer/openamer",
+    "developer": "openamer",
+    "category": "produktivitas-catatan",
+    "category_label": "01. Produktivitas & Catatan",
+    "platforms": [
+      "Windows"
+    ],
+    "license": "Apache License 2.0",
+    "language": "Python",
+    "stars": 10,
+    "topic_query": "productivity tool desktop",
+    "thumbnail": "https://avatars.githubusercontent.com/u/317428794?v=4",
+    "info_url": "https://openamer.com/",
+    "official_url": "https://openamer.com/",
+    "raw_description": "Open-source self-improving AI agent for Windows: 5 native in-process ASI tools, one heartbeat over 10 subsystems (replaces ~84 cron jobs), and an A2A Global Mesh where every instance talks to every other instance. Apache-2.0, runs local.",
+    "description": "Perangkat lunak \"openamer/openamer\" dikembangkan oleh openamer dan ditempatkan pada kategori 01. Produktivitas & Catatan berdasarkan topik penelusuran \"productivity tool desktop\".\n\nRingkasan fungsi dan catatan katalog: Open-source self-improving AI agent for Windows: 5 native in-process ASI tools, one heartbeat over 10 subsystems (replaces ~84 cron jobs), and an A2A Global Mesh where every instance talks to every other instance. Apache-2.0, runs local.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows; lisensi: Apache License 2.0). Bahasa pemrograman utama tercatat Python. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-04T01:00:01.419Z",
+    "updated_at": "2026-12-04T01:00:01.419Z",
+    "id": "sw_1441934743",
+    "name": "Lucas-blip-png/dkb-pc-recomp",
+    "developer": "Lucas-blip-png",
+    "category": "android-mobile-utility",
+    "category_label": "04. Aplikasi Mobile & Utilitas",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "Web"
+    ],
+    "license": "GNU General Public License v3.0",
+    "language": "C",
+    "stars": 1579,
+    "topic_query": "file manager tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/177052392?v=4",
+    "info_url": "https://ko-fi.com/lucasblippng",
+    "official_url": "https://ko-fi.com/lucasblippng",
+    "raw_description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.5.7 out; next, 0.6.0: handhelds (Steam Deck, ROG Ally, Legion Go, MSI Claw), a mod manager with Switch-format mods and code patches, and debugging tools. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
+    "description": "Perangkat lunak \"Lucas-blip-png/dkb-pc-recomp\" dikembangkan oleh Lucas-blip-png dan ditempatkan pada kategori 04. Aplikasi Mobile & Utilitas berdasarkan topik penelusuran \"file manager tool\".\n\nRingkasan fungsi dan catatan katalog: Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.5.7 out; next, 0.6.0: handhelds (Steam Deck, ROG Ally, Legion Go, MSI Claw), a mod manager with Switch-format mods and code patches, and debugging tools. Requirements: docs/requirements.md. Roadmap: #10. No game files included.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows, Linux, Web; lisensi: GNU General Public License v3.0). Bahasa pemrograman utama tercatat C. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-04T00:56:48.361Z",
+    "updated_at": "2026-12-04T00:56:48.361Z",
+    "id": "sw_1167433476",
+    "name": "bureaucatorg/bureaucat",
+    "developer": "bureaucatorg",
+    "category": "produktivitas-catatan",
+    "category_label": "01. Produktivitas & Catatan",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "GNU Affero General Public License v3.0",
+    "language": "Go",
+    "stars": 95,
+    "topic_query": "task manager open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/264126963?v=4",
+    "info_url": "https://www.bureaucat.org",
+    "official_url": "https://www.bureaucat.org",
+    "raw_description": "An open-source, self-hosted task manager that ships as a single binary. Run it on a laptop, a server or a fully air-gapped network. Kanban boards, approval workflows, a tamper-evident audit log, an AI assistant and an MCP server, all free under AGPL-3.0. A lightweight alternative to Jira and Plane",
+    "description": "Perangkat lunak \"bureaucatorg/bureaucat\" dikembangkan oleh bureaucatorg dan ditempatkan pada kategori 01. Produktivitas & Catatan berdasarkan topik penelusuran \"task manager open source\".\n\nRingkasan fungsi dan catatan katalog: An open-source, self-hosted task manager that ships as a single binary. Run it on a laptop, a server or a fully air-gapped network. Kanban boards, approval workflows, a tamper-evident audit log, an AI assistant and an MCP server, all free under AGPL-3.0. A lightweight alternative to Jira and Plane\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: GNU Affero General Public License v3.0). Bahasa pemrograman utama tercatat Go. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  }
+]
