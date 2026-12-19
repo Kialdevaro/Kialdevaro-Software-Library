@@ -1,5 +1,90 @@
 [
   {
+    "added_at": "2026-12-07T01:38:41.321Z",
+    "updated_at": "2026-12-07T01:38:41.321Z",
+    "id": "sw_1398726010",
+    "name": "Krivoblotsky/somehow-i-manage",
+    "developer": "Krivoblotsky",
+    "category": "produktivitas-catatan",
+    "category_label": "01. Produktivitas & Catatan",
+    "platforms": [
+      "Web"
+    ],
+    "license": "MIT License",
+    "language": "TypeScript",
+    "stars": 1,
+    "topic_query": "task manager open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/1411778?v=4",
+    "info_url": "https://somehowimanage.app",
+    "official_url": "https://somehowimanage.app",
+    "raw_description": "People-first task manager for managers: your team on one map, 1:1 agendas that build themselves, and an MCP server so AI assistants work with your people as you. Free, offline-first, open source.",
+    "description": "Perangkat lunak \"Krivoblotsky/somehow-i-manage\" dikembangkan oleh Krivoblotsky dan ditempatkan pada kategori 01. Produktivitas & Catatan berdasarkan topik penelusuran \"task manager open source\".\n\nRingkasan fungsi dan catatan katalog: People-first task manager for managers: your team on one map, 1:1 agendas that build themselves, and an MCP server so AI assistants work with your people as you. Free, offline-first, open source.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Web; lisensi: MIT License). Bahasa pemrograman utama tercatat TypeScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T01:38:41.321Z",
+    "updated_at": "2026-12-07T01:38:41.321Z",
+    "id": "sw_1261010471",
+    "name": "kumarsatyam5868-del/studyvoice",
+    "developer": "kumarsatyam5868-del",
+    "category": "produktivitas-catatan",
+    "category_label": "01. Produktivitas & Catatan",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "Open Source",
+    "language": "JavaScript",
+    "stars": 1,
+    "topic_query": "task manager open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/257331902?v=4",
+    "info_url": "https://github.com/kumarsatyam5868-del/studyvoice",
+    "official_url": "https://github.com/kumarsatyam5868-del/studyvoice",
+    "raw_description": "A minimalist, voice-powered task and note manager built for students. 100% offline, privacy-first, and hands-free. Built for the Open Source Hackathon.",
+    "description": "Perangkat lunak \"kumarsatyam5868-del/studyvoice\" dikembangkan oleh kumarsatyam5868-del dan ditempatkan pada kategori 01. Produktivitas & Catatan berdasarkan topik penelusuran \"task manager open source\".\n\nRingkasan fungsi dan catatan katalog: A minimalist, voice-powered task and note manager built for students. 100% offline, privacy-first, and hands-free. Built for the Open Source Hackathon.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Open Source). Bahasa pemrograman utama tercatat JavaScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T01:38:41.321Z",
+    "updated_at": "2026-12-07T01:38:41.321Z",
+    "id": "sw_1020774664",
+    "name": "dzhamshuttt/WinTop",
+    "developer": "dzhamshuttt",
+    "category": "produktivitas-catatan",
+    "category_label": "01. Produktivitas & Catatan",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "Apache License 2.0",
+    "language": "Python",
+    "stars": 1,
+    "topic_query": "task manager open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/210896410?v=4",
+    "info_url": "https://github.com/dzhamshuttt/WinTop",
+    "official_url": "https://github.com/dzhamshuttt/WinTop",
+    "raw_description": "this is an open source program written in python, more precisely it is a custom task manager like process hacker and htop",
+    "description": "Perangkat lunak \"dzhamshuttt/WinTop\" dikembangkan oleh dzhamshuttt dan ditempatkan pada kategori 01. Produktivitas & Catatan berdasarkan topik penelusuran \"task manager open source\".\n\nRingkasan fungsi dan catatan katalog: this is an open source program written in python, more precisely it is a custom task manager like process hacker and htop\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Apache License 2.0). Bahasa pemrograman utama tercatat Python. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T01:38:39.501Z",
+    "updated_at": "2026-12-07T01:38:39.501Z",
+    "id": "sw_1295193783",
+    "name": "kharchangai/Mocu",
+    "developer": "kharchangai",
+    "category": "produktivitas-catatan",
+    "category_label": "01. Produktivitas & Catatan",
+    "platforms": [
+      "Windows",
+      "Web"
+    ],
+    "license": "Apache License 2.0",
+    "language": "TypeScript",
+    "stars": 3,
+    "topic_query": "productivity tool desktop",
+    "thumbnail": "https://avatars.githubusercontent.com/u/294481118?v=4",
+    "info_url": "https://kharchangai.github.io/Mocu/",
+    "official_url": "https://kharchangai.github.io/Mocu/",
+    "raw_description": "Open-source desktop AI workspace for personal AI agents: tools, skills, project memory, and workflow automation. Windows, local-first, bring your own keys.",
+    "description": "Perangkat lunak \"kharchangai/Mocu\" dikembangkan oleh kharchangai dan ditempatkan pada kategori 01. Produktivitas & Catatan berdasarkan topik penelusuran \"productivity tool desktop\".\n\nRingkasan fungsi dan catatan katalog: Open-source desktop AI workspace for personal AI agents: tools, skills, project memory, and workflow automation. Windows, local-first, bring your own keys.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows, Web; lisensi: Apache License 2.0). Bahasa pemrograman utama tercatat TypeScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
     "added_at": "2026-12-07T01:38:37.526Z",
     "updated_at": "2026-12-07T01:38:37.526Z",
     "id": "sw_60384384",
