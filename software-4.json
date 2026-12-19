@@ -2,6 +2,48 @@
   {
     "added_at": "2026-12-07T01:38:41.321Z",
     "updated_at": "2026-12-07T01:38:41.321Z",
+    "id": "sw_1466982875",
+    "name": "ruaavell/Rapid-Download-Manager-Linux",
+    "developer": "ruaavell",
+    "category": "produktivitas-catatan",
+    "category_label": "01. Produktivitas & Catatan",
+    "platforms": [
+      "Linux"
+    ],
+    "license": "Open Source",
+    "language": "Rust",
+    "stars": 1,
+    "topic_query": "task manager open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/150711885?v=4",
+    "info_url": "https://github.com/ruaavell/Rapid-Download-Manager-Linux",
+    "official_url": "https://github.com/ruaavell/Rapid-Download-Manager-Linux",
+    "raw_description": "RDM (Rapid Download Manager) is an open-source, Linux-native download manager written in Rust. Designed to provide a modern download management experience, RDM combines a high-performance Rust download engine with a lightweight desktop interface and persistent task management.",
+    "description": "Perangkat lunak \"ruaavell/Rapid-Download-Manager-Linux\" dikembangkan oleh ruaavell dan ditempatkan pada kategori 01. Produktivitas & Catatan berdasarkan topik penelusuran \"task manager open source\".\n\nRingkasan fungsi dan catatan katalog: RDM (Rapid Download Manager) is an open-source, Linux-native download manager written in Rust. Designed to provide a modern download management experience, RDM combines a high-performance Rust download engine with a lightweight desktop interface and persistent task management.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Linux; lisensi: Open Source). Bahasa pemrograman utama tercatat Rust. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T01:38:41.321Z",
+    "updated_at": "2026-12-07T01:38:41.321Z",
+    "id": "sw_1457574691",
+    "name": "shalev396/ToDoList",
+    "developer": "shalev396",
+    "category": "produktivitas-catatan",
+    "category_label": "01. Produktivitas & Catatan",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "MIT License",
+    "language": "TypeScript",
+    "stars": 1,
+    "topic_query": "task manager open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/60286095?v=4",
+    "info_url": "https://github.com/shalev396/ToDoList",
+    "official_url": "https://github.com/shalev396/ToDoList",
+    "raw_description": "Open-source SaaS task manager that brings tasks from Jira, ClickUp, Trello, Linear, and other tools into one to-do list. Multi-tenant, built on AWS, with two-way integration sync.",
+    "description": "Perangkat lunak \"shalev396/ToDoList\" dikembangkan oleh shalev396 dan ditempatkan pada kategori 01. Produktivitas & Catatan berdasarkan topik penelusuran \"task manager open source\".\n\nRingkasan fungsi dan catatan katalog: Open-source SaaS task manager that brings tasks from Jira, ClickUp, Trello, Linear, and other tools into one to-do list. Multi-tenant, built on AWS, with two-way integration sync.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: MIT License). Bahasa pemrograman utama tercatat TypeScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T01:38:41.321Z",
+    "updated_at": "2026-12-07T01:38:41.321Z",
     "id": "sw_1398726010",
     "name": "Krivoblotsky/somehow-i-manage",
     "developer": "Krivoblotsky",
