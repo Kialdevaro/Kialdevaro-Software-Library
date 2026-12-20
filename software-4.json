@@ -2,6 +2,91 @@
   {
     "added_at": "2026-12-07T01:38:42.963Z",
     "updated_at": "2026-12-07T01:38:42.963Z",
+    "id": "sw_1395535387",
+    "name": "OnkelTheorie/schneidi",
+    "developer": "OnkelTheorie",
+    "category": "desain-video-audio",
+    "category_label": "02. Desain, Video & Audio",
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "license": "GNU Affero General Public License v3.0",
+    "language": "C++",
+    "stars": 11,
+    "topic_query": "video editor open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/324913804?v=4",
+    "info_url": "https://github.com/OnkelTheorie/schneidi/releases/latest",
+    "official_url": "https://github.com/OnkelTheorie/schneidi/releases/latest",
+    "raw_description": "Fast, light open-source video editor you can edit with an AI – chat in the app (Claude, OpenAI-compatible, Ollama), MCP server and CLI, offline subtitles. Linux AppImage/.deb.",
+    "description": "Perangkat lunak \"OnkelTheorie/schneidi\" dikembangkan oleh OnkelTheorie dan ditempatkan pada kategori 02. Desain, Video & Audio berdasarkan topik penelusuran \"video editor open source\".\n\nRingkasan fungsi dan catatan katalog: Fast, light open-source video editor you can edit with an AI – chat in the app (Claude, OpenAI-compatible, Ollama), MCP server and CLI, offline subtitles. Linux AppImage/.deb.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows, Linux; lisensi: GNU Affero General Public License v3.0). Bahasa pemrograman utama tercatat C++. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T01:38:42.963Z",
+    "updated_at": "2026-12-07T01:38:42.963Z",
+    "id": "sw_1343321358",
+    "name": "CrackOverlord/CapCut-Studio-Toolkit",
+    "developer": "CrackOverlord",
+    "category": "desain-video-audio",
+    "category_label": "02. Desain, Video & Audio",
+    "platforms": [
+      "Windows"
+    ],
+    "license": "Open Source",
+    "language": "",
+    "stars": 12,
+    "topic_query": "video editor open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/320049497?v=4",
+    "info_url": "https://github.com/CrackOverlord/CapCut-Studio-Toolkit",
+    "official_url": "https://github.com/CrackOverlord/CapCut-Studio-Toolkit",
+    "raw_description": "🎬 CapCut Studio Toolkit — desktop workflow companion for video editors. Project organizer, preset manager, media library, and performance tools. Open source, standalone utility for Windows.",
+    "description": "Perangkat lunak \"CrackOverlord/CapCut-Studio-Toolkit\" dikembangkan oleh CrackOverlord dan ditempatkan pada kategori 02. Desain, Video & Audio berdasarkan topik penelusuran \"video editor open source\".\n\nRingkasan fungsi dan catatan katalog: 🎬 CapCut Studio Toolkit — desktop workflow companion for video editors. Project organizer, preset manager, media library, and performance tools. Open source, standalone utility for Windows.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows; lisensi: Open Source). Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T01:38:42.963Z",
+    "updated_at": "2026-12-07T01:38:42.963Z",
+    "id": "sw_1313600421",
+    "name": "codeaashu/Rescript",
+    "developer": "codeaashu",
+    "category": "desain-video-audio",
+    "category_label": "02. Desain, Video & Audio",
+    "platforms": [
+      "Web"
+    ],
+    "license": "MIT License",
+    "language": "TypeScript",
+    "stars": 11,
+    "topic_query": "video editor open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/130897584?v=4",
+    "info_url": "https://rescript.aashuu.tech",
+    "official_url": "https://rescript.aashuu.tech",
+    "raw_description": "🎬 Open source, transcript-based video editor that lives in the browser.",
+    "description": "Perangkat lunak \"codeaashu/Rescript\" dikembangkan oleh codeaashu dan ditempatkan pada kategori 02. Desain, Video & Audio berdasarkan topik penelusuran \"video editor open source\".\n\nRingkasan fungsi dan catatan katalog: 🎬 Open source, transcript-based video editor that lives in the browser.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Web; lisensi: MIT License). Bahasa pemrograman utama tercatat TypeScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T01:38:42.963Z",
+    "updated_at": "2026-12-07T01:38:42.963Z",
+    "id": "sw_1307948226",
+    "name": "ThinkingInTeraflops/ComfyBlanket-releases",
+    "developer": "ThinkingInTeraflops",
+    "category": "desain-video-audio",
+    "category_label": "02. Desain, Video & Audio",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "Open Source",
+    "language": "",
+    "stars": 11,
+    "topic_query": "video editor open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/31868849?v=4",
+    "info_url": "https://github.com/ThinkingInTeraflops/ComfyBlanket-releases",
+    "official_url": "https://github.com/ThinkingInTeraflops/ComfyBlanket-releases",
+    "raw_description": "ComfyBlanket — a cozy, no-nodes ComfyUI frontend with on-device MLX generation and a video editor, for Apple Silicon Macs. Free download; source is not open.",
+    "description": "Perangkat lunak \"ThinkingInTeraflops/ComfyBlanket-releases\" dikembangkan oleh ThinkingInTeraflops dan ditempatkan pada kategori 02. Desain, Video & Audio berdasarkan topik penelusuran \"video editor open source\".\n\nRingkasan fungsi dan catatan katalog: ComfyBlanket — a cozy, no-nodes ComfyUI frontend with on-device MLX generation and a video editor, for Apple Silicon Macs. Free download; source is not open.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Open Source). Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T01:38:42.963Z",
+    "updated_at": "2026-12-07T01:38:42.963Z",
     "id": "sw_731253557",
     "name": "mukuldeep/OSSAVE",
     "developer": "mukuldeep",
