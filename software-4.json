@@ -1,5 +1,26 @@
 [
   {
+    "added_at": "2026-12-07T01:38:42.963Z",
+    "updated_at": "2026-12-07T01:38:42.963Z",
+    "id": "sw_731253557",
+    "name": "mukuldeep/OSSAVE",
+    "developer": "mukuldeep",
+    "category": "desain-video-audio",
+    "category_label": "02. Desain, Video & Audio",
+    "platforms": [
+      "Android"
+    ],
+    "license": "GNU General Public License v3.0",
+    "language": "Java",
+    "stars": 11,
+    "topic_query": "video editor open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/29673767?v=4",
+    "info_url": "https://github.com/mukuldeep/OSSAVE",
+    "official_url": "https://github.com/mukuldeep/OSSAVE",
+    "raw_description": "Open Source Simple Android Video Editor",
+    "description": "Perangkat lunak \"mukuldeep/OSSAVE\" dikembangkan oleh mukuldeep dan ditempatkan pada kategori 02. Desain, Video & Audio berdasarkan topik penelusuran \"video editor open source\".\n\nRingkasan fungsi dan catatan katalog: Open Source Simple Android Video Editor\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Android; lisensi: GNU General Public License v3.0). Bahasa pemrograman utama tercatat Java. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
     "added_at": "2026-12-07T01:38:41.321Z",
     "updated_at": "2026-12-07T01:38:41.321Z",
     "id": "sw_1466982875",
