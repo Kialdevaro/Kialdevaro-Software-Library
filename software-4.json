@@ -1,5 +1,89 @@
 [
   {
+    "added_at": "2026-12-07T14:29:31.681Z",
+    "updated_at": "2026-12-07T14:29:31.681Z",
+    "id": "sw_1063671142",
+    "name": "rembertdesigns/AI-Agent-Platforms-Automation-Tools",
+    "developer": "rembertdesigns",
+    "category": "developer-ai-otomasi",
+    "category_label": "03. Developer, AI & Otomasi",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "MIT License",
+    "language": "",
+    "stars": 27,
+    "topic_query": "workflow automation tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/105387636?v=4",
+    "info_url": "https://github.com/rembertdesigns/AI-Agent-Platforms-Automation-Tools",
+    "official_url": "https://github.com/rembertdesigns/AI-Agent-Platforms-Automation-Tools",
+    "raw_description": "Comprehensive, community-curated directory of autonomous AI agents, frameworks, platforms, and automation tools for developers and enterprises. Explore the latest in multi-agent collaboration, coding automation, workflow orchestration, and domain-specific AI assistants.",
+    "description": "Perangkat lunak \"rembertdesigns/AI-Agent-Platforms-Automation-Tools\" dikembangkan oleh rembertdesigns dan ditempatkan pada kategori 03. Developer, AI & Otomasi berdasarkan topik penelusuran \"workflow automation tool\".\n\nRingkasan fungsi dan catatan katalog: Comprehensive, community-curated directory of autonomous AI agents, frameworks, platforms, and automation tools for developers and enterprises. Explore the latest in multi-agent collaboration, coding automation, workflow orchestration, and domain-specific AI assistants.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: MIT License). Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:31.681Z",
+    "updated_at": "2026-12-07T14:29:31.681Z",
+    "id": "sw_1050672780",
+    "name": "probelabs/visor",
+    "developer": "probelabs",
+    "category": "developer-ai-otomasi",
+    "category_label": "03. Developer, AI & Otomasi",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "MIT License",
+    "language": "TypeScript",
+    "stars": 28,
+    "topic_query": "workflow automation tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/226675185?v=4",
+    "info_url": "https://probelabs.com/visor",
+    "official_url": "https://probelabs.com/visor",
+    "raw_description": "Visor — AI workflow engine for code review, assistants, and automation. Orchestrates checks, MCP tools, and AI providers with YAML-driven pipelines. Runs as GitHub Action, CLI, Slack bot, or HTTP API.",
+    "description": "Perangkat lunak \"probelabs/visor\" dikembangkan oleh probelabs dan ditempatkan pada kategori 03. Developer, AI & Otomasi berdasarkan topik penelusuran \"workflow automation tool\".\n\nRingkasan fungsi dan catatan katalog: Visor — AI workflow engine for code review, assistants, and automation. Orchestrates checks, MCP tools, and AI providers with YAML-driven pipelines. Runs as GitHub Action, CLI, Slack bot, or HTTP API.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: MIT License). Bahasa pemrograman utama tercatat TypeScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:31.681Z",
+    "updated_at": "2026-12-07T14:29:31.681Z",
+    "id": "sw_894657429",
+    "name": "1hehaq/oty",
+    "developer": "1hehaq",
+    "category": "developer-ai-otomasi",
+    "category_label": "03. Developer, AI & Otomasi",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "BSD 3-Clause \"New\" or \"Revised\" License",
+    "language": "Python",
+    "stars": 28,
+    "topic_query": "workflow automation tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/162917546?v=4",
+    "info_url": "https://reconhawk.pages.dev",
+    "official_url": "https://reconhawk.pages.dev",
+    "raw_description": "Oty is a fast, customizable, CLI tool designed to streamline your Bug Bounty and Pentesting workflows. Powered by a simple yet flexible YAML based DSL, Oty allows you to integrate your tools into it",
+    "description": "Perangkat lunak \"1hehaq/oty\" dikembangkan oleh 1hehaq dan ditempatkan pada kategori 03. Developer, AI & Otomasi berdasarkan topik penelusuran \"workflow automation tool\".\n\nRingkasan fungsi dan catatan katalog: Oty is a fast, customizable, CLI tool designed to streamline your Bug Bounty and Pentesting workflows. Powered by a simple yet flexible YAML based DSL, Oty allows you to integrate your tools into it\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: BSD 3-Clause \"New\" or \"Revised\" License). Bahasa pemrograman utama tercatat Python. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:31.681Z",
+    "updated_at": "2026-12-07T14:29:31.681Z",
+    "id": "sw_868776692",
+    "name": "anayatkhan1/Fuzora",
+    "developer": "anayatkhan1",
+    "category": "developer-ai-otomasi",
+    "category_label": "03. Developer, AI & Otomasi",
+    "platforms": [
+      "Web"
+    ],
+    "license": "Open Source",
+    "language": "TypeScript",
+    "stars": 27,
+    "topic_query": "workflow automation tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/73161735?v=4",
+    "info_url": "https://fuzora.xyz",
+    "official_url": "https://fuzora.xyz",
+    "raw_description": "Fuzora is a powerful SaaS automation builder that helps you streamline your workflow by connecting your favorite tools and automating tasks with ease.",
+    "description": "Perangkat lunak \"anayatkhan1/Fuzora\" dikembangkan oleh anayatkhan1 dan ditempatkan pada kategori 03. Developer, AI & Otomasi berdasarkan topik penelusuran \"workflow automation tool\".\n\nRingkasan fungsi dan catatan katalog: Fuzora is a powerful SaaS automation builder that helps you streamline your workflow by connecting your favorite tools and automating tasks with ease.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Web; lisensi: Open Source). Bahasa pemrograman utama tercatat TypeScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
     "added_at": "2026-12-05T12:48:49.057Z",
     "updated_at": "2026-12-07T14:29:29.824Z",
     "id": "sw_1462273561",
