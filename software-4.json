@@ -1,5 +1,47 @@
 [
   {
+    "added_at": "2026-12-07T14:29:29.824Z",
+    "updated_at": "2026-12-07T14:29:29.824Z",
+    "id": "sw_1240183493",
+    "name": "saeedkolivand/ai-job-hunter-app",
+    "developer": "saeedkolivand",
+    "category": "developer-ai-otomasi",
+    "category_label": "03. Developer, AI & Otomasi",
+    "platforms": [
+      "Web"
+    ],
+    "license": "Apache License 2.0",
+    "language": "Rust",
+    "stars": 67,
+    "topic_query": "ai assistant local",
+    "thumbnail": "https://avatars.githubusercontent.com/u/51081940?v=4",
+    "info_url": "https://aijobhunter.app",
+    "official_url": "https://aijobhunter.app",
+    "raw_description": "Local-first AI desktop assistant that scrapes job boards, matches roles to your resume, and auto-generates resumes & cover letters. Offline with Ollama, BYO API key, or route it through an AI CLI agent (Claude Code, Codex, Gemini CLI).",
+    "description": "Perangkat lunak \"saeedkolivand/ai-job-hunter-app\" dikembangkan oleh saeedkolivand dan ditempatkan pada kategori 03. Developer, AI & Otomasi berdasarkan topik penelusuran \"ai assistant local\".\n\nRingkasan fungsi dan catatan katalog: Local-first AI desktop assistant that scrapes job boards, matches roles to your resume, and auto-generates resumes & cover letters. Offline with Ollama, BYO API key, or route it through an AI CLI agent (Claude Code, Codex, Gemini CLI).\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Web; lisensi: Apache License 2.0). Bahasa pemrograman utama tercatat Rust. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-06T04:58:35.147Z",
+    "updated_at": "2026-12-07T14:29:27.956Z",
+    "id": "sw_1472103637",
+    "name": "Nugroho2570/kilohearts-slice-eq",
+    "developer": "Nugroho2570",
+    "category": "desain-video-audio",
+    "category_label": "02. Desain, Video & Audio",
+    "platforms": [
+      "Windows"
+    ],
+    "license": "Open Source",
+    "language": "",
+    "stars": 0,
+    "topic_query": "audio synthesizer studio",
+    "thumbnail": "https://avatars.githubusercontent.com/u/359908777?v=4",
+    "info_url": "https://nugroho2570.github.io/kilohearts-slice-eq/",
+    "official_url": "https://nugroho2570.github.io/kilohearts-slice-eq/",
+    "raw_description": "Kilohearts Slice Eq: modular multiband EQ plugin for Windows 10/11, with slice-based band splitting, unlimited EQ points, per-slice gain and pan, and snap-to-zero crossing for sound design and studio mixing.",
+    "description": "Perangkat lunak \"Nugroho2570/kilohearts-slice-eq\" dikembangkan oleh Nugroho2570 dan ditempatkan pada kategori 02. Desain, Video & Audio berdasarkan topik penelusuran \"audio synthesizer studio\".\n\nRingkasan fungsi dan catatan katalog: Kilohearts Slice Eq: modular multiband EQ plugin for Windows 10/11, with slice-based band splitting, unlimited EQ points, per-slice gain and pan, and snap-to-zero crossing for sound design and studio mixing.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows; lisensi: Open Source). Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
     "added_at": "2026-12-07T01:38:42.963Z",
     "updated_at": "2026-12-07T01:38:42.963Z",
     "id": "sw_1395535387",
@@ -445,27 +487,6 @@
     "official_url": "https://github.com/1nc0gn30/audiocipher-stego-engine",
     "raw_description": "Acoustic Keyed Cipher, WAV PCM LSB Steganographer, Morse Synthesizer, and Studio (design influenced by Material 3)",
     "description": "Perangkat lunak \"1nc0gn30/audiocipher-stego-engine\" dikembangkan oleh 1nc0gn30 dan ditempatkan pada kategori 02. Desain, Video & Audio berdasarkan topik penelusuran \"audio synthesizer studio\".\n\nRingkasan fungsi dan catatan katalog: Acoustic Keyed Cipher, WAV PCM LSB Steganographer, Morse Synthesizer, and Studio (design influenced by Material 3)\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Web; lisensi: Open Source). Bahasa pemrograman utama tercatat Python. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
-  },
-  {
-    "added_at": "2026-12-04T04:55:06.815Z",
-    "updated_at": "2026-12-04T04:55:06.815Z",
-    "id": "sw_1477583832",
-    "name": "isn-123/Audio-upload",
-    "developer": "isn-123",
-    "category": "desain-video-audio",
-    "category_label": "02. Desain, Video & Audio",
-    "platforms": [
-      "Multi-Platform"
-    ],
-    "license": "Open Source",
-    "language": "Python",
-    "stars": 0,
-    "topic_query": "audio synthesizer studio",
-    "thumbnail": "https://avatars.githubusercontent.com/u/265807003?v=4",
-    "info_url": "https://github.com/isn-123/Audio-upload",
-    "official_url": "https://github.com/isn-123/Audio-upload",
-    "raw_description": "Audio-only automated novel audiobook synthesizer, studio masterer, and Hugging Face / Telegram uploader",
-    "description": "Perangkat lunak \"isn-123/Audio-upload\" dikembangkan oleh isn-123 dan ditempatkan pada kategori 02. Desain, Video & Audio berdasarkan topik penelusuran \"audio synthesizer studio\".\n\nRingkasan fungsi dan catatan katalog: Audio-only automated novel audiobook synthesizer, studio masterer, and Hugging Face / Telegram uploader\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Open Source). Bahasa pemrograman utama tercatat Python. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
   },
   {
     "added_at": "2026-12-04T04:54:59.190Z",
