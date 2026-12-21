@@ -1,5 +1,92 @@
 [
   {
+    "added_at": "2026-12-05T12:48:49.057Z",
+    "updated_at": "2026-12-07T14:29:29.824Z",
+    "id": "sw_1462273561",
+    "name": "BobClawblaw/torqwave",
+    "developer": "BobClawblaw",
+    "category": "desain-video-audio",
+    "category_label": "02. Desain, Video & Audio",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "license": "GNU Affero General Public License v3.0",
+    "language": "C++",
+    "stars": 79,
+    "topic_query": "video editor open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/288991054?v=4",
+    "info_url": "https://bobclawblaw.github.io/torqwave/",
+    "official_url": "https://bobclawblaw.github.io/torqwave/",
+    "raw_description": "Torqwave: a free, open-source audio editor and DAW in one for macOS, Windows and Linux, for sound design, music and working to picture. Spectral editing and repair, multitrack with crossfades, instruments, piano roll and automation, a Sequencer and Idea Board, video, a Sound Library, and a local AI assistant.",
+    "description": "Perangkat lunak \"BobClawblaw/torqwave\" dikembangkan oleh BobClawblaw dan ditempatkan pada kategori 02. Desain, Video & Audio berdasarkan topik penelusuran \"video editor open source\".\n\nRingkasan fungsi dan catatan katalog: Torqwave: a free, open-source audio editor and DAW in one for macOS, Windows and Linux, for sound design, music and working to picture. Spectral editing and repair, multitrack with crossfades, instruments, piano roll and automation, a Sequencer and Idea Board, video, a Sound Library, and a local AI assistant.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows, macOS, Linux; lisensi: GNU Affero General Public License v3.0). Bahasa pemrograman utama tercatat C++. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:29.824Z",
+    "updated_at": "2026-12-07T14:29:29.824Z",
+    "id": "sw_1417816110",
+    "name": "anisayari/sparky",
+    "developer": "anisayari",
+    "category": "developer-ai-otomasi",
+    "category_label": "03. Developer, AI & Otomasi",
+    "platforms": [
+      "Windows",
+      "Web"
+    ],
+    "license": "MIT License",
+    "language": "Python",
+    "stars": 67,
+    "topic_query": "ai assistant local",
+    "thumbnail": "https://avatars.githubusercontent.com/u/10380894?v=4",
+    "info_url": "https://github.com/anisayari/sparky",
+    "official_url": "https://github.com/anisayari/sparky",
+    "raw_description": "🔒 Your private AI assistant, 100% local on Windows: chat, vision, documents (RAG), web search, images, videos with sound, voice, code projects, MCP tools — one-line install, models picked for your PC.",
+    "description": "Perangkat lunak \"anisayari/sparky\" dikembangkan oleh anisayari dan ditempatkan pada kategori 03. Developer, AI & Otomasi berdasarkan topik penelusuran \"ai assistant local\".\n\nRingkasan fungsi dan catatan katalog: 🔒 Your private AI assistant, 100% local on Windows: chat, vision, documents (RAG), web search, images, videos with sound, voice, code projects, MCP tools — one-line install, models picked for your PC.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows, Web; lisensi: MIT License). Bahasa pemrograman utama tercatat Python. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:29.824Z",
+    "updated_at": "2026-12-07T14:29:29.824Z",
+    "id": "sw_1343819715",
+    "name": "donvito/coworker",
+    "developer": "donvito",
+    "category": "developer-ai-otomasi",
+    "category_label": "03. Developer, AI & Otomasi",
+    "platforms": [
+      "Web"
+    ],
+    "license": "Apache License 2.0",
+    "language": "TypeScript",
+    "stars": 67,
+    "topic_query": "ai assistant local",
+    "thumbnail": "https://avatars.githubusercontent.com/u/890270?v=4",
+    "info_url": "https://donvitocodes.com/coworker",
+    "official_url": "https://donvitocodes.com/coworker",
+    "raw_description": "Coworker is an AI assistant that can search the web, create files, schedule tasks, use memory, and run with local or cloud AI models.",
+    "description": "Perangkat lunak \"donvito/coworker\" dikembangkan oleh donvito dan ditempatkan pada kategori 03. Developer, AI & Otomasi berdasarkan topik penelusuran \"ai assistant local\".\n\nRingkasan fungsi dan catatan katalog: Coworker is an AI assistant that can search the web, create files, schedule tasks, use memory, and run with local or cloud AI models.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Web; lisensi: Apache License 2.0). Bahasa pemrograman utama tercatat TypeScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:29.824Z",
+    "updated_at": "2026-12-07T14:29:29.824Z",
+    "id": "sw_1273370027",
+    "name": "newrelic-experimental/preflight",
+    "developer": "newrelic-experimental",
+    "category": "developer-ai-otomasi",
+    "category_label": "03. Developer, AI & Otomasi",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "Apache License 2.0",
+    "language": "TypeScript",
+    "stars": 69,
+    "topic_query": "ai assistant local",
+    "thumbnail": "https://avatars.githubusercontent.com/u/60677554?v=4",
+    "info_url": "https://newrelic-experimental.github.io/preflight/",
+    "official_url": "https://newrelic-experimental.github.io/preflight/",
+    "raw_description": "Observability for AI coding assistants — cost tracking, efficiency scoring, and anti-pattern detection for Claude Code, Cursor, Copilot, and more. Local-first; New Relic optional.",
+    "description": "Perangkat lunak \"newrelic-experimental/preflight\" dikembangkan oleh newrelic-experimental dan ditempatkan pada kategori 03. Developer, AI & Otomasi berdasarkan topik penelusuran \"ai assistant local\".\n\nRingkasan fungsi dan catatan katalog: Observability for AI coding assistants — cost tracking, efficiency scoring, and anti-pattern detection for Claude Code, Cursor, Copilot, and more. Local-first; New Relic optional.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Apache License 2.0). Bahasa pemrograman utama tercatat TypeScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
     "added_at": "2026-12-07T14:29:29.824Z",
     "updated_at": "2026-12-07T14:29:29.824Z",
     "id": "sw_1240183493",
