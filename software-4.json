@@ -1,5 +1,154 @@
 [
   {
+    "added_at": "2026-12-07T14:29:45.119Z",
+    "updated_at": "2026-12-07T14:29:45.119Z",
+    "id": "sw_61510055",
+    "name": "fest/QtScreenCapture",
+    "developer": "fest",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "GNU General Public License v3.0",
+    "language": "C++",
+    "stars": 0,
+    "topic_query": "screen recorder tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/3065678?v=4",
+    "info_url": "https://github.com/fest/QtScreenCapture",
+    "official_url": "https://github.com/fest/QtScreenCapture",
+    "raw_description": "Lightweight screen capture tool and screen video recorder",
+    "description": "Perangkat lunak \"fest/QtScreenCapture\" dikembangkan oleh fest dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"screen recorder tool\".\n\nRingkasan fungsi dan catatan katalog: Lightweight screen capture tool and screen video recorder\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: GNU General Public License v3.0). Bahasa pemrograman utama tercatat C++. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:42.688Z",
+    "updated_at": "2026-12-07T14:29:42.688Z",
+    "id": "sw_1455698942",
+    "name": "kanggu12/openDMT3",
+    "developer": "kanggu12",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "MIT License",
+    "language": "Python",
+    "stars": 1,
+    "topic_query": "game launcher open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/8116340?v=4",
+    "info_url": "https://github.com/kanggu12/openDMT3/releases/latest",
+    "official_url": "https://github.com/kanggu12/openDMT3/releases/latest",
+    "raw_description": "Open-source launcher and self-hosted server for DJMAX TECHNIKA 3: plays your own game folder on a PC, with card logins, records, rankings and a site for players.",
+    "description": "Perangkat lunak \"kanggu12/openDMT3\" dikembangkan oleh kanggu12 dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"game launcher open source\".\n\nRingkasan fungsi dan catatan katalog: Open-source launcher and self-hosted server for DJMAX TECHNIKA 3: plays your own game folder on a PC, with card logins, records, rankings and a site for players.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: MIT License). Bahasa pemrograman utama tercatat Python. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:42.688Z",
+    "updated_at": "2026-12-07T14:29:42.688Z",
+    "id": "sw_1318474994",
+    "name": "wenhaoyy/wt-server",
+    "developer": "wenhaoyy",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "MIT License",
+    "language": "",
+    "stars": 1,
+    "topic_query": "game launcher open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/110813325?v=4",
+    "info_url": "https://github.com/wenhaoyy/wt-server",
+    "official_url": "https://github.com/wenhaoyy/wt-server",
+    "raw_description": "Unofficial open-source compatibility server with an independently developed community launcher for a legacy game client.",
+    "description": "Perangkat lunak \"wenhaoyy/wt-server\" dikembangkan oleh wenhaoyy dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"game launcher open source\".\n\nRingkasan fungsi dan catatan katalog: Unofficial open-source compatibility server with an independently developed community launcher for a legacy game client.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: MIT License). Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:42.688Z",
+    "updated_at": "2026-12-07T14:29:42.688Z",
+    "id": "sw_1273868949",
+    "name": "Creadores-Program/CreaGameBox",
+    "developer": "Creadores-Program",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Android"
+    ],
+    "license": "MIT License",
+    "language": "Java",
+    "stars": 1,
+    "topic_query": "game launcher open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/181365916?v=4",
+    "info_url": "https://github.com/Creadores-Program/CreaGameBox",
+    "official_url": "https://github.com/Creadores-Program/CreaGameBox",
+    "raw_description": "🎮 An open-source custom console UI and launcher designed to transform old Android TV Boxes into retro gaming consoles (Android 5.0+)",
+    "description": "Perangkat lunak \"Creadores-Program/CreaGameBox\" dikembangkan oleh Creadores-Program dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"game launcher open source\".\n\nRingkasan fungsi dan catatan katalog: 🎮 An open-source custom console UI and launcher designed to transform old Android TV Boxes into retro gaming consoles (Android 5.0+)\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Android; lisensi: MIT License). Bahasa pemrograman utama tercatat Java. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:42.688Z",
+    "updated_at": "2026-12-07T14:29:42.688Z",
+    "id": "sw_1222789096",
+    "name": "gufao/catleap",
+    "developer": "gufao",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Web"
+    ],
+    "license": "MIT License",
+    "language": "Rust",
+    "stars": 1,
+    "topic_query": "game launcher open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/9111783?v=4",
+    "info_url": "https://github.com/gufao/catleap",
+    "official_url": "https://github.com/gufao/catleap",
+    "raw_description": "Free, open-source macOS game launcher for running Windows games via Apple's Game Porting Toolkit. No Homebrew required.",
+    "description": "Perangkat lunak \"gufao/catleap\" dikembangkan oleh gufao dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"game launcher open source\".\n\nRingkasan fungsi dan catatan katalog: Free, open-source macOS game launcher for running Windows games via Apple's Game Porting Toolkit. No Homebrew required.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows, macOS, Web; lisensi: MIT License). Bahasa pemrograman utama tercatat Rust. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:40.436Z",
+    "updated_at": "2026-12-07T14:29:40.436Z",
+    "id": "sw_332221573",
+    "name": "ferafiks/legacy-qASIC-for-Unity",
+    "developer": "ferafiks",
+    "category": "android-mobile-utility",
+    "category_label": "04. Aplikasi Mobile & Utilitas",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "MIT License",
+    "language": "C#",
+    "stars": 10,
+    "topic_query": "file manager tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/49789311?v=4",
+    "info_url": "https://qasictools.com",
+    "official_url": "https://qasictools.com",
+    "raw_description": "Set of tools to quickly make games in unity such as: console, audio manager, input manager, file manager, expandable settings system and info displayer (displays fps, ram, processor etc).",
+    "description": "Perangkat lunak \"ferafiks/legacy-qASIC-for-Unity\" dikembangkan oleh ferafiks dan ditempatkan pada kategori 04. Aplikasi Mobile & Utilitas berdasarkan topik penelusuran \"file manager tool\".\n\nRingkasan fungsi dan catatan katalog: Set of tools to quickly make games in unity such as: console, audio manager, input manager, file manager, expandable settings system and info displayer (displays fps, ram, processor etc).\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: MIT License). Bahasa pemrograman utama tercatat C#. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:38.490Z",
+    "updated_at": "2026-12-07T14:29:38.490Z",
+    "id": "sw_103568773",
+    "name": "JTAmos/Base",
+    "developer": "JTAmos",
+    "category": "android-mobile-utility",
+    "category_label": "04. Aplikasi Mobile & Utilitas",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "Open Source",
+    "language": "Vim Script",
+    "stars": 1,
+    "topic_query": "terminal utility tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/4308994?v=4",
+    "info_url": "https://github.com/JTAmos/Base",
+    "official_url": "https://github.com/JTAmos/Base",
+    "raw_description": "Configurations, tools, and ad-hoc utilities for environment setup and maintenace",
+    "description": "Perangkat lunak \"JTAmos/Base\" dikembangkan oleh JTAmos dan ditempatkan pada kategori 04. Aplikasi Mobile & Utilitas berdasarkan topik penelusuran \"terminal utility tool\".\n\nRingkasan fungsi dan catatan katalog: Configurations, tools, and ad-hoc utilities for environment setup and maintenace\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Open Source). Bahasa pemrograman utama tercatat Vim Script. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
     "added_at": "2026-12-07T14:29:36.076Z",
     "updated_at": "2026-12-07T14:29:36.076Z",
     "id": "sw_1446765556",
