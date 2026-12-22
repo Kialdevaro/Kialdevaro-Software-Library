@@ -1,5 +1,89 @@
 [
   {
+    "added_at": "2026-12-07T14:29:33.837Z",
+    "updated_at": "2026-12-07T14:29:33.837Z",
+    "id": "sw_1174342845",
+    "name": "prateekpurohit13/Tsuru",
+    "developer": "prateekpurohit13",
+    "category": "developer-ai-otomasi",
+    "category_label": "03. Developer, AI & Otomasi",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "MIT License",
+    "language": "Go",
+    "stars": 1,
+    "topic_query": "developer cli utility",
+    "thumbnail": "https://avatars.githubusercontent.com/u/145431826?v=4",
+    "info_url": "https://github.com/prateekpurohit13/Tsuru",
+    "official_url": "https://github.com/prateekpurohit13/Tsuru",
+    "raw_description": "tsuru is a CLI hot-reload utility for Go development. It watches a project directory, rebuilds the application when relevant files change, and restarts the target server while preserving safe process control and fast developer feedback",
+    "description": "Perangkat lunak \"prateekpurohit13/Tsuru\" dikembangkan oleh prateekpurohit13 dan ditempatkan pada kategori 03. Developer, AI & Otomasi berdasarkan topik penelusuran \"developer cli utility\".\n\nRingkasan fungsi dan catatan katalog: tsuru is a CLI hot-reload utility for Go development. It watches a project directory, rebuilds the application when relevant files change, and restarts the target server while preserving safe process control and fast developer feedback\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: MIT License). Bahasa pemrograman utama tercatat Go. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:33.837Z",
+    "updated_at": "2026-12-07T14:29:33.837Z",
+    "id": "sw_1003701585",
+    "name": "SafetImamovic/GRIT",
+    "developer": "SafetImamovic",
+    "category": "developer-ai-otomasi",
+    "category_label": "03. Developer, AI & Otomasi",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "Open Source",
+    "language": "Rust",
+    "stars": 1,
+    "topic_query": "developer cli utility",
+    "thumbnail": "https://avatars.githubusercontent.com/u/115734903?v=4",
+    "info_url": "https://github.com/SafetImamovic/GRIT",
+    "official_url": "https://github.com/SafetImamovic/GRIT",
+    "raw_description": "General Rust Interface Tool. A do-it-all CLI built with Rust. GRIT is a modular, general-purpose command-line tool written in Rust, designed to provide a variety of small but powerful utilities under one interface. It's intended to grow into a flexible toolbox of developer-friendly commands.",
+    "description": "Perangkat lunak \"SafetImamovic/GRIT\" dikembangkan oleh SafetImamovic dan ditempatkan pada kategori 03. Developer, AI & Otomasi berdasarkan topik penelusuran \"developer cli utility\".\n\nRingkasan fungsi dan catatan katalog: General Rust Interface Tool. A do-it-all CLI built with Rust. GRIT is a modular, general-purpose command-line tool written in Rust, designed to provide a variety of small but powerful utilities under one interface. It's intended to grow into a flexible toolbox of developer-friendly commands.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Open Source). Bahasa pemrograman utama tercatat Rust. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:31.681Z",
+    "updated_at": "2026-12-07T14:29:31.681Z",
+    "id": "sw_1180558508",
+    "name": "gkhantyln/kiro-professional-toolkit",
+    "developer": "gkhantyln",
+    "category": "developer-ai-otomasi",
+    "category_label": "03. Developer, AI & Otomasi",
+    "platforms": [
+      "Web"
+    ],
+    "license": "MIT License",
+    "language": "Python",
+    "stars": 26,
+    "topic_query": "workflow automation tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/53510518?v=4",
+    "info_url": "https://tylngkhn.vercel.app/",
+    "official_url": "https://tylngkhn.vercel.app/",
+    "raw_description": "⚡ The most complete Kiro IDE toolkit — 34 AI Agents, 32 Expert Hooks, 50 Skills, 22 Steering Rules & 44 MCP Integrations. From React to Rust, Spring to GraphQL — production-grade workflows, one install.",
+    "description": "Perangkat lunak \"gkhantyln/kiro-professional-toolkit\" dikembangkan oleh gkhantyln dan ditempatkan pada kategori 03. Developer, AI & Otomasi berdasarkan topik penelusuran \"workflow automation tool\".\n\nRingkasan fungsi dan catatan katalog: ⚡ The most complete Kiro IDE toolkit — 34 AI Agents, 32 Expert Hooks, 50 Skills, 22 Steering Rules & 44 MCP Integrations. From React to Rust, Spring to GraphQL — production-grade workflows, one install.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Web; lisensi: MIT License). Bahasa pemrograman utama tercatat Python. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:31.681Z",
+    "updated_at": "2026-12-07T14:29:31.681Z",
+    "id": "sw_1130556618",
+    "name": "acedergren/agentic-tools",
+    "developer": "acedergren",
+    "category": "developer-ai-otomasi",
+    "category_label": "03. Developer, AI & Otomasi",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "Open Source",
+    "language": "JavaScript",
+    "stars": 27,
+    "topic_query": "workflow automation tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/66034488?v=4",
+    "info_url": "https://github.com/acedergren/agentic-tools",
+    "official_url": "https://github.com/acedergren/agentic-tools",
+    "raw_description": "Comprehensive toolkit for AI-assisted development: Claude Code permissions (400+ tools), Git workflows, and automation hooks",
+    "description": "Perangkat lunak \"acedergren/agentic-tools\" dikembangkan oleh acedergren dan ditempatkan pada kategori 03. Developer, AI & Otomasi berdasarkan topik penelusuran \"workflow automation tool\".\n\nRingkasan fungsi dan catatan katalog: Comprehensive toolkit for AI-assisted development: Claude Code permissions (400+ tools), Git workflows, and automation hooks\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Open Source). Bahasa pemrograman utama tercatat JavaScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
     "added_at": "2026-12-07T14:29:31.681Z",
     "updated_at": "2026-12-07T14:29:31.681Z",
     "id": "sw_1063671142",
