@@ -1,6 +1,6 @@
 {
   "title": "Katalog Layanan Perangkat Lunak",
-  "total_software": 3038,
+  "total_software": 3043,
   "shard_size": 1000,
   "shards": [
     "software-1.json",
@@ -9,14 +9,14 @@
     "software-4.json"
   ],
   "categories": {
-    "keamanan-jaringan-sistem": 356,
-    "android-mobile-utility": 358,
-    "produktivitas-catatan": 392,
+    "desain-video-audio": 376,
     "game-overlay-media": 403,
-    "developer-ai-otomasi": 400,
-    "desain-video-audio": 374,
+    "produktivitas-catatan": 395,
     "software-lainnya": 377,
-    "web-browser-ekstensi": 378
+    "android-mobile-utility": 358,
+    "web-browser-ekstensi": 378,
+    "keamanan-jaringan-sistem": 356,
+    "developer-ai-otomasi": 400
   },
-  "updated_at": "2026-12-22T04:56:31.507Z"
+  "updated_at": "2026-12-22T15:27:15.496Z"
 }

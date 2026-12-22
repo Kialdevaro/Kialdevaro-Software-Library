@@ -1,5 +1,110 @@
 [
   {
+    "added_at": "2026-12-07T14:29:36.076Z",
+    "updated_at": "2026-12-07T14:29:36.076Z",
+    "id": "sw_1446765556",
+    "name": "Shelby746/Shelby-Recovery-ADB-Tool-v1.9-Android-ADB-Fastboot-Utility-Full-Source-Code",
+    "developer": "Shelby746",
+    "category": "android-mobile-utility",
+    "category_label": "04. Aplikasi Mobile & Utilitas",
+    "platforms": [
+      "Android"
+    ],
+    "license": "MIT License",
+    "language": "Kotlin",
+    "stars": 2,
+    "topic_query": "android utility tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/352787164?v=4",
+    "info_url": "https://github.com/Shelby746/Shelby-Recovery-ADB-Tool-v1.9-Android-ADB-Fastboot-Utility-Full-Source-Code",
+    "official_url": "https://github.com/Shelby746/Shelby-Recovery-ADB-Tool-v1.9-Android-ADB-Fastboot-Utility-Full-Source-Code",
+    "raw_description": "Native Android ADB and Fastboot utility with USB OTG firmware flashing, GSI installation and root management. Kotlin and Jetpack Compose.",
+    "description": "Perangkat lunak \"Shelby746/Shelby-Recovery-ADB-Tool-v1.9-Android-ADB-Fastboot-Utility-Full-Source-Code\" dikembangkan oleh Shelby746 dan ditempatkan pada kategori 04. Aplikasi Mobile & Utilitas berdasarkan topik penelusuran \"android utility tool\".\n\nRingkasan fungsi dan catatan katalog: Native Android ADB and Fastboot utility with USB OTG firmware flashing, GSI installation and root management. Kotlin and Jetpack Compose.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Android; lisensi: MIT License). Bahasa pemrograman utama tercatat Kotlin. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:36.076Z",
+    "updated_at": "2026-12-07T14:29:36.076Z",
+    "id": "sw_196070277",
+    "name": "erickzanardo/android.sh",
+    "developer": "erickzanardo",
+    "category": "android-mobile-utility",
+    "category_label": "04. Aplikasi Mobile & Utilitas",
+    "platforms": [
+      "Android"
+    ],
+    "license": "MIT License",
+    "language": "Shell",
+    "stars": 2,
+    "topic_query": "android utility tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/835641?v=4",
+    "info_url": "https://github.com/erickzanardo/android.sh",
+    "official_url": "https://github.com/erickzanardo/android.sh",
+    "raw_description": "Simple bash utility to use Android CLI tools",
+    "description": "Perangkat lunak \"erickzanardo/android.sh\" dikembangkan oleh erickzanardo dan ditempatkan pada kategori 04. Aplikasi Mobile & Utilitas berdasarkan topik penelusuran \"android utility tool\".\n\nRingkasan fungsi dan catatan katalog: Simple bash utility to use Android CLI tools\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Android; lisensi: MIT License). Bahasa pemrograman utama tercatat Shell. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:33.837Z",
+    "updated_at": "2026-12-07T14:29:33.837Z",
+    "id": "sw_1443473724",
+    "name": "weileii/omega",
+    "developer": "weileii",
+    "category": "developer-ai-otomasi",
+    "category_label": "03. Developer, AI & Otomasi",
+    "platforms": [
+      "Web"
+    ],
+    "license": "MIT License",
+    "language": "",
+    "stars": 1,
+    "topic_query": "developer cli utility",
+    "thumbnail": "https://avatars.githubusercontent.com/u/328724300?v=4",
+    "info_url": "https://github.com/weileii/omega",
+    "official_url": "https://github.com/weileii/omega",
+    "raw_description": "OMEGA is a modular Python CLI multitool featuring an interactive terminal menu, network diagnostics, OSINT, web inspection, file analysis, system utilities, developer tools, privacy checks, and plugin management — all in one extensible toolkit.",
+    "description": "Perangkat lunak \"weileii/omega\" dikembangkan oleh weileii dan ditempatkan pada kategori 03. Developer, AI & Otomasi berdasarkan topik penelusuran \"developer cli utility\".\n\nRingkasan fungsi dan catatan katalog: OMEGA is a modular Python CLI multitool featuring an interactive terminal menu, network diagnostics, OSINT, web inspection, file analysis, system utilities, developer tools, privacy checks, and plugin management — all in one extensible toolkit.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Web; lisensi: MIT License). Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:33.837Z",
+    "updated_at": "2026-12-07T14:29:33.837Z",
+    "id": "sw_1363951429",
+    "name": "SubhaYadav/DEVKIT",
+    "developer": "SubhaYadav",
+    "category": "developer-ai-otomasi",
+    "category_label": "03. Developer, AI & Otomasi",
+    "platforms": [
+      "Web"
+    ],
+    "license": "Open Source",
+    "language": "TypeScript",
+    "stars": 1,
+    "topic_query": "developer cli utility",
+    "thumbnail": "https://avatars.githubusercontent.com/u/174706453?v=4",
+    "info_url": "https://devkit-rho.vercel.app",
+    "official_url": "https://devkit-rho.vercel.app",
+    "raw_description": "DevKit is an open-source developer toolkit bringing essential utilities into one place. It includes 40+ tools for JSON, encoding, security, regex, text, web development, Git, time, Markdown and more, with a privacy-first web app, CLI, and reusable npm packages. Fast, extensible, and built for developers.",
+    "description": "Perangkat lunak \"SubhaYadav/DEVKIT\" dikembangkan oleh SubhaYadav dan ditempatkan pada kategori 03. Developer, AI & Otomasi berdasarkan topik penelusuran \"developer cli utility\".\n\nRingkasan fungsi dan catatan katalog: DevKit is an open-source developer toolkit bringing essential utilities into one place. It includes 40+ tools for JSON, encoding, security, regex, text, web development, Git, time, Markdown and more, with a privacy-first web app, CLI, and reusable npm packages. Fast, extensible, and built for developers.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Web; lisensi: Open Source). Bahasa pemrograman utama tercatat TypeScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:33.837Z",
+    "updated_at": "2026-12-07T14:29:33.837Z",
+    "id": "sw_1229877298",
+    "name": "ayaandh/dhctl-source-code",
+    "developer": "ayaandh",
+    "category": "developer-ai-otomasi",
+    "category_label": "03. Developer, AI & Otomasi",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "MIT License",
+    "language": "Python",
+    "stars": 1,
+    "topic_query": "developer cli utility",
+    "thumbnail": "https://avatars.githubusercontent.com/u/239875536?v=4",
+    "info_url": "https://ayaandhalait.github.io/dhctl",
+    "official_url": "https://ayaandhalait.github.io/dhctl",
+    "raw_description": "dhctl is a lightweight developer CLI tool that helps you manage projects, automate Git workflows, run local servers, organize shortcuts, and perform project utilities like cleanup and analysis, all from a single interface.",
+    "description": "Perangkat lunak \"ayaandh/dhctl-source-code\" dikembangkan oleh ayaandh dan ditempatkan pada kategori 03. Developer, AI & Otomasi berdasarkan topik penelusuran \"developer cli utility\".\n\nRingkasan fungsi dan catatan katalog: dhctl is a lightweight developer CLI tool that helps you manage projects, automate Git workflows, run local servers, organize shortcuts, and perform project utilities like cleanup and analysis, all from a single interface.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: MIT License). Bahasa pemrograman utama tercatat Python. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
     "added_at": "2026-12-07T14:29:33.837Z",
     "updated_at": "2026-12-07T14:29:33.837Z",
     "id": "sw_1174342845",
