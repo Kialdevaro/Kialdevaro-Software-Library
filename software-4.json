@@ -2,6 +2,73 @@
   {
     "added_at": "2026-12-08T04:44:20.583Z",
     "updated_at": "2026-12-08T04:44:20.583Z",
+    "id": "sw_1421311836",
+    "name": "giveuper39/Synchro-Desktop",
+    "developer": "giveuper39",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Android",
+      "Windows"
+    ],
+    "license": "MIT License",
+    "language": "Python",
+    "stars": 2,
+    "topic_query": "media player desktop",
+    "thumbnail": "https://avatars.githubusercontent.com/u/108401354?v=4",
+    "info_url": "https://github.com/giveuper39/Synchro-Desktop",
+    "official_url": "https://github.com/giveuper39/Synchro-Desktop",
+    "raw_description": "Видео, буфер и вкладки между Windows и Android по локальной сети. PotPlayer, Windows Media Player, VLC, mpv и YouTube.",
+    "description": "Perangkat lunak \"giveuper39/Synchro-Desktop\" dikembangkan oleh giveuper39 dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"media player desktop\".\n\nRingkasan fungsi dan catatan katalog: Видео, буфер и вкладки между Windows и Android по локальной сети. PotPlayer, Windows Media Player, VLC, mpv и YouTube.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Android, Windows; lisensi: MIT License). Bahasa pemrograman utama tercatat Python. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-08T04:44:20.583Z",
+    "updated_at": "2026-12-08T04:44:20.583Z",
+    "id": "sw_1295022820",
+    "name": "Shantodotdev/navio-player",
+    "developer": "Shantodotdev",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "Open Source",
+    "language": "TypeScript",
+    "stars": 2,
+    "topic_query": "media player desktop",
+    "thumbnail": "https://avatars.githubusercontent.com/u/84588948?v=4",
+    "info_url": "https://navioplayer.vercel.app",
+    "official_url": "https://navioplayer.vercel.app",
+    "raw_description": "A modern, lightweight desktop media library player designed for speed, low-RAM usage, and premium aesthetics.",
+    "description": "Perangkat lunak \"Shantodotdev/navio-player\" dikembangkan oleh Shantodotdev dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"media player desktop\".\n\nRingkasan fungsi dan catatan katalog: A modern, lightweight desktop media library player designed for speed, low-RAM usage, and premium aesthetics.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Open Source). Bahasa pemrograman utama tercatat TypeScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-08T04:44:20.583Z",
+    "updated_at": "2026-12-08T04:44:20.583Z",
+    "id": "sw_1238676429",
+    "name": "Jellyfish-Client/Mobile-Desktop",
+    "developer": "Jellyfish-Client",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Android",
+      "iOS",
+      "Windows",
+      "macOS"
+    ],
+    "license": "Open Source",
+    "language": "Dart",
+    "stars": 2,
+    "topic_query": "media player desktop",
+    "thumbnail": "https://avatars.githubusercontent.com/u/283908049?v=4",
+    "info_url": "https://github.com/Jellyfish-Client/Mobile-Desktop",
+    "official_url": "https://github.com/Jellyfish-Client/Mobile-Desktop",
+    "raw_description": "Modern cross-platform Jellyfin + Jellyseerr client built with Flutter. Native player (media_kit),PiP, MediaSession, offline downloads, multi-account.",
+    "description": "Perangkat lunak \"Jellyfish-Client/Mobile-Desktop\" dikembangkan oleh Jellyfish-Client dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"media player desktop\".\n\nRingkasan fungsi dan catatan katalog: Modern cross-platform Jellyfin + Jellyseerr client built with Flutter. Native player (media_kit),PiP, MediaSession, offline downloads, multi-account.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Android, iOS, Windows, macOS; lisensi: Open Source). Bahasa pemrograman utama tercatat Dart. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-08T04:44:20.583Z",
+    "updated_at": "2026-12-08T04:44:20.583Z",
     "id": "sw_920263348",
     "name": "tribeti/Novatune",
     "developer": "tribeti",
