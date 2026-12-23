@@ -1,5 +1,110 @@
 [
   {
+    "added_at": "2026-12-08T04:44:20.583Z",
+    "updated_at": "2026-12-08T04:44:20.583Z",
+    "id": "sw_920263348",
+    "name": "tribeti/Novatune",
+    "developer": "tribeti",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Windows"
+    ],
+    "license": "MIT License",
+    "language": "C#",
+    "stars": 2,
+    "topic_query": "media player desktop",
+    "thumbnail": "https://avatars.githubusercontent.com/u/117581928?v=4",
+    "info_url": "https://github.com/tribeti/Novatune",
+    "official_url": "https://github.com/tribeti/Novatune",
+    "raw_description": "A media player for local files and online streams for modern windows users",
+    "description": "Perangkat lunak \"tribeti/Novatune\" dikembangkan oleh tribeti dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"media player desktop\".\n\nRingkasan fungsi dan catatan katalog: A media player for local files and online streams for modern windows users\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows; lisensi: MIT License). Bahasa pemrograman utama tercatat C#. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-08T04:44:20.583Z",
+    "updated_at": "2026-12-08T04:44:20.583Z",
+    "id": "sw_163814558",
+    "name": "Amaster-eu/el-Radio",
+    "developer": "Amaster-eu",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "Open Source",
+    "language": "CSS",
+    "stars": 2,
+    "topic_query": "media player desktop",
+    "thumbnail": "https://avatars.githubusercontent.com/u/20457965?v=4",
+    "info_url": "https://github.com/Amaster-eu/el-Radio",
+    "official_url": "https://github.com/Amaster-eu/el-Radio",
+    "raw_description": "Electron: Radio FM",
+    "description": "Perangkat lunak \"Amaster-eu/el-Radio\" dikembangkan oleh Amaster-eu dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"media player desktop\".\n\nRingkasan fungsi dan catatan katalog: Electron: Radio FM\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Open Source). Bahasa pemrograman utama tercatat CSS. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:45.119Z",
+    "updated_at": "2026-12-07T14:29:45.119Z",
+    "id": "sw_1437744371",
+    "name": "myvideojin/web-screen-recorder",
+    "developer": "myvideojin",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Web"
+    ],
+    "license": "MIT License",
+    "language": "JavaScript",
+    "stars": 0,
+    "topic_query": "screen recorder tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/345347035?v=4",
+    "info_url": "https://videojin.com/screen-recorder",
+    "official_url": "https://videojin.com/screen-recorder",
+    "raw_description": "VideoJin Web Screen Recorder - Free, in-browser media tool",
+    "description": "Perangkat lunak \"myvideojin/web-screen-recorder\" dikembangkan oleh myvideojin dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"screen recorder tool\".\n\nRingkasan fungsi dan catatan katalog: VideoJin Web Screen Recorder - Free, in-browser media tool\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Web; lisensi: MIT License). Bahasa pemrograman utama tercatat JavaScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:45.119Z",
+    "updated_at": "2026-12-07T14:29:45.119Z",
+    "id": "sw_1192951081",
+    "name": "Agenticsis-ch/screen-recorder",
+    "developer": "Agenticsis-ch",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Web"
+    ],
+    "license": "Apache License 2.0",
+    "language": "TypeScript",
+    "stars": 0,
+    "topic_query": "screen recorder tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/269948956?v=4",
+    "info_url": "https://screen-recorder-dusky.vercel.app",
+    "official_url": "https://screen-recorder-dusky.vercel.app",
+    "raw_description": "Browser-based screen recorder with camera PiP overlay and microphone. Free tool by Agenticsis.",
+    "description": "Perangkat lunak \"Agenticsis-ch/screen-recorder\" dikembangkan oleh Agenticsis-ch dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"screen recorder tool\".\n\nRingkasan fungsi dan catatan katalog: Browser-based screen recorder with camera PiP overlay and microphone. Free tool by Agenticsis.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Web; lisensi: Apache License 2.0). Bahasa pemrograman utama tercatat TypeScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:45.119Z",
+    "updated_at": "2026-12-07T14:29:45.119Z",
+    "id": "sw_1036454986",
+    "name": "kunal1215/ScreenRecorder",
+    "developer": "kunal1215",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "Open Source",
+    "language": "Python",
+    "stars": 0,
+    "topic_query": "screen recorder tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/221042174?v=4",
+    "info_url": "https://github.com/kunal1215/ScreenRecorder",
+    "official_url": "https://github.com/kunal1215/ScreenRecorder",
+    "raw_description": "Developed a desktop screen recording tool using Python OpenCV PyAutoGUI Numpy Captures real-time screenshots converts frames to video format and saves high-quality .avi files at 60 FPS Integrated live preview functionality and keyboard shortcut to stop recording",
+    "description": "Perangkat lunak \"kunal1215/ScreenRecorder\" dikembangkan oleh kunal1215 dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"screen recorder tool\".\n\nRingkasan fungsi dan catatan katalog: Developed a desktop screen recording tool using Python OpenCV PyAutoGUI Numpy Captures real-time screenshots converts frames to video format and saves high-quality .avi files at 60 FPS Integrated live preview functionality and keyboard shortcut to stop recording\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Open Source). Bahasa pemrograman utama tercatat Python. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
     "added_at": "2026-12-07T14:29:45.119Z",
     "updated_at": "2026-12-07T14:29:45.119Z",
     "id": "sw_531085395",
