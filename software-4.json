@@ -2,6 +2,27 @@
   {
     "added_at": "2026-12-07T14:29:45.119Z",
     "updated_at": "2026-12-07T14:29:45.119Z",
+    "id": "sw_531085395",
+    "name": "amitskr/Python-screen-recorder",
+    "developer": "amitskr",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "Open Source",
+    "language": "Python",
+    "stars": 0,
+    "topic_query": "screen recorder tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/72401473?v=4",
+    "info_url": "https://github.com/amitskr/Python-screen-recorder",
+    "official_url": "https://github.com/amitskr/Python-screen-recorder",
+    "raw_description": "A screen recording tool with GUI using Python.",
+    "description": "Perangkat lunak \"amitskr/Python-screen-recorder\" dikembangkan oleh amitskr dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"screen recorder tool\".\n\nRingkasan fungsi dan catatan katalog: A screen recording tool with GUI using Python.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Open Source). Bahasa pemrograman utama tercatat Python. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:45.119Z",
+    "updated_at": "2026-12-07T14:29:45.119Z",
     "id": "sw_61510055",
     "name": "fest/QtScreenCapture",
     "developer": "fest",
