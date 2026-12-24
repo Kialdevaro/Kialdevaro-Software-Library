@@ -2,6 +2,28 @@
   {
     "added_at": "2026-12-08T04:44:26.321Z",
     "updated_at": "2026-12-08T04:44:26.321Z",
+    "id": "sw_1458083942",
+    "name": "cryndal-software/cryndal-browser",
+    "developer": "cryndal-software",
+    "category": "keamanan-jaringan-sistem",
+    "category_label": "06. Sistem, Keamanan & Jaringan",
+    "platforms": [
+      "Android",
+      "Web"
+    ],
+    "license": "Mozilla Public License 2.0",
+    "language": "Java",
+    "stars": 4,
+    "topic_query": "password manager open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/362415921?v=4",
+    "info_url": "https://cryndal.pages.dev/",
+    "official_url": "https://cryndal.pages.dev/",
+    "raw_description": "Cryndal Browser — fast, light Android browser with a built-in video player, YouTube and media downloads (1080p MP4), square tab previews, a choice of download manager, ad blocking, a password vault and full backup, dark mode, English or Bengali. Free and open source (MPL-2.0).",
+    "description": "Perangkat lunak \"cryndal-software/cryndal-browser\" dikembangkan oleh cryndal-software dan ditempatkan pada kategori 06. Sistem, Keamanan & Jaringan berdasarkan topik penelusuran \"password manager open source\".\n\nRingkasan fungsi dan catatan katalog: Cryndal Browser — fast, light Android browser with a built-in video player, YouTube and media downloads (1080p MP4), square tab previews, a choice of download manager, ad blocking, a password vault and full backup, dark mode, English or Bengali. Free and open source (MPL-2.0).\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Android, Web; lisensi: Mozilla Public License 2.0). Bahasa pemrograman utama tercatat Java. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-08T04:44:26.321Z",
+    "updated_at": "2026-12-08T04:44:26.321Z",
     "id": "sw_406295030",
     "name": "ryans233/flupass",
     "developer": "ryans233",
