@@ -1,5 +1,89 @@
 [
   {
+    "added_at": "2026-12-08T04:44:26.321Z",
+    "updated_at": "2026-12-08T04:44:26.321Z",
+    "id": "sw_406295030",
+    "name": "ryans233/flupass",
+    "developer": "ryans233",
+    "category": "keamanan-jaringan-sistem",
+    "category_label": "06. Sistem, Keamanan & Jaringan",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "GNU General Public License v3.0",
+    "language": "Dart",
+    "stars": 3,
+    "topic_query": "password manager open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/2986572?v=4",
+    "info_url": "https://github.com/ryans233/flupass",
+    "official_url": "https://github.com/ryans233/flupass",
+    "raw_description": "A cross-platform open source password manager inspired by pass, the standard UNIX password manager. Powered by Flutter.",
+    "description": "Perangkat lunak \"ryans233/flupass\" dikembangkan oleh ryans233 dan ditempatkan pada kategori 06. Sistem, Keamanan & Jaringan berdasarkan topik penelusuran \"password manager open source\".\n\nRingkasan fungsi dan catatan katalog: A cross-platform open source password manager inspired by pass, the standard UNIX password manager. Powered by Flutter.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: GNU General Public License v3.0). Bahasa pemrograman utama tercatat Dart. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-08T04:44:24.455Z",
+    "updated_at": "2026-12-08T04:44:24.455Z",
+    "id": "sw_1450436856",
+    "name": "fortigill/FortiGill-ESP32-C5-Net-Tools",
+    "developer": "fortigill",
+    "category": "keamanan-jaringan-sistem",
+    "category_label": "06. Sistem, Keamanan & Jaringan",
+    "platforms": [
+      "Web"
+    ],
+    "license": "GNU General Public License v3.0",
+    "language": "C++",
+    "stars": 4,
+    "topic_query": "network diagnostic tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/262613300?v=4",
+    "info_url": "https://github.com/fortigill/FortiGill-ESP32-C5-Net-Tools",
+    "official_url": "https://github.com/fortigill/FortiGill-ESP32-C5-Net-Tools",
+    "raw_description": "This is a web based network diagnostic tool that runs on ESP32-C5-Zero (maybe others) it includes a WiFi Scanner, BLE scanner / locator, Port scanner and many other useful tools.",
+    "description": "Perangkat lunak \"fortigill/FortiGill-ESP32-C5-Net-Tools\" dikembangkan oleh fortigill dan ditempatkan pada kategori 06. Sistem, Keamanan & Jaringan berdasarkan topik penelusuran \"network diagnostic tool\".\n\nRingkasan fungsi dan catatan katalog: This is a web based network diagnostic tool that runs on ESP32-C5-Zero (maybe others) it includes a WiFi Scanner, BLE scanner / locator, Port scanner and many other useful tools.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Web; lisensi: GNU General Public License v3.0). Bahasa pemrograman utama tercatat C++. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-08T04:44:24.455Z",
+    "updated_at": "2026-12-08T04:44:24.455Z",
+    "id": "sw_1257111135",
+    "name": "LCMasterSpark/SmallToolsByLCM",
+    "developer": "LCMasterSpark",
+    "category": "keamanan-jaringan-sistem",
+    "category_label": "06. Sistem, Keamanan & Jaringan",
+    "platforms": [
+      "Windows"
+    ],
+    "license": "MIT License",
+    "language": "C#",
+    "stars": 3,
+    "topic_query": "network diagnostic tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/223848516?v=4",
+    "info_url": "https://github.com/LCMasterSpark/SmallToolsByLCM/releases/latest",
+    "official_url": "https://github.com/LCMasterSpark/SmallToolsByLCM/releases/latest",
+    "raw_description": "Windows desktop toolbox with developer utilities, Office/PDF helpers, generators, network diagnostics, and fun widgets.",
+    "description": "Perangkat lunak \"LCMasterSpark/SmallToolsByLCM\" dikembangkan oleh LCMasterSpark dan ditempatkan pada kategori 06. Sistem, Keamanan & Jaringan berdasarkan topik penelusuran \"network diagnostic tool\".\n\nRingkasan fungsi dan catatan katalog: Windows desktop toolbox with developer utilities, Office/PDF helpers, generators, network diagnostics, and fun widgets.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows; lisensi: MIT License). Bahasa pemrograman utama tercatat C#. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-08T04:44:24.455Z",
+    "updated_at": "2026-12-08T04:44:24.455Z",
+    "id": "sw_638665670",
+    "name": "juice49/studio-browser-diagnostics",
+    "developer": "juice49",
+    "category": "keamanan-jaringan-sistem",
+    "category_label": "06. Sistem, Keamanan & Jaringan",
+    "platforms": [
+      "Web"
+    ],
+    "license": "Open Source",
+    "language": "TypeScript",
+    "stars": 3,
+    "topic_query": "network diagnostic tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/1454914?v=4",
+    "info_url": "https://studio-browser-diagnostics.sanity.build",
+    "official_url": "https://studio-browser-diagnostics.sanity.build",
+    "raw_description": "A tool to help determine whether a user's web browser and network are suitable for running Sanity Studio.",
+    "description": "Perangkat lunak \"juice49/studio-browser-diagnostics\" dikembangkan oleh juice49 dan ditempatkan pada kategori 06. Sistem, Keamanan & Jaringan berdasarkan topik penelusuran \"network diagnostic tool\".\n\nRingkasan fungsi dan catatan katalog: A tool to help determine whether a user's web browser and network are suitable for running Sanity Studio.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Web; lisensi: Open Source). Bahasa pemrograman utama tercatat TypeScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
     "added_at": "2026-12-08T04:44:22.607Z",
     "updated_at": "2026-12-08T04:44:22.607Z",
     "id": "sw_468141908",
