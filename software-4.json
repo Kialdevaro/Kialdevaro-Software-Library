@@ -1,5 +1,112 @@
 [
   {
+    "added_at": "2026-12-04T00:56:47.361Z",
+    "updated_at": "2026-12-08T19:54:52.689Z",
+    "id": "sw_753860682",
+    "name": "Kind-Unes/HabitNow",
+    "developer": "Kind-Unes",
+    "category": "produktivitas-catatan",
+    "category_label": "01. Produktivitas & Catatan",
+    "platforms": [
+      "Android",
+      "iOS",
+      "Web"
+    ],
+    "license": "Open Source",
+    "language": "Dart",
+    "stars": 113,
+    "topic_query": "task manager open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/127552249?v=4",
+    "info_url": "https://webrewsoft.com",
+    "official_url": "https://webrewsoft.com",
+    "raw_description": "A Free, open-source Habit tracker app, to-do list and recurring task manager with a built-in focus timer. Track daily habits, tasks and routines, time every session and stay productive offline. Built with Dart, Bloc state management and Hive NoSQL local storage. Cross-platform Android and iOS Flutter mobile productivity app. Star it if useful!",
+    "description": "Perangkat lunak \"Kind-Unes/HabitNow\" dikembangkan oleh Kind-Unes dan ditempatkan pada kategori 01. Produktivitas & Catatan berdasarkan topik penelusuran \"task manager open source\".\n\nRingkasan fungsi dan catatan katalog: A Free, open-source Habit tracker app, to-do list and recurring task manager with a built-in focus timer. Track daily habits, tasks and routines, time every session and stay productive offline. Built with Dart, Bloc state management and Hive NoSQL local storage. Cross-platform Android and iOS Flutter mobile productivity app. Star it if useful!\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Android, iOS, Web; lisensi: Open Source). Bahasa pemrograman utama tercatat Dart. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-04T00:56:22.361Z",
+    "updated_at": "2026-12-08T19:54:50.780Z",
+    "id": "sw_1475738842",
+    "name": "riverstudio29/freepik-ai-pro-2026",
+    "developer": "riverstudio29",
+    "category": "produktivitas-catatan",
+    "category_label": "01. Produktivitas & Catatan",
+    "platforms": [
+      "Windows"
+    ],
+    "license": "Open Source",
+    "language": "Rust",
+    "stars": 330,
+    "topic_query": "productivity tool desktop",
+    "thumbnail": "https://avatars.githubusercontent.com/u/362093332?v=4",
+    "info_url": "https://riverstudio29.github.io/freepik-ai-pro-2026/",
+    "official_url": "https://riverstudio29.github.io/freepik-ai-pro-2026/",
+    "raw_description": "Freepik AI Pro 2026 for Windows 10/11. Generates images from text prompts, edits photos with AI tools and upscales assets for design projects, all inside one desktop workspace.",
+    "description": "Perangkat lunak \"riverstudio29/freepik-ai-pro-2026\" dikembangkan oleh riverstudio29 dan ditempatkan pada kategori 01. Produktivitas & Catatan berdasarkan topik penelusuran \"productivity tool desktop\".\n\nRingkasan fungsi dan catatan katalog: Freepik AI Pro 2026 for Windows 10/11. Generates images from text prompts, edits photos with AI tools and upscales assets for design projects, all inside one desktop workspace.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows; lisensi: Open Source). Bahasa pemrograman utama tercatat Rust. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-08T04:44:33.521Z",
+    "updated_at": "2026-12-08T04:44:33.521Z",
+    "id": "sw_1059061533",
+    "name": "tilaven/tibia-sprites-exporter",
+    "developer": "tilaven",
+    "category": "software-lainnya",
+    "category_label": "08. Perangkat Lunak Lainnya",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "Open Source",
+    "language": "Go",
+    "stars": 19,
+    "topic_query": "cross platform utility",
+    "thumbnail": "https://avatars.githubusercontent.com/u/232970799?v=4",
+    "info_url": "https://github.com/tilaven/tibia-sprites-exporter",
+    "official_url": "https://github.com/tilaven/tibia-sprites-exporter",
+    "raw_description": "A small, fast, and cross-platform CLI utility to extract Tibia client sprite sheets into PNG files and optionally split them into per-sprite PNGs named by their sprite ID.",
+    "description": "Perangkat lunak \"tilaven/tibia-sprites-exporter\" dikembangkan oleh tilaven dan ditempatkan pada kategori 08. Perangkat Lunak Lainnya berdasarkan topik penelusuran \"cross platform utility\".\n\nRingkasan fungsi dan catatan katalog: A small, fast, and cross-platform CLI utility to extract Tibia client sprite sheets into PNG files and optionally split them into per-sprite PNGs named by their sprite ID.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Open Source). Bahasa pemrograman utama tercatat Go. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-08T04:44:29.907Z",
+    "updated_at": "2026-12-08T04:44:29.907Z",
+    "id": "sw_883313110",
+    "name": "GerroDen/atlassian-forge-dev-tools",
+    "developer": "GerroDen",
+    "category": "web-browser-ekstensi",
+    "category_label": "07. Web Tools & Browser",
+    "platforms": [
+      "Web"
+    ],
+    "license": "MIT License",
+    "language": "Vue",
+    "stars": 11,
+    "topic_query": "browser extension tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/9696988?v=4",
+    "info_url": "https://github.com/GerroDen/atlassian-forge-dev-tools",
+    "official_url": "https://github.com/GerroDen/atlassian-forge-dev-tools",
+    "raw_description": "Browser extension for Devtools to inspect Atlassian Forge function calls made via GraphQL APIs in Atlassian Cloud instances.",
+    "description": "Perangkat lunak \"GerroDen/atlassian-forge-dev-tools\" dikembangkan oleh GerroDen dan ditempatkan pada kategori 07. Web Tools & Browser berdasarkan topik penelusuran \"browser extension tool\".\n\nRingkasan fungsi dan catatan katalog: Browser extension for Devtools to inspect Atlassian Forge function calls made via GraphQL APIs in Atlassian Cloud instances.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Web; lisensi: MIT License). Bahasa pemrograman utama tercatat Vue. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-08T04:44:28.087Z",
+    "updated_at": "2026-12-08T04:44:28.087Z",
+    "id": "sw_63553226",
+    "name": "chrisweb/universal-nodejs-scraper",
+    "developer": "chrisweb",
+    "category": "web-browser-ekstensi",
+    "category_label": "07. Web Tools & Browser",
+    "platforms": [
+      "Web"
+    ],
+    "license": "MIT License",
+    "language": "TypeScript",
+    "stars": 6,
+    "topic_query": "web scraper tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/297978?v=4",
+    "info_url": "https://chris.lu/myprojects",
+    "official_url": "https://chris.lu/myprojects",
+    "raw_description": "Universal node.js scraper, is a simple tool to crawl web pages and extract content that can then be stored in csv files (sheets) or directly into a database",
+    "description": "Perangkat lunak \"chrisweb/universal-nodejs-scraper\" dikembangkan oleh chrisweb dan ditempatkan pada kategori 07. Web Tools & Browser berdasarkan topik penelusuran \"web scraper tool\".\n\nRingkasan fungsi dan catatan katalog: Universal node.js scraper, is a simple tool to crawl web pages and extract content that can then be stored in csv files (sheets) or directly into a database\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Web; lisensi: MIT License). Bahasa pemrograman utama tercatat TypeScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
     "added_at": "2026-12-08T04:44:26.321Z",
     "updated_at": "2026-12-08T04:44:26.321Z",
     "id": "sw_1458083942",
