@@ -1,5 +1,68 @@
 [
   {
+    "added_at": "2026-12-04T00:59:59.652Z",
+    "updated_at": "2026-12-09T04:28:01.250Z",
+    "id": "sw_1209282978",
+    "name": "v0id4real/Void-Tools",
+    "developer": "v0id4real",
+    "category": "android-mobile-utility",
+    "category_label": "04. Aplikasi Mobile & Utilitas",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "Open Source",
+    "language": "Python",
+    "stars": 3202,
+    "topic_query": "terminal utility tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/208464924?v=4",
+    "info_url": "https://github.com/v0id4real/Void-Tools",
+    "official_url": "https://github.com/v0id4real/Void-Tools",
+    "raw_description": "Python terminal multitool — OSINT, network utilities, Rich TUI dashboard. Educational use only.",
+    "description": "Perangkat lunak \"v0id4real/Void-Tools\" dikembangkan oleh v0id4real dan ditempatkan pada kategori 04. Aplikasi Mobile & Utilitas berdasarkan topik penelusuran \"terminal utility tool\".\n\nRingkasan fungsi dan catatan katalog: Python terminal multitool — OSINT, network utilities, Rich TUI dashboard. Educational use only.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Open Source). Bahasa pemrograman utama tercatat Python. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-08T19:54:59.890Z",
+    "updated_at": "2026-12-08T19:54:59.890Z",
+    "id": "sw_1486392858",
+    "name": "liebridunin1973/meshmuse",
+    "developer": "liebridunin1973",
+    "category": "developer-ai-otomasi",
+    "category_label": "03. Developer, AI & Otomasi",
+    "platforms": [
+      "Windows"
+    ],
+    "license": "MIT License",
+    "language": "",
+    "stars": 751,
+    "topic_query": "ai assistant local",
+    "thumbnail": "https://avatars.githubusercontent.com/u/355143542?v=4",
+    "info_url": "https://github.com/liebridunin1973/meshmuse",
+    "official_url": "https://github.com/liebridunin1973/meshmuse",
+    "raw_description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+    "description": "Perangkat lunak \"liebridunin1973/meshmuse\" dikembangkan oleh liebridunin1973 dan ditempatkan pada kategori 03. Developer, AI & Otomasi berdasarkan topik penelusuran \"ai assistant local\".\n\nRingkasan fungsi dan catatan katalog: AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows; lisensi: MIT License). Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-04T00:58:33.361Z",
+    "updated_at": "2026-12-08T19:54:59.890Z",
+    "id": "sw_993148803",
+    "name": "Dpro-at/Girru",
+    "developer": "Dpro-at",
+    "category": "developer-ai-otomasi",
+    "category_label": "03. Developer, AI & Otomasi",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "MIT License",
+    "language": "TypeScript",
+    "stars": 1997,
+    "topic_query": "ai assistant local",
+    "thumbnail": "https://avatars.githubusercontent.com/u/172083099?v=4",
+    "info_url": "https://girru.dev",
+    "official_url": "https://girru.dev",
+    "raw_description": "Open-source AI desktop assistant — run local or remote LLMs with privacy-first design and zero setup required.",
+    "description": "Perangkat lunak \"Dpro-at/Girru\" dikembangkan oleh Dpro-at dan ditempatkan pada kategori 03. Developer, AI & Otomasi berdasarkan topik penelusuran \"ai assistant local\".\n\nRingkasan fungsi dan catatan katalog: Open-source AI desktop assistant — run local or remote LLMs with privacy-first design and zero setup required.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: MIT License). Bahasa pemrograman utama tercatat TypeScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
     "added_at": "2026-12-08T19:54:58.122Z",
     "updated_at": "2026-12-08T19:54:58.122Z",
     "id": "sw_1482633283",
