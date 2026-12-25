@@ -1,5 +1,153 @@
 [
   {
+    "added_at": "2026-12-04T16:33:28.110Z",
+    "updated_at": "2026-12-10T12:12:42.282Z",
+    "id": "sw_1404817446",
+    "name": "phantoslayer21/wronggpu",
+    "developer": "phantoslayer21",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Windows"
+    ],
+    "license": "MIT License",
+    "language": "C++",
+    "stars": 18,
+    "topic_query": "game launcher open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/156617979?v=4",
+    "info_url": "https://discord.gg/745z9MfKwm",
+    "official_url": "https://discord.gg/745z9MfKwm",
+    "raw_description": "Open-source (MIT) clean-room runtime for Model M upscaling and Ray Reconstruction on AMD Radeon RX 9000. Launcher sets up each game with OptiScaler. DirectX 12, Windows 10/11. Community project, pre-release.",
+    "description": "Perangkat lunak \"phantoslayer21/wronggpu\" dikembangkan oleh phantoslayer21 dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"game launcher open source\".\n\nRingkasan fungsi dan catatan katalog: Open-source (MIT) clean-room runtime for Model M upscaling and Ray Reconstruction on AMD Radeon RX 9000. Launcher sets up each game with OptiScaler. DirectX 12, Windows 10/11. Community project, pre-release.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows; lisensi: MIT License). Bahasa pemrograman utama tercatat C++. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-04T16:33:28.110Z",
+    "updated_at": "2026-12-10T12:12:42.282Z",
+    "id": "sw_1165000042",
+    "name": "filippobrundia/WinOpt",
+    "developer": "filippobrundia",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Windows"
+    ],
+    "license": "MIT License",
+    "language": "PowerShell",
+    "stars": 17,
+    "topic_query": "game launcher open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/226780967?v=4",
+    "info_url": "https://github.com/filippobrundia/WinOpt",
+    "official_url": "https://github.com/filippobrundia/WinOpt",
+    "raw_description": "WinOpt 2.5: Suite modulare per ottimizzare Windows 11. 🚀 Privacy estrema (No Recall/AI/Telemetria), performance SSD-aware, DNS over HTTPS e debloat profondo. Sicura e trasparente: crea punti di ripristino e backup JSONL automatici. Ideale per gamer e power user. Include guida tecnica e launcher intuitivo. Open Source.",
+    "description": "Perangkat lunak \"filippobrundia/WinOpt\" dikembangkan oleh filippobrundia dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"game launcher open source\".\n\nRingkasan fungsi dan catatan katalog: WinOpt 2.5: Suite modulare per ottimizzare Windows 11. 🚀 Privacy estrema (No Recall/AI/Telemetria), performance SSD-aware, DNS over HTTPS e debloat profondo. Sicura e trasparente: crea punti di ripristino e backup JSONL automatici. Ideale per gamer e power user. Include guida tecnica e launcher intuitivo. Open Source.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows; lisensi: MIT License). Bahasa pemrograman utama tercatat PowerShell. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-10T12:12:36.635Z",
+    "updated_at": "2026-12-10T12:12:36.635Z",
+    "id": "sw_1489877704",
+    "name": "entitydeputygateway/motionsource-android-controller",
+    "developer": "entitydeputygateway",
+    "category": "android-mobile-utility",
+    "category_label": "04. Aplikasi Mobile & Utilitas",
+    "platforms": [
+      "Android"
+    ],
+    "license": "Open Source",
+    "language": "Rust",
+    "stars": 32,
+    "topic_query": "android utility tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/351920269?v=4",
+    "info_url": "https://github.com/entitydeputygateway/motionsource-android-controller",
+    "official_url": "https://github.com/entitydeputygateway/motionsource-android-controller",
+    "raw_description": "MotionSource Android Controller is a network telemetry utility that streams real-time accelerometer and gyroscope sensor data from Android smartphones to PC emulators over Wi-Fi. Gamers use this tool to enable motion controls and tilt aiming in desktop gaming setups.",
+    "description": "Perangkat lunak \"entitydeputygateway/motionsource-android-controller\" dikembangkan oleh entitydeputygateway dan ditempatkan pada kategori 04. Aplikasi Mobile & Utilitas berdasarkan topik penelusuran \"android utility tool\".\n\nRingkasan fungsi dan catatan katalog: MotionSource Android Controller is a network telemetry utility that streams real-time accelerometer and gyroscope sensor data from Android smartphones to PC emulators over Wi-Fi. Gamers use this tool to enable motion controls and tilt aiming in desktop gaming setups.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Android; lisensi: Open Source). Bahasa pemrograman utama tercatat Rust. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-04T04:55:06.815Z",
+    "updated_at": "2026-12-09T22:58:03.815Z",
+    "id": "sw_1457838034",
+    "name": "Toom68/cadence",
+    "developer": "Toom68",
+    "category": "desain-video-audio",
+    "category_label": "02. Desain, Video & Audio",
+    "platforms": [
+      "Windows",
+      "macOS"
+    ],
+    "license": "Open Source",
+    "language": "Rust",
+    "stars": 1,
+    "topic_query": "audio synthesizer studio",
+    "thumbnail": "https://avatars.githubusercontent.com/u/176476987?v=4",
+    "info_url": "https://github.com/Toom68/cadence/releases/latest",
+    "official_url": "https://github.com/Toom68/cadence/releases/latest",
+    "raw_description": "A focused songwriting studio for electronic musicians — native Rust sequencer for Windows and macOS. Step sequencer, piano roll, arranger, mixer with FX & buses, 203 bundled instruments, SoundFont + WAV import, WAV/stems/MIDI export. Offline, no account.",
+    "description": "Perangkat lunak \"Toom68/cadence\" dikembangkan oleh Toom68 dan ditempatkan pada kategori 02. Desain, Video & Audio berdasarkan topik penelusuran \"audio synthesizer studio\".\n\nRingkasan fungsi dan catatan katalog: A focused songwriting studio for electronic musicians — native Rust sequencer for Windows and macOS. Step sequencer, piano roll, arranger, mixer with FX & buses, 203 bundled instruments, SoundFont + WAV import, WAV/stems/MIDI export. Offline, no account.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows, macOS; lisensi: Open Source). Bahasa pemrograman utama tercatat Rust. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-09T22:57:56.625Z",
+    "updated_at": "2026-12-09T22:57:56.625Z",
+    "id": "sw_1489837365",
+    "name": "SlateGunnerWarm/windows-window-hider",
+    "developer": "SlateGunnerWarm",
+    "category": "produktivitas-catatan",
+    "category_label": "01. Produktivitas & Catatan",
+    "platforms": [
+      "Windows"
+    ],
+    "license": "Open Source",
+    "language": "Python",
+    "stars": 25,
+    "topic_query": "productivity tool desktop",
+    "thumbnail": "https://avatars.githubusercontent.com/u/351918942?v=4",
+    "info_url": "https://github.com/SlateGunnerWarm/windows-window-hider",
+    "official_url": "https://github.com/SlateGunnerWarm/windows-window-hider",
+    "raw_description": "Windows Window Hider is a lightweight desktop productivity utility designed to conceal active application windows, minimize clutter, and run background processes discreetly from the system tray. Power users and multitaskers rely on this tool to organize crowded workspaces, protect on-screen privacy, and toggle window visibility via custom hotkeys.",
+    "description": "Perangkat lunak \"SlateGunnerWarm/windows-window-hider\" dikembangkan oleh SlateGunnerWarm dan ditempatkan pada kategori 01. Produktivitas & Catatan berdasarkan topik penelusuran \"productivity tool desktop\".\n\nRingkasan fungsi dan catatan katalog: Windows Window Hider is a lightweight desktop productivity utility designed to conceal active application windows, minimize clutter, and run background processes discreetly from the system tray. Power users and multitaskers rely on this tool to organize crowded workspaces, protect on-screen privacy, and toggle window visibility via custom hotkeys.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows; lisensi: Open Source). Bahasa pemrograman utama tercatat Python. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-04T04:54:59.190Z",
+    "updated_at": "2026-12-09T22:57:56.625Z",
+    "id": "sw_1320377052",
+    "name": "digistoremaster/remote-desktop-monitor",
+    "developer": "digistoremaster",
+    "category": "produktivitas-catatan",
+    "category_label": "01. Produktivitas & Catatan",
+    "platforms": [
+      "Windows"
+    ],
+    "license": "Open Source",
+    "language": "",
+    "stars": 35,
+    "topic_query": "productivity tool desktop",
+    "thumbnail": "https://avatars.githubusercontent.com/u/307058414?v=4",
+    "info_url": "https://github.com/digistoremaster/remote-desktop-monitor",
+    "official_url": "https://github.com/digistoremaster/remote-desktop-monitor",
+    "raw_description": "A lightweight Windows PC remote screen monitoring and endpoint activity audit tool. Fast setup, live screen streaming, and silent background operations.",
+    "description": "Perangkat lunak \"digistoremaster/remote-desktop-monitor\" dikembangkan oleh digistoremaster dan ditempatkan pada kategori 01. Produktivitas & Catatan berdasarkan topik penelusuran \"productivity tool desktop\".\n\nRingkasan fungsi dan catatan katalog: A lightweight Windows PC remote screen monitoring and endpoint activity audit tool. Fast setup, live screen streaming, and silent background operations.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows; lisensi: Open Source). Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-04T01:00:18.908Z",
+    "updated_at": "2026-12-09T04:28:17.659Z",
+    "id": "sw_1206028476",
+    "name": "fitchmultz/pi-agent-browser-native",
+    "developer": "fitchmultz",
+    "category": "web-browser-ekstensi",
+    "category_label": "07. Web Tools & Browser",
+    "platforms": [
+      "Web"
+    ],
+    "license": "MIT License",
+    "language": "TypeScript",
+    "stars": 266,
+    "topic_query": "browser extension tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/57411549?v=4",
+    "info_url": "https://github.com/fitchmultz/pi-agent-browser-native",
+    "official_url": "https://github.com/fitchmultz/pi-agent-browser-native",
+    "raw_description": "pi extension that exposes agent-browser as a native tool for browser automation",
+    "description": "Perangkat lunak \"fitchmultz/pi-agent-browser-native\" dikembangkan oleh fitchmultz dan ditempatkan pada kategori 07. Web Tools & Browser berdasarkan topik penelusuran \"browser extension tool\".\n\nRingkasan fungsi dan catatan katalog: pi extension that exposes agent-browser as a native tool for browser automation\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Web; lisensi: MIT License). Bahasa pemrograman utama tercatat TypeScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
     "added_at": "2026-12-04T00:59:59.652Z",
     "updated_at": "2026-12-09T04:28:01.250Z",
     "id": "sw_1209282978",
