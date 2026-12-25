@@ -1,5 +1,69 @@
 [
   {
+    "added_at": "2026-12-08T19:54:58.122Z",
+    "updated_at": "2026-12-08T19:54:58.122Z",
+    "id": "sw_1482633283",
+    "name": "aikayaest/Project-Virgo-Studio",
+    "developer": "aikayaest",
+    "category": "desain-video-audio",
+    "category_label": "02. Desain, Video & Audio",
+    "platforms": [
+      "Windows",
+      "Web"
+    ],
+    "license": "MIT License",
+    "language": "Rust",
+    "stars": 2,
+    "topic_query": "audio synthesizer studio",
+    "thumbnail": "https://avatars.githubusercontent.com/u/343077109?v=4",
+    "info_url": "https://github.com/aikayaest/Project-Virgo-Studio",
+    "official_url": "https://github.com/aikayaest/Project-Virgo-Studio",
+    "raw_description": "Free, open-source music studio for Windows (Early Alpha) — multi-track DAW, isolated CLAP/VST3 plugins, local AI singing vocals, WebGL music visualizer, and live MCP agent control.",
+    "description": "Perangkat lunak \"aikayaest/Project-Virgo-Studio\" dikembangkan oleh aikayaest dan ditempatkan pada kategori 02. Desain, Video & Audio berdasarkan topik penelusuran \"audio synthesizer studio\".\n\nRingkasan fungsi dan catatan katalog: Free, open-source music studio for Windows (Early Alpha) — multi-track DAW, isolated CLAP/VST3 plugins, local AI singing vocals, WebGL music visualizer, and live MCP agent control.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows, Web; lisensi: MIT License). Bahasa pemrograman utama tercatat Rust. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-04T00:57:38.361Z",
+    "updated_at": "2026-12-08T19:54:56.269Z",
+    "id": "sw_1472263303",
+    "name": "PoojaCruz/topaz-studio",
+    "developer": "PoojaCruz",
+    "category": "desain-video-audio",
+    "category_label": "02. Desain, Video & Audio",
+    "platforms": [
+      "Windows"
+    ],
+    "license": "Open Source",
+    "language": "Rust",
+    "stars": 332,
+    "topic_query": "image editor tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/359694129?v=4",
+    "info_url": "https://poojacruz.github.io/topaz-studio/",
+    "official_url": "https://poojacruz.github.io/topaz-studio/",
+    "raw_description": "Topaz Studio: AI-powered photo and image editor for Windows 10/11, with layered effect stacks, brush-based selective adjustments, presets and masking tools for photography retouching and print workflows.",
+    "description": "Perangkat lunak \"PoojaCruz/topaz-studio\" dikembangkan oleh PoojaCruz dan ditempatkan pada kategori 02. Desain, Video & Audio berdasarkan topik penelusuran \"image editor tool\".\n\nRingkasan fungsi dan catatan katalog: Topaz Studio: AI-powered photo and image editor for Windows 10/11, with layered effect stacks, brush-based selective adjustments, presets and masking tools for photography retouching and print workflows.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows; lisensi: Open Source). Bahasa pemrograman utama tercatat Rust. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-04T00:56:52.361Z",
+    "updated_at": "2026-12-08T19:54:52.690Z",
+    "id": "sw_1448633596",
+    "name": "teydra/OpenAutark",
+    "developer": "teydra",
+    "category": "produktivitas-catatan",
+    "category_label": "01. Produktivitas & Catatan",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "Apache License 2.0",
+    "language": "TypeScript",
+    "stars": 43,
+    "topic_query": "task manager open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/228184346?v=4",
+    "info_url": "https://openautark.com",
+    "official_url": "https://openautark.com",
+    "raw_description": "Open-source desktop app for an AI team: manager, specialist agents, memory and tasks. Runs on your PC; bring your own model access.",
+    "description": "Perangkat lunak \"teydra/OpenAutark\" dikembangkan oleh teydra dan ditempatkan pada kategori 01. Produktivitas & Catatan berdasarkan topik penelusuran \"task manager open source\".\n\nRingkasan fungsi dan catatan katalog: Open-source desktop app for an AI team: manager, specialist agents, memory and tasks. Runs on your PC; bring your own model access.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Apache License 2.0). Bahasa pemrograman utama tercatat TypeScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
     "added_at": "2026-12-04T00:56:47.361Z",
     "updated_at": "2026-12-08T19:54:52.689Z",
     "id": "sw_753860682",
