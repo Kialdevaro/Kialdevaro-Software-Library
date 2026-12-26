@@ -1,5 +1,194 @@
 [
   {
+    "added_at": "2026-12-15T17:44:38.259Z",
+    "updated_at": "2026-12-15T17:44:38.259Z",
+    "id": "sw_1478803335",
+    "name": "elvin-li/unihome",
+    "developer": "elvin-li",
+    "category": "developer-ai-otomasi",
+    "category_label": "03. Developer, AI & Otomasi",
+    "platforms": [
+      "Web"
+    ],
+    "license": "Open Source",
+    "language": "Python",
+    "stars": 82,
+    "topic_query": "ai assistant local",
+    "thumbnail": "https://avatars.githubusercontent.com/u/32921904?v=4",
+    "info_url": "https://github.com/elvin-li/unihome",
+    "official_url": "https://github.com/elvin-li/unihome",
+    "raw_description": "本地优先、亚 5ms 零外部依赖的全屋多生态 Home Assistant 集成：小米/MIoT（BLE Mesh 集群主备/重置自愈/就近入房）、绿米、格力、美的、大金、奥克斯/博联、涂鸦、海尔、博西、中弘、TP-Link/Tapo、Shelly、Yeelight、WiZ、Hue、原画 WebRTC 视频、设备页自定义视图、电网与 AI | Local-first sub-5ms HA integration (15+ LAN brands, WebRTC, Mesh cluster/self-heal & AI)",
+    "description": "Perangkat lunak \"elvin-li/unihome\" dikembangkan oleh elvin-li dan ditempatkan pada kategori 03. Developer, AI & Otomasi berdasarkan topik penelusuran \"ai assistant local\".\n\nRingkasan fungsi dan catatan katalog: 本地优先、亚 5ms 零外部依赖的全屋多生态 Home Assistant 集成：小米/MIoT（BLE Mesh 集群主备/重置自愈/就近入房）、绿米、格力、美的、大金、奥克斯/博联、涂鸦、海尔、博西、中弘、TP-Link/Tapo、Shelly、Yeelight、WiZ、Hue、原画 WebRTC 视频、设备页自定义视图、电网与 AI | Local-first sub-5ms HA integration (15+ LAN brands, WebRTC, Mesh cluster/self-heal & AI)\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Web; lisensi: Open Source). Bahasa pemrograman utama tercatat Python. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-15T17:44:34.915Z",
+    "updated_at": "2026-12-15T17:44:34.915Z",
+    "id": "sw_1359405873",
+    "name": "Saeed-gondle/toolify-free-ai-tools-and-utilities",
+    "developer": "Saeed-gondle",
+    "category": "desain-video-audio",
+    "category_label": "02. Desain, Video & Audio",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "MIT License",
+    "language": "",
+    "stars": 4,
+    "topic_query": "image editor tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/143780258?v=4",
+    "info_url": "https://toolify.studio",
+    "official_url": "https://toolify.studio",
+    "raw_description": "312+ free online tools — AI writer, image editor, PDF converter, JSON formatter & more. No signup, no credit card. Visit toolify.studio",
+    "description": "Perangkat lunak \"Saeed-gondle/toolify-free-ai-tools-and-utilities\" dikembangkan oleh Saeed-gondle dan ditempatkan pada kategori 02. Desain, Video & Audio berdasarkan topik penelusuran \"image editor tool\".\n\nRingkasan fungsi dan catatan katalog: 312+ free online tools — AI writer, image editor, PDF converter, JSON formatter & more. No signup, no credit card. Visit toolify.studio\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: MIT License). Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-15T17:44:34.915Z",
+    "updated_at": "2026-12-15T17:44:34.915Z",
+    "id": "sw_1021183373",
+    "name": "bebemdjd/MedMaskEditor",
+    "developer": "bebemdjd",
+    "category": "desain-video-audio",
+    "category_label": "02. Desain, Video & Audio",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "Open Source",
+    "language": "Python",
+    "stars": 4,
+    "topic_query": "image editor tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/112637309?v=4",
+    "info_url": "https://github.com/bebemdjd/MedMaskEditor",
+    "official_url": "https://github.com/bebemdjd/MedMaskEditor",
+    "raw_description": "A Python-based GUI application for medical image mask correction and annotation. This tool allows users to load original images and their corresponding masks, and provides intuitive editing capabilities to refine mask boundaries for better accuracy in medical image analysis.",
+    "description": "Perangkat lunak \"bebemdjd/MedMaskEditor\" dikembangkan oleh bebemdjd dan ditempatkan pada kategori 02. Desain, Video & Audio berdasarkan topik penelusuran \"image editor tool\".\n\nRingkasan fungsi dan catatan katalog: A Python-based GUI application for medical image mask correction and annotation. This tool allows users to load original images and their corresponding masks, and provides intuitive editing capabilities to refine mask boundaries for better accuracy in medical image analysis.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Open Source). Bahasa pemrograman utama tercatat Python. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T01:38:42.963Z",
+    "updated_at": "2026-12-14T20:15:23.072Z",
+    "id": "sw_1467677224",
+    "name": "cutweave/cutweave",
+    "developer": "cutweave",
+    "category": "desain-video-audio",
+    "category_label": "02. Desain, Video & Audio",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "GNU General Public License v3.0",
+    "language": "Rust",
+    "stars": 13,
+    "topic_query": "video editor open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/359879357?v=4",
+    "info_url": "https://github.com/cutweave",
+    "official_url": "https://github.com/cutweave",
+    "raw_description": "The open-source video editor for creators and their AI agents. Rust engine, full MCP control, any AI model, plugins everywhere.",
+    "description": "Perangkat lunak \"cutweave/cutweave\" dikembangkan oleh cutweave dan ditempatkan pada kategori 02. Desain, Video & Audio berdasarkan topik penelusuran \"video editor open source\".\n\nRingkasan fungsi dan catatan katalog: The open-source video editor for creators and their AI agents. Rust engine, full MCP control, any AI model, plugins everywhere.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: GNU General Public License v3.0). Bahasa pemrograman utama tercatat Rust. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T01:38:42.963Z",
+    "updated_at": "2026-12-14T20:15:23.072Z",
+    "id": "sw_1256742259",
+    "name": "kwakseongjae/dawn-cut",
+    "developer": "kwakseongjae",
+    "category": "desain-video-audio",
+    "category_label": "02. Desain, Video & Audio",
+    "platforms": [
+      "Web"
+    ],
+    "license": "MIT License",
+    "language": "TypeScript",
+    "stars": 13,
+    "topic_query": "video editor open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/87296259?v=4",
+    "info_url": "https://github.com/kwakseongjae/dawn-cut",
+    "official_url": "https://github.com/kwakseongjae/dawn-cut",
+    "raw_description": "Open-source, 100% local AI video editor — text-based editing, Korean auto-subtitles, auto silence removal, color/reframe/overlays, one-click style packs. No cloud, no account, no watermark.",
+    "description": "Perangkat lunak \"kwakseongjae/dawn-cut\" dikembangkan oleh kwakseongjae dan ditempatkan pada kategori 02. Desain, Video & Audio berdasarkan topik penelusuran \"video editor open source\".\n\nRingkasan fungsi dan catatan katalog: Open-source, 100% local AI video editor — text-based editing, Korean auto-subtitles, auto silence removal, color/reframe/overlays, one-click style packs. No cloud, no account, no watermark.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Web; lisensi: MIT License). Bahasa pemrograman utama tercatat TypeScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T01:38:41.321Z",
+    "updated_at": "2026-12-14T20:15:21.445Z",
+    "id": "sw_1311889134",
+    "name": "MaxV16/PrysmNoteCommunity",
+    "developer": "MaxV16",
+    "category": "produktivitas-catatan",
+    "category_label": "01. Produktivitas & Catatan",
+    "platforms": [
+      "Web"
+    ],
+    "license": "Open Source",
+    "language": "TypeScript",
+    "stars": 1,
+    "topic_query": "task manager open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/174884633?v=4",
+    "info_url": "https://prysmnote.com",
+    "official_url": "https://prysmnote.com",
+    "raw_description": "Open-source AI task manager with a timeline, linked notes, habits and focus. Self-host with Docker or use the hosted app.",
+    "description": "Perangkat lunak \"MaxV16/PrysmNoteCommunity\" dikembangkan oleh MaxV16 dan ditempatkan pada kategori 01. Produktivitas & Catatan berdasarkan topik penelusuran \"task manager open source\".\n\nRingkasan fungsi dan catatan katalog: Open-source AI task manager with a timeline, linked notes, habits and focus. Self-host with Docker or use the hosted app.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Web; lisensi: Open Source). Bahasa pemrograman utama tercatat TypeScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T01:38:26.957Z",
+    "updated_at": "2026-12-14T20:15:06.145Z",
+    "id": "sw_1371400180",
+    "name": "octantes/scavenger",
+    "developer": "octantes",
+    "category": "web-browser-ekstensi",
+    "category_label": "07. Web Tools & Browser",
+    "platforms": [
+      "Web"
+    ],
+    "license": "Apache License 2.0",
+    "language": "JavaScript",
+    "stars": 10,
+    "topic_query": "web scraper tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/82892379?v=4",
+    "info_url": "https://octantes.github.io/scavenger/",
+    "official_url": "https://octantes.github.io/scavenger/",
+    "raw_description": "Three single-file tools to hotwire the entire web! Every page is a component repository for your projects - steal a piece, rewire it, keep it forever as portable HTML.",
+    "description": "Perangkat lunak \"octantes/scavenger\" dikembangkan oleh octantes dan ditempatkan pada kategori 07. Web Tools & Browser berdasarkan topik penelusuran \"web scraper tool\".\n\nRingkasan fungsi dan catatan katalog: Three single-file tools to hotwire the entire web! Every page is a component repository for your projects - steal a piece, rewire it, keep it forever as portable HTML.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Web; lisensi: Apache License 2.0). Bahasa pemrograman utama tercatat JavaScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-14T02:58:31.110Z",
+    "updated_at": "2026-12-14T02:58:31.110Z",
+    "id": "sw_1462090277",
+    "name": "IdentityDruid/Veriato-Vision-2026",
+    "developer": "IdentityDruid",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "Open Source",
+    "language": "",
+    "stars": 1,
+    "topic_query": "screen recorder tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/354321316?v=4",
+    "info_url": "https://github.com/IdentityDruid/Veriato-Vision-2026",
+    "official_url": "https://github.com/IdentityDruid/Veriato-Vision-2026",
+    "raw_description": "Veriato Vision 2026 Repack Monitoring Recorder Vision Silent Tracker Detector Patch Workplace Activity Logger Screen Capture Tool Version",
+    "description": "Perangkat lunak \"IdentityDruid/Veriato-Vision-2026\" dikembangkan oleh IdentityDruid dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"screen recorder tool\".\n\nRingkasan fungsi dan catatan katalog: Veriato Vision 2026 Repack Monitoring Recorder Vision Silent Tracker Detector Patch Workplace Activity Logger Screen Capture Tool Version\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Open Source). Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-13T08:19:11.436Z",
+    "updated_at": "2026-12-13T08:19:11.436Z",
+    "id": "sw_1491602023",
+    "name": "burrowbrawlerpour/ahk-v2-tool",
+    "developer": "burrowbrawlerpour",
+    "category": "developer-ai-otomasi",
+    "category_label": "03. Developer, AI & Otomasi",
+    "platforms": [
+      "Windows"
+    ],
+    "license": "Open Source",
+    "language": "Rust",
+    "stars": 38,
+    "topic_query": "workflow automation tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/362961021?v=4",
+    "info_url": "https://github.com/burrowbrawlerpour/ahk-v2-tool",
+    "official_url": "https://github.com/burrowbrawlerpour/ahk-v2-tool",
+    "raw_description": "AutoHotkey v2 is an open-source, object-oriented scripting language and runtime engine for Windows that automates GUI workflows, custom hotkeys, hotstrings, window management, and COM/UI Automation tasks—and is also utilized to build gaming macros, auto-clickers, and input-gating bypasses.",
+    "description": "Perangkat lunak \"burrowbrawlerpour/ahk-v2-tool\" dikembangkan oleh burrowbrawlerpour dan ditempatkan pada kategori 03. Developer, AI & Otomasi berdasarkan topik penelusuran \"workflow automation tool\".\n\nRingkasan fungsi dan catatan katalog: AutoHotkey v2 is an open-source, object-oriented scripting language and runtime engine for Windows that automates GUI workflows, custom hotkeys, hotstrings, window management, and COM/UI Automation tasks—and is also utilized to build gaming macros, auto-clickers, and input-gating bypasses.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows; lisensi: Open Source). Bahasa pemrograman utama tercatat Rust. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
     "added_at": "2026-12-06T04:58:31.584Z",
     "updated_at": "2026-12-13T08:19:04.586Z",
     "id": "sw_1166029702",
@@ -1189,27 +1378,6 @@
     "official_url": "https://probelabs.com/visor",
     "raw_description": "Visor — AI workflow engine for code review, assistants, and automation. Orchestrates checks, MCP tools, and AI providers with YAML-driven pipelines. Runs as GitHub Action, CLI, Slack bot, or HTTP API.",
     "description": "Perangkat lunak \"probelabs/visor\" dikembangkan oleh probelabs dan ditempatkan pada kategori 03. Developer, AI & Otomasi berdasarkan topik penelusuran \"workflow automation tool\".\n\nRingkasan fungsi dan catatan katalog: Visor — AI workflow engine for code review, assistants, and automation. Orchestrates checks, MCP tools, and AI providers with YAML-driven pipelines. Runs as GitHub Action, CLI, Slack bot, or HTTP API.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: MIT License). Bahasa pemrograman utama tercatat TypeScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
-  },
-  {
-    "added_at": "2026-12-07T14:29:31.681Z",
-    "updated_at": "2026-12-07T14:29:31.681Z",
-    "id": "sw_894657429",
-    "name": "1hehaq/oty",
-    "developer": "1hehaq",
-    "category": "developer-ai-otomasi",
-    "category_label": "03. Developer, AI & Otomasi",
-    "platforms": [
-      "Multi-Platform"
-    ],
-    "license": "BSD 3-Clause \"New\" or \"Revised\" License",
-    "language": "Python",
-    "stars": 28,
-    "topic_query": "workflow automation tool",
-    "thumbnail": "https://avatars.githubusercontent.com/u/162917546?v=4",
-    "info_url": "https://reconhawk.pages.dev",
-    "official_url": "https://reconhawk.pages.dev",
-    "raw_description": "Oty is a fast, customizable, CLI tool designed to streamline your Bug Bounty and Pentesting workflows. Powered by a simple yet flexible YAML based DSL, Oty allows you to integrate your tools into it",
-    "description": "Perangkat lunak \"1hehaq/oty\" dikembangkan oleh 1hehaq dan ditempatkan pada kategori 03. Developer, AI & Otomasi berdasarkan topik penelusuran \"workflow automation tool\".\n\nRingkasan fungsi dan catatan katalog: Oty is a fast, customizable, CLI tool designed to streamline your Bug Bounty and Pentesting workflows. Powered by a simple yet flexible YAML based DSL, Oty allows you to integrate your tools into it\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: BSD 3-Clause \"New\" or \"Revised\" License). Bahasa pemrograman utama tercatat Python. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
   },
   {
     "added_at": "2026-12-07T14:29:31.681Z",
