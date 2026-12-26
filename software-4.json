@@ -1,5 +1,71 @@
 [
   {
+    "added_at": "2026-12-06T04:58:31.584Z",
+    "updated_at": "2026-12-13T08:19:04.586Z",
+    "id": "sw_1166029702",
+    "name": "jephersonRD/FlinChop",
+    "developer": "jephersonRD",
+    "category": "desain-video-audio",
+    "category_label": "02. Desain, Video & Audio",
+    "platforms": [
+      "Android",
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "license": "Apache License 2.0",
+    "language": "CSS",
+    "stars": 26,
+    "topic_query": "video editor open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/174030352?v=4",
+    "info_url": "https://github.com/jephersonRD/FlinChop",
+    "official_url": "https://github.com/jephersonRD/FlinChop",
+    "raw_description": "Editor de video e imágenes con IA - Ligero, moderno y 100% gratis. La alternativa open source a CapCut y Filmora para Windows, Linux, macOS y Android.",
+    "description": "Perangkat lunak \"jephersonRD/FlinChop\" dikembangkan oleh jephersonRD dan ditempatkan pada kategori 02. Desain, Video & Audio berdasarkan topik penelusuran \"video editor open source\".\n\nRingkasan fungsi dan catatan katalog: Editor de video e imágenes con IA - Ligero, moderno y 100% gratis. La alternativa open source a CapCut y Filmora para Windows, Linux, macOS y Android.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Android, Windows, macOS, Linux; lisensi: Apache License 2.0). Bahasa pemrograman utama tercatat CSS. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-05T12:48:47.405Z",
+    "updated_at": "2026-12-12T01:00:22.718Z",
+    "id": "sw_998290354",
+    "name": "Clarru/dcyde",
+    "developer": "Clarru",
+    "category": "produktivitas-catatan",
+    "category_label": "01. Produktivitas & Catatan",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "MIT License",
+    "language": "TypeScript",
+    "stars": 3,
+    "topic_query": "task manager open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/46570067?v=4",
+    "info_url": "https://github.com/Clarru/dcyde",
+    "official_url": "https://github.com/Clarru/dcyde",
+    "raw_description": "Open Source Eisenhower Matrix Task Manager",
+    "description": "Perangkat lunak \"Clarru/dcyde\" dikembangkan oleh Clarru dan ditempatkan pada kategori 01. Produktivitas & Catatan berdasarkan topik penelusuran \"task manager open source\".\n\nRingkasan fungsi dan catatan katalog: Open Source Eisenhower Matrix Task Manager\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: MIT License). Bahasa pemrograman utama tercatat TypeScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-05T02:10:48.117Z",
+    "updated_at": "2026-12-11T07:53:46.366Z",
+    "id": "sw_1428158096",
+    "name": "MehulK-techie/fedora-workstation-config",
+    "developer": "MehulK-techie",
+    "category": "produktivitas-catatan",
+    "category_label": "01. Produktivitas & Catatan",
+    "platforms": [
+      "Linux"
+    ],
+    "license": "MIT License",
+    "language": "JavaScript",
+    "stars": 5,
+    "topic_query": "productivity tool desktop",
+    "thumbnail": "https://avatars.githubusercontent.com/u/314113774?v=4",
+    "info_url": "https://github.com/MehulK-techie/fedora-workstation-config",
+    "official_url": "https://github.com/MehulK-techie/fedora-workstation-config",
+    "raw_description": "Automated setup to turn a fresh Fedora install into a snappy daily driver. Comes with face unlock, better shortcuts, dock tweaks, and lightweight desktop tools.",
+    "description": "Perangkat lunak \"MehulK-techie/fedora-workstation-config\" dikembangkan oleh MehulK-techie dan ditempatkan pada kategori 01. Produktivitas & Catatan berdasarkan topik penelusuran \"productivity tool desktop\".\n\nRingkasan fungsi dan catatan katalog: Automated setup to turn a fresh Fedora install into a snappy daily driver. Comes with face unlock, better shortcuts, dock tweaks, and lightweight desktop tools.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Linux; lisensi: MIT License). Bahasa pemrograman utama tercatat JavaScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
     "added_at": "2026-12-04T16:33:28.110Z",
     "updated_at": "2026-12-10T12:12:42.282Z",
     "id": "sw_1404817446",
