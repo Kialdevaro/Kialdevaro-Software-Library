@@ -2,6 +2,91 @@
   {
     "added_at": "2026-12-07T14:29:45.119Z",
     "updated_at": "2026-12-15T17:44:53.491Z",
+    "id": "sw_1343761124",
+    "name": "Fairbycollar/screen-recorder-ultra",
+    "developer": "Fairbycollar",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Windows"
+    ],
+    "license": "Open Source",
+    "language": "",
+    "stars": 0,
+    "topic_query": "screen recorder tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/311792166?v=4",
+    "info_url": "https://github.com/Fairbycollar/screen-recorder-ultra",
+    "official_url": "https://github.com/Fairbycollar/screen-recorder-ultra",
+    "raw_description": "Screen Recorder Ultra — free Windows utility tool",
+    "description": "Perangkat lunak \"Fairbycollar/screen-recorder-ultra\" dikembangkan oleh Fairbycollar dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"screen recorder tool\".\n\nRingkasan fungsi dan catatan katalog: Screen Recorder Ultra — free Windows utility tool\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows; lisensi: Open Source). Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:45.119Z",
+    "updated_at": "2026-12-15T17:44:53.491Z",
+    "id": "sw_1041614067",
+    "name": "AjayUppari/ScreenRecorder",
+    "developer": "AjayUppari",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "Open Source",
+    "language": "Python",
+    "stars": 0,
+    "topic_query": "screen recorder tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/129846209?v=4",
+    "info_url": "https://github.com/AjayUppari/ScreenRecorder",
+    "official_url": "https://github.com/AjayUppari/ScreenRecorder",
+    "raw_description": "Screen recorder with circular buffer which acts as CC camera. This tool helps QA team to find critical bugs and helps to focus only on testing and prevents to focus on preparing documents",
+    "description": "Perangkat lunak \"AjayUppari/ScreenRecorder\" dikembangkan oleh AjayUppari dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"screen recorder tool\".\n\nRingkasan fungsi dan catatan katalog: Screen recorder with circular buffer which acts as CC camera. This tool helps QA team to find critical bugs and helps to focus only on testing and prevents to focus on preparing documents\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Open Source). Bahasa pemrograman utama tercatat Python. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:45.119Z",
+    "updated_at": "2026-12-15T17:44:53.491Z",
+    "id": "sw_848722412",
+    "name": "lemon837/ScreenRecorder",
+    "developer": "lemon837",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "Open Source",
+    "language": "Python",
+    "stars": 0,
+    "topic_query": "screen recorder tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/105208298?v=4",
+    "info_url": "https://github.com/lemon837/ScreenRecorder",
+    "official_url": "https://github.com/lemon837/ScreenRecorder",
+    "raw_description": "A tool for the video game Dead by Daylight that records the users screen, creates consistent HUD-based display, and provides real-time information that the game does not usually provide.",
+    "description": "Perangkat lunak \"lemon837/ScreenRecorder\" dikembangkan oleh lemon837 dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"screen recorder tool\".\n\nRingkasan fungsi dan catatan katalog: A tool for the video game Dead by Daylight that records the users screen, creates consistent HUD-based display, and provides real-time information that the game does not usually provide.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Open Source). Bahasa pemrograman utama tercatat Python. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:45.119Z",
+    "updated_at": "2026-12-15T17:44:53.491Z",
+    "id": "sw_605227818",
+    "name": "ipliu/screen-recorder",
+    "developer": "ipliu",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Windows",
+      "macOS"
+    ],
+    "license": "Open Source",
+    "language": "",
+    "stars": 0,
+    "topic_query": "screen recorder tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/60635871?v=4",
+    "info_url": "https://github.com/ipliu/screen-recorder",
+    "official_url": "https://github.com/ipliu/screen-recorder",
+    "raw_description": "A tool that allows you to record your screen on Windows 10 and MacOS.",
+    "description": "Perangkat lunak \"ipliu/screen-recorder\" dikembangkan oleh ipliu dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"screen recorder tool\".\n\nRingkasan fungsi dan catatan katalog: A tool that allows you to record your screen on Windows 10 and MacOS.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows, macOS; lisensi: Open Source). Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:45.119Z",
+    "updated_at": "2026-12-15T17:44:53.491Z",
     "id": "sw_523939849",
     "name": "kuanth2022code/-Orso---Screen-Recorder-Annotation-Tool",
     "developer": "kuanth2022code",
