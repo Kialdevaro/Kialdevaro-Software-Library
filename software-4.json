@@ -1,5 +1,89 @@
 [
   {
+    "added_at": "2026-12-07T14:29:45.119Z",
+    "updated_at": "2026-12-15T17:44:53.491Z",
+    "id": "sw_523939849",
+    "name": "kuanth2022code/-Orso---Screen-Recorder-Annotation-Tool",
+    "developer": "kuanth2022code",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "Open Source",
+    "language": "",
+    "stars": 0,
+    "topic_query": "screen recorder tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/105899745?v=4",
+    "info_url": "https://github.com/kuanth2022code/-Orso---Screen-Recorder-Annotation-Tool",
+    "official_url": "https://github.com/kuanth2022code/-Orso---Screen-Recorder-Annotation-Tool",
+    "raw_description": "",
+    "description": "Perangkat lunak \"kuanth2022code/-Orso---Screen-Recorder-Annotation-Tool\" dikembangkan oleh kuanth2022code dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"screen recorder tool\".\n\nRingkasan fungsi dan catatan katalog: Perangkat lunak \"kuanth2022code/-Orso---Screen-Recorder-Annotation-Tool\" dikembangkan oleh kuanth2022code dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"screen recorder tool\". Entri ini dicatat sebagai informasi katalog perangkat lunak untuk membantu pengguna meninjau dukungan platform (Multi-Platform) serta status lisensi (Open Source). Katalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Open Source). Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Open Source). Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:42.688Z",
+    "updated_at": "2026-12-15T17:44:51.268Z",
+    "id": "sw_1442240815",
+    "name": "WP-Games/wpg-launcher",
+    "developer": "WP-Games",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "MIT License",
+    "language": "JavaScript",
+    "stars": 1,
+    "topic_query": "game launcher open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/262670893?v=4",
+    "info_url": "https://github.com/WP-Games/wpg-launcher",
+    "official_url": "https://github.com/WP-Games/wpg-launcher",
+    "raw_description": "Open-source game launcher for Patreon/SubscribeStar creators — signed delta updates, achievements, no platform in the middle. Built with Tauri + Cloudflare Workers.",
+    "description": "Perangkat lunak \"WP-Games/wpg-launcher\" dikembangkan oleh WP-Games dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"game launcher open source\".\n\nRingkasan fungsi dan catatan katalog: Open-source game launcher for Patreon/SubscribeStar creators — signed delta updates, achievements, no platform in the middle. Built with Tauri + Cloudflare Workers.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: MIT License). Bahasa pemrograman utama tercatat JavaScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:42.688Z",
+    "updated_at": "2026-12-15T17:44:51.268Z",
+    "id": "sw_1309548285",
+    "name": "baobao1044/GameLagReducer",
+    "developer": "baobao1044",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "MIT License",
+    "language": "C++",
+    "stars": 1,
+    "topic_query": "game launcher open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/225434242?v=4",
+    "info_url": "https://github.com/baobao1044/GameLagReducer",
+    "official_url": "https://github.com/baobao1044/GameLagReducer",
+    "raw_description": "Open-source launcher that cuts GPU render load by hooking D3D11/OpenGL/Vulkan and flattening/simplifying shaders at runtime. Flat (Max FPS) tier + per-game profiles.",
+    "description": "Perangkat lunak \"baobao1044/GameLagReducer\" dikembangkan oleh baobao1044 dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"game launcher open source\".\n\nRingkasan fungsi dan catatan katalog: Open-source launcher that cuts GPU render load by hooking D3D11/OpenGL/Vulkan and flattening/simplifying shaders at runtime. Flat (Max FPS) tier + per-game profiles.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: MIT License). Bahasa pemrograman utama tercatat C++. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:42.688Z",
+    "updated_at": "2026-12-15T17:44:51.268Z",
+    "id": "sw_1111244346",
+    "name": "NRJ900/VAULTED",
+    "developer": "NRJ900",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "Open Source",
+    "language": "JavaScript",
+    "stars": 1,
+    "topic_query": "game launcher open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/86249675?v=4",
+    "info_url": "https://github.com/NRJ900/VAULTED",
+    "official_url": "https://github.com/NRJ900/VAULTED",
+    "raw_description": "VAULTED is a modern, open-source game launcher designed to unify your gaming libraries into a single, beautiful interface.",
+    "description": "Perangkat lunak \"NRJ900/VAULTED\" dikembangkan oleh NRJ900 dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"game launcher open source\".\n\nRingkasan fungsi dan catatan katalog: VAULTED is a modern, open-source game launcher designed to unify your gaming libraries into a single, beautiful interface.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Open Source). Bahasa pemrograman utama tercatat JavaScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
     "added_at": "2026-12-07T14:29:42.688Z",
     "updated_at": "2026-12-15T17:44:51.268Z",
     "id": "sw_184581978",
