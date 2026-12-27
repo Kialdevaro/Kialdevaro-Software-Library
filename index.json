@@ -9,14 +9,14 @@
     "software-4.json"
   ],
   "categories": {
-    "web-browser-ekstensi": 379,
-    "produktivitas-catatan": 396,
     "desain-video-audio": 390,
+    "game-overlay-media": 427,
+    "produktivitas-catatan": 396,
+    "software-lainnya": 378,
+    "web-browser-ekstensi": 379,
     "keamanan-jaringan-sistem": 361,
     "android-mobile-utility": 363,
-    "developer-ai-otomasi": 411,
-    "game-overlay-media": 427,
-    "software-lainnya": 378
+    "developer-ai-otomasi": 411
   },
-  "updated_at": "2026-12-27T03:36:07.648Z"
+  "updated_at": "2026-12-27T10:51:24.163Z"
 }
