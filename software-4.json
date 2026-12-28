@@ -1,5 +1,89 @@
 [
   {
+    "added_at": "2026-12-05T12:48:52.723Z",
+    "updated_at": "2026-12-18T17:09:48.310Z",
+    "id": "sw_1386750872",
+    "name": "eric-rolph/arp-2600-studio",
+    "developer": "eric-rolph",
+    "category": "desain-video-audio",
+    "category_label": "02. Desain, Video & Audio",
+    "platforms": [
+      "Web"
+    ],
+    "license": "MIT License",
+    "language": "JavaScript",
+    "stars": 0,
+    "topic_query": "audio synthesizer studio",
+    "thumbnail": "https://avatars.githubusercontent.com/u/98206559?v=4",
+    "info_url": "https://arp-2600-studio.ericrolph.workers.dev",
+    "official_url": "https://arp-2600-studio.ericrolph.workers.dev",
+    "raw_description": "Browser-based ARP 2600 semi-modular analog synthesizer, patch bay, MIDI controller, voice processor, and varispeed tape studio built with Web Audio API on Cloudflare Workers.",
+    "description": "Perangkat lunak \"eric-rolph/arp-2600-studio\" dikembangkan oleh eric-rolph dan ditempatkan pada kategori 02. Desain, Video & Audio berdasarkan topik penelusuran \"audio synthesizer studio\".\n\nRingkasan fungsi dan catatan katalog: Browser-based ARP 2600 semi-modular analog synthesizer, patch bay, MIDI controller, voice processor, and varispeed tape studio built with Web Audio API on Cloudflare Workers.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Web; lisensi: MIT License). Bahasa pemrograman utama tercatat JavaScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-06T04:58:26.518Z",
+    "updated_at": "2026-12-18T17:09:35.440Z",
+    "id": "sw_1269598664",
+    "name": "coros-hq/inkwell",
+    "developer": "coros-hq",
+    "category": "produktivitas-catatan",
+    "category_label": "01. Produktivitas & Catatan",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "MIT License",
+    "language": "HTML",
+    "stars": 164,
+    "topic_query": "note taking app",
+    "thumbnail": "https://avatars.githubusercontent.com/u/277256374?v=4",
+    "info_url": "https://inkwell-website-five.vercel.app/",
+    "official_url": "https://inkwell-website-five.vercel.app/",
+    "raw_description": "inkwell note taking app",
+    "description": "Perangkat lunak \"coros-hq/inkwell\" dikembangkan oleh coros-hq dan ditempatkan pada kategori 01. Produktivitas & Catatan berdasarkan topik penelusuran \"note taking app\".\n\nRingkasan fungsi dan catatan katalog: inkwell note taking app\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: MIT License). Bahasa pemrograman utama tercatat HTML. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-05T12:48:52.723Z",
+    "updated_at": "2026-12-18T03:20:15.143Z",
+    "id": "sw_1386917140",
+    "name": "eric-rolph/tonto-studio",
+    "developer": "eric-rolph",
+    "category": "desain-video-audio",
+    "category_label": "02. Desain, Video & Audio",
+    "platforms": [
+      "Web"
+    ],
+    "license": "MIT License",
+    "language": "JavaScript",
+    "stars": 0,
+    "topic_query": "audio synthesizer studio",
+    "thumbnail": "https://avatars.githubusercontent.com/u/98206559?v=4",
+    "info_url": "https://tonto-studio.ericrolph.workers.dev/",
+    "official_url": "https://tonto-studio.ericrolph.workers.dev/",
+    "raw_description": "Browser-based five-cabinet TONTO modular synthesizer with cross-system patching, MIDI, microphone input, and tape studio built with Web Audio API on Cloudflare Workers.",
+    "description": "Perangkat lunak \"eric-rolph/tonto-studio\" dikembangkan oleh eric-rolph dan ditempatkan pada kategori 02. Desain, Video & Audio berdasarkan topik penelusuran \"audio synthesizer studio\".\n\nRingkasan fungsi dan catatan katalog: Browser-based five-cabinet TONTO modular synthesizer with cross-system patching, MIDI, microphone input, and tape studio built with Web Audio API on Cloudflare Workers.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Web; lisensi: MIT License). Bahasa pemrograman utama tercatat JavaScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-17T10:49:04.280Z",
+    "updated_at": "2026-12-17T10:49:04.280Z",
+    "id": "sw_1455235190",
+    "name": "HexCore99/wi-notch",
+    "developer": "HexCore99",
+    "category": "produktivitas-catatan",
+    "category_label": "01. Produktivitas & Catatan",
+    "platforms": [
+      "Windows"
+    ],
+    "license": "Open Source",
+    "language": "Rust",
+    "stars": 10,
+    "topic_query": "productivity tool desktop",
+    "thumbnail": "https://avatars.githubusercontent.com/u/160425842?v=4",
+    "info_url": "https://winotch.siabulhassan.com",
+    "official_url": "https://winotch.siabulhassan.com",
+    "raw_description": "A modern, interactive desktop notch for Windows. Bringing notifications, clipboard history, media controls, productivity tools, and more into one seamless experience. Built with Rust and GPUI.",
+    "description": "Perangkat lunak \"HexCore99/wi-notch\" dikembangkan oleh HexCore99 dan ditempatkan pada kategori 01. Produktivitas & Catatan berdasarkan topik penelusuran \"productivity tool desktop\".\n\nRingkasan fungsi dan catatan katalog: A modern, interactive desktop notch for Windows. Bringing notifications, clipboard history, media controls, productivity tools, and more into one seamless experience. Built with Rust and GPUI.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows; lisensi: Open Source). Bahasa pemrograman utama tercatat Rust. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
     "added_at": "2026-12-04T01:00:16.611Z",
     "updated_at": "2026-12-17T03:59:01.347Z",
     "id": "sw_1064264196",
