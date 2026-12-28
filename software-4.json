@@ -1,5 +1,156 @@
 [
   {
+    "added_at": "2026-12-04T01:00:16.611Z",
+    "updated_at": "2026-12-17T03:59:01.347Z",
+    "id": "sw_1064264196",
+    "name": "oxylabs/ai-scraper-py",
+    "developer": "oxylabs",
+    "category": "web-browser-ekstensi",
+    "category_label": "07. Web Tools & Browser",
+    "platforms": [
+      "Web"
+    ],
+    "license": "Open Source",
+    "language": "",
+    "stars": 1083,
+    "topic_query": "web scraper tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/43960873?v=4",
+    "info_url": "https://github.com/oxylabs/ai-scraper-py",
+    "official_url": "https://github.com/oxylabs/ai-scraper-py",
+    "raw_description": "AI Scraper is a powerful scraping tool and scrape agent built to automate data extraction with unmatched precision. Ideal for scalable AI scraping tasks across diverse web sources, this tool simplifies complex scraping operations into efficient, intelligent workflows.",
+    "description": "Perangkat lunak \"oxylabs/ai-scraper-py\" dikembangkan oleh oxylabs dan ditempatkan pada kategori 07. Web Tools & Browser berdasarkan topik penelusuran \"web scraper tool\".\n\nRingkasan fungsi dan catatan katalog: AI Scraper is a powerful scraping tool and scrape agent built to automate data extraction with unmatched precision. Ideal for scalable AI scraping tasks across diverse web sources, this tool simplifies complex scraping operations into efficient, intelligent workflows.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Web; lisensi: Open Source). Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-16T09:03:30.937Z",
+    "updated_at": "2026-12-16T09:03:30.937Z",
+    "id": "sw_1151902327",
+    "name": "AliRezaJoodi/CrossPlatformLibraries",
+    "developer": "AliRezaJoodi",
+    "category": "software-lainnya",
+    "category_label": "08. Perangkat Lunak Lainnya",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "MIT License",
+    "language": "C",
+    "stars": 19,
+    "topic_query": "cross platform utility",
+    "thumbnail": "https://avatars.githubusercontent.com/u/92674130?v=4",
+    "info_url": "https://github.com/AliRezaJoodi/CrossPlatformLibraries",
+    "official_url": "https://github.com/AliRezaJoodi/CrossPlatformLibraries",
+    "raw_description": "Cross-platform embedded C libraries for multiple microcontroller platforms",
+    "description": "Perangkat lunak \"AliRezaJoodi/CrossPlatformLibraries\" dikembangkan oleh AliRezaJoodi dan ditempatkan pada kategori 08. Perangkat Lunak Lainnya berdasarkan topik penelusuran \"cross platform utility\".\n\nRingkasan fungsi dan catatan katalog: Cross-platform embedded C libraries for multiple microcontroller platforms\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: MIT License). Bahasa pemrograman utama tercatat C. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-08T04:44:33.521Z",
+    "updated_at": "2026-12-16T09:03:30.937Z",
+    "id": "sw_684308825",
+    "name": "zachcp/bioinformaticstoolkit",
+    "developer": "zachcp",
+    "category": "software-lainnya",
+    "category_label": "08. Perangkat Lunak Lainnya",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "GNU General Public License v2.0",
+    "language": "Rust",
+    "stars": 19,
+    "topic_query": "cross platform utility",
+    "thumbnail": "https://avatars.githubusercontent.com/u/1260667?v=4",
+    "info_url": "https://github.com/zachcp/bioinformaticstoolkit",
+    "official_url": "https://github.com/zachcp/bioinformaticstoolkit",
+    "raw_description": "Build and deploy cross platform bioinformatic utilities with Rust.",
+    "description": "Perangkat lunak \"zachcp/bioinformaticstoolkit\" dikembangkan oleh zachcp dan ditempatkan pada kategori 08. Perangkat Lunak Lainnya berdasarkan topik penelusuran \"cross platform utility\".\n\nRingkasan fungsi dan catatan katalog: Build and deploy cross platform bioinformatic utilities with Rust.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: GNU General Public License v2.0). Bahasa pemrograman utama tercatat Rust. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-16T09:03:24.956Z",
+    "updated_at": "2026-12-16T09:03:24.956Z",
+    "id": "sw_1488607827",
+    "name": "basinmasterfix/sparx-learning-browser-extension",
+    "developer": "basinmasterfix",
+    "category": "web-browser-ekstensi",
+    "category_label": "07. Web Tools & Browser",
+    "platforms": [
+      "Web"
+    ],
+    "license": "Open Source",
+    "language": "Rust",
+    "stars": 15,
+    "topic_query": "browser extension tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/351917134?v=4",
+    "info_url": "https://github.com/basinmasterfix/sparx-learning-browser-extension",
+    "official_url": "https://github.com/basinmasterfix/sparx-learning-browser-extension",
+    "raw_description": "Sparx Learning Browser Extension is a study productivity plugin designed for streamlining homework workflows, organizing mathematical formulas, and providing step-by-step problem-solving hints within online learning portals. Students use this browser tool to track assignments, review concepts, and improve math practice efficiency.",
+    "description": "Perangkat lunak \"basinmasterfix/sparx-learning-browser-extension\" dikembangkan oleh basinmasterfix dan ditempatkan pada kategori 07. Web Tools & Browser berdasarkan topik penelusuran \"browser extension tool\".\n\nRingkasan fungsi dan catatan katalog: Sparx Learning Browser Extension is a study productivity plugin designed for streamlining homework workflows, organizing mathematical formulas, and providing step-by-step problem-solving hints within online learning portals. Students use this browser tool to track assignments, review concepts, and improve math practice efficiency.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Web; lisensi: Open Source). Bahasa pemrograman utama tercatat Rust. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-16T09:03:20.157Z",
+    "updated_at": "2026-12-16T09:03:20.157Z",
+    "id": "sw_1422694750",
+    "name": "Mrlopez62/stash",
+    "developer": "Mrlopez62",
+    "category": "keamanan-jaringan-sistem",
+    "category_label": "06. Sistem, Keamanan & Jaringan",
+    "platforms": [
+      "iOS",
+      "macOS",
+      "Web"
+    ],
+    "license": "MIT License",
+    "language": "Rust",
+    "stars": 3,
+    "topic_query": "password manager open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/78044456?v=4",
+    "info_url": "https://github.com/Mrlopez62/stash",
+    "official_url": "https://github.com/Mrlopez62/stash",
+    "raw_description": "Free, open-source password and secrets manager for macOS and iPhone: Touch ID, a native Mac app, browser autofill, an SSH agent with git signing, and safe secret access for AI agents over MCP.",
+    "description": "Perangkat lunak \"Mrlopez62/stash\" dikembangkan oleh Mrlopez62 dan ditempatkan pada kategori 06. Sistem, Keamanan & Jaringan berdasarkan topik penelusuran \"password manager open source\".\n\nRingkasan fungsi dan catatan katalog: Free, open-source password and secrets manager for macOS and iPhone: Touch ID, a native Mac app, browser autofill, an SSH agent with git signing, and safe secret access for AI agents over MCP.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (iOS, macOS, Web; lisensi: MIT License). Bahasa pemrograman utama tercatat Rust. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-08T04:44:26.321Z",
+    "updated_at": "2026-12-16T09:03:20.157Z",
+    "id": "sw_1382014395",
+    "name": "ArisAlt/Thyrion",
+    "developer": "ArisAlt",
+    "category": "keamanan-jaringan-sistem",
+    "category_label": "06. Sistem, Keamanan & Jaringan",
+    "platforms": [
+      "Windows",
+      "Linux",
+      "Web"
+    ],
+    "license": "GNU General Public License v3.0",
+    "language": "TypeScript",
+    "stars": 3,
+    "topic_query": "password manager open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/54513458?v=4",
+    "info_url": "https://www.thyrion.io",
+    "official_url": "https://www.thyrion.io",
+    "raw_description": "Open-source terminal and session manager built on PuTTY: your saved sessions in tabs and split screens, SFTP file browser, encrypted password vault, typing into many servers at once, serial and GNS3 consoles. Rust + Tauri, Windows and Linux.",
+    "description": "Perangkat lunak \"ArisAlt/Thyrion\" dikembangkan oleh ArisAlt dan ditempatkan pada kategori 06. Sistem, Keamanan & Jaringan berdasarkan topik penelusuran \"password manager open source\".\n\nRingkasan fungsi dan catatan katalog: Open-source terminal and session manager built on PuTTY: your saved sessions in tabs and split screens, SFTP file browser, encrypted password vault, typing into many servers at once, serial and GNS3 consoles. Rust + Tauri, Windows and Linux.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows, Linux, Web; lisensi: GNU General Public License v3.0). Bahasa pemrograman utama tercatat TypeScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-08T04:44:22.607Z",
+    "updated_at": "2026-12-16T09:03:14.992Z",
+    "id": "sw_1468537134",
+    "name": "VectorseaFlame/FPSOptimizer-2026-resp",
+    "developer": "VectorseaFlame",
+    "category": "keamanan-jaringan-sistem",
+    "category_label": "06. Sistem, Keamanan & Jaringan",
+    "platforms": [
+      "Windows"
+    ],
+    "license": "Open Source",
+    "language": "HTML",
+    "stars": 35,
+    "topic_query": "system monitor tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/357463803?v=4",
+    "info_url": "https://github.com/VectorseaFlame/FPSOptimizer-2026-resp",
+    "official_url": "https://github.com/VectorseaFlame/FPSOptimizer-2026-resp",
+    "raw_description": "Specialized Windows tool for weak and low-end PCs. Smart FPS optimization, system cleaning, performance tuning and real-time monitoring. Designed specifically for older hardware to achieve maximum possible gaming performance. Lightweight and regularly updated",
+    "description": "Perangkat lunak \"VectorseaFlame/FPSOptimizer-2026-resp\" dikembangkan oleh VectorseaFlame dan ditempatkan pada kategori 06. Sistem, Keamanan & Jaringan berdasarkan topik penelusuran \"system monitor tool\".\n\nRingkasan fungsi dan catatan katalog: Specialized Windows tool for weak and low-end PCs. Smart FPS optimization, system cleaning, performance tuning and real-time monitoring. Designed specifically for older hardware to achieve maximum possible gaming performance. Lightweight and regularly updated\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows; lisensi: Open Source). Bahasa pemrograman utama tercatat HTML. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
     "added_at": "2026-12-07T14:29:45.119Z",
     "updated_at": "2026-12-15T17:44:53.491Z",
     "id": "sw_1343761124",
