@@ -1,5 +1,68 @@
 [
   {
+    "added_at": "2026-12-07T14:29:42.688Z",
+    "updated_at": "2026-12-19T09:45:56.025Z",
+    "id": "sw_1227197199",
+    "name": "tarassamb-bit/Drader_Launcher",
+    "developer": "tarassamb-bit",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "Open Source",
+    "language": "JavaScript",
+    "stars": 1,
+    "topic_query": "game launcher open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/271719070?v=4",
+    "info_url": "https://github.com/tarassamb-bit/Drader_Launcher",
+    "official_url": "https://github.com/tarassamb-bit/Drader_Launcher",
+    "raw_description": "You’ll be able to launch any game from this app. It’s like Steam, but open-source, customizable, and built to be your own gaming hub 🎮",
+    "description": "Perangkat lunak \"tarassamb-bit/Drader_Launcher\" dikembangkan oleh tarassamb-bit dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"game launcher open source\".\n\nRingkasan fungsi dan catatan katalog: You’ll be able to launch any game from this app. It’s like Steam, but open-source, customizable, and built to be your own gaming hub 🎮\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Open Source). Bahasa pemrograman utama tercatat JavaScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:42.688Z",
+    "updated_at": "2026-12-19T09:45:56.025Z",
+    "id": "sw_1122441306",
+    "name": "devnayon/Hydra-Launcher-Download",
+    "developer": "devnayon",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "Open Source",
+    "language": "",
+    "stars": 1,
+    "topic_query": "game launcher open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/204638015?v=4",
+    "info_url": "https://github.com/devnayon/Hydra-Launcher-Download",
+    "official_url": "https://github.com/devnayon/Hydra-Launcher-Download",
+    "raw_description": "Hydra Launcher is an open-source desktop gaming platform designed to bring game discovery, library management, and player progress together in one interface.",
+    "description": "Perangkat lunak \"devnayon/Hydra-Launcher-Download\" dikembangkan oleh devnayon dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"game launcher open source\".\n\nRingkasan fungsi dan catatan katalog: Hydra Launcher is an open-source desktop gaming platform designed to bring game discovery, library management, and player progress together in one interface.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Open Source). Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:42.688Z",
+    "updated_at": "2026-12-19T09:45:56.025Z",
+    "id": "sw_106485622",
+    "name": "ZetsPsych/kibou-game-library",
+    "developer": "ZetsPsych",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Android"
+    ],
+    "license": "GNU General Public License v3.0",
+    "language": "Java",
+    "stars": 1,
+    "topic_query": "game launcher open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/32690359?v=4",
+    "info_url": "https://github.com/ZetsPsych/kibou-game-library",
+    "official_url": "https://github.com/ZetsPsych/kibou-game-library",
+    "raw_description": "Kibou Game Library is a (sort of) customizable free open source game launcher app for android phones.",
+    "description": "Perangkat lunak \"ZetsPsych/kibou-game-library\" dikembangkan oleh ZetsPsych dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"game launcher open source\".\n\nRingkasan fungsi dan catatan katalog: Kibou Game Library is a (sort of) customizable free open source game launcher app for android phones.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Android; lisensi: GNU General Public License v3.0). Bahasa pemrograman utama tercatat Java. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
     "added_at": "2026-12-07T14:29:40.435Z",
     "updated_at": "2026-12-19T09:45:54.283Z",
     "id": "sw_868198703",
