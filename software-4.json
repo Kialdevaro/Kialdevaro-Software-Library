@@ -1,5 +1,174 @@
 [
   {
+    "added_at": "2026-12-07T14:29:40.435Z",
+    "updated_at": "2026-12-19T09:45:54.283Z",
+    "id": "sw_868198703",
+    "name": "Skillz23/rust-wallet-key-manager-for-Eclipse-v2",
+    "developer": "Skillz23",
+    "category": "android-mobile-utility",
+    "category_label": "04. Aplikasi Mobile & Utilitas",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "Open Source",
+    "language": "Rust",
+    "stars": 10,
+    "topic_query": "file manager tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/41028387?v=4",
+    "info_url": "https://github.com/Skillz23/rust-wallet-key-manager-for-Eclipse-v2",
+    "official_url": "https://github.com/Skillz23/rust-wallet-key-manager-for-Eclipse-v2",
+    "raw_description": "This Rust project provides a simple tool for managing private and public keys in Base58 format, commonly used for wallets like Backpack wallet. It decodes the keys, validates their size, and serializes them into a JSON file for storage",
+    "description": "Perangkat lunak \"Skillz23/rust-wallet-key-manager-for-Eclipse-v2\" dikembangkan oleh Skillz23 dan ditempatkan pada kategori 04. Aplikasi Mobile & Utilitas berdasarkan topik penelusuran \"file manager tool\".\n\nRingkasan fungsi dan catatan katalog: This Rust project provides a simple tool for managing private and public keys in Base58 format, commonly used for wallets like Backpack wallet. It decodes the keys, validates their size, and serializes them into a JSON file for storage\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Open Source). Bahasa pemrograman utama tercatat Rust. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:40.435Z",
+    "updated_at": "2026-12-19T09:45:54.282Z",
+    "id": "sw_1466400678",
+    "name": "ridgeserpentrespect/IDevice-Manager-PC-Windows-Guide",
+    "developer": "ridgeserpentrespect",
+    "category": "android-mobile-utility",
+    "category_label": "04. Aplikasi Mobile & Utilitas",
+    "platforms": [
+      "Windows"
+    ],
+    "license": "Open Source",
+    "language": "",
+    "stars": 13,
+    "topic_query": "file manager tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/359482158?v=4",
+    "info_url": "https://github.com/ridgeserpentrespect/IDevice-Manager-PC-Windows-Guide",
+    "official_url": "https://github.com/ridgeserpentrespect/IDevice-Manager-PC-Windows-Guide",
+    "raw_description": "IDevice Manager PC Windows Guide on Windows 10 and 11 — file-management, desktop-management, organization-tools.",
+    "description": "Perangkat lunak \"ridgeserpentrespect/IDevice-Manager-PC-Windows-Guide\" dikembangkan oleh ridgeserpentrespect dan ditempatkan pada kategori 04. Aplikasi Mobile & Utilitas berdasarkan topik penelusuran \"file manager tool\".\n\nRingkasan fungsi dan catatan katalog: IDevice Manager PC Windows Guide on Windows 10 and 11 — file-management, desktop-management, organization-tools.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows; lisensi: Open Source). Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:36.076Z",
+    "updated_at": "2026-12-19T09:45:50.369Z",
+    "id": "sw_1448974074",
+    "name": "Subbarao6338/sark-tools-android",
+    "developer": "Subbarao6338",
+    "category": "android-mobile-utility",
+    "category_label": "04. Aplikasi Mobile & Utilitas",
+    "platforms": [
+      "Android"
+    ],
+    "license": "MIT License",
+    "language": "Kotlin",
+    "stars": 2,
+    "topic_query": "android utility tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/76580346?v=4",
+    "info_url": "https://github.com/Subbarao6338/sark-tools-android",
+    "official_url": "https://github.com/Subbarao6338/sark-tools-android",
+    "raw_description": "Android utility app with 1000+ tools — sensors, measurement, conversion, camera & everyday utilities. Built with Kotlin + Jetpack Compose + Material 3.",
+    "description": "Perangkat lunak \"Subbarao6338/sark-tools-android\" dikembangkan oleh Subbarao6338 dan ditempatkan pada kategori 04. Aplikasi Mobile & Utilitas berdasarkan topik penelusuran \"android utility tool\".\n\nRingkasan fungsi dan catatan katalog: Android utility app with 1000+ tools — sensors, measurement, conversion, camera & everyday utilities. Built with Kotlin + Jetpack Compose + Material 3.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Android; lisensi: MIT License). Bahasa pemrograman utama tercatat Kotlin. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:36.076Z",
+    "updated_at": "2026-12-19T09:45:50.369Z",
+    "id": "sw_190518515",
+    "name": "wisekiddo/Flutter-Toolkit",
+    "developer": "wisekiddo",
+    "category": "android-mobile-utility",
+    "category_label": "04. Aplikasi Mobile & Utilitas",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "license": "MIT License",
+    "language": "",
+    "stars": 2,
+    "topic_query": "android utility tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/30228078?v=4",
+    "info_url": "https://github.com/wisekiddo/Flutter-Toolkit",
+    "official_url": "https://github.com/wisekiddo/Flutter-Toolkit",
+    "raw_description": "Flutter useful utilities and functionalities",
+    "description": "Perangkat lunak \"wisekiddo/Flutter-Toolkit\" dikembangkan oleh wisekiddo dan ditempatkan pada kategori 04. Aplikasi Mobile & Utilitas berdasarkan topik penelusuran \"android utility tool\".\n\nRingkasan fungsi dan catatan katalog: Flutter useful utilities and functionalities\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Android, iOS; lisensi: MIT License). Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-15T17:44:38.259Z",
+    "updated_at": "2026-12-19T09:45:44.936Z",
+    "id": "sw_1288673127",
+    "name": "FahadiF/Edge-Voice-Assistant",
+    "developer": "FahadiF",
+    "category": "developer-ai-otomasi",
+    "category_label": "03. Developer, AI & Otomasi",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "Apache License 2.0",
+    "language": "Python",
+    "stars": 72,
+    "topic_query": "ai assistant local",
+    "thumbnail": "https://avatars.githubusercontent.com/u/68955027?v=4",
+    "info_url": "https://github.com/FahadiF/Edge-Voice-Assistant/releases",
+    "official_url": "https://github.com/FahadiF/Edge-Voice-Assistant/releases",
+    "raw_description": "Offline speech-to-speech AI assistant with 40 ms barge-in, 4-bit local LLM inference in 3.9 GB VRAM, 1,156+ tests, and 29 ADRs.",
+    "description": "Perangkat lunak \"FahadiF/Edge-Voice-Assistant\" dikembangkan oleh FahadiF dan ditempatkan pada kategori 03. Developer, AI & Otomasi berdasarkan topik penelusuran \"ai assistant local\".\n\nRingkasan fungsi dan catatan katalog: Offline speech-to-speech AI assistant with 40 ms barge-in, 4-bit local LLM inference in 3.9 GB VRAM, 1,156+ tests, and 29 ADRs.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Apache License 2.0). Bahasa pemrograman utama tercatat Python. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:26.858Z",
+    "updated_at": "2026-12-19T09:45:41.995Z",
+    "id": "sw_837925444",
+    "name": "PetrK39/SD-EXIF-Editor-v2",
+    "developer": "PetrK39",
+    "category": "desain-video-audio",
+    "category_label": "02. Desain, Video & Audio",
+    "platforms": [
+      "Web"
+    ],
+    "license": "Open Source",
+    "language": "C#",
+    "stars": 4,
+    "topic_query": "image editor tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/60184450?v=4",
+    "info_url": "https://github.com/PetrK39/SD-EXIF-Editor-v2",
+    "official_url": "https://github.com/PetrK39/SD-EXIF-Editor-v2",
+    "raw_description": "Tiny tool for viewing and editing image metadata associated with AUTOMATIC1111/stable-diffusion-webui generation parameters",
+    "description": "Perangkat lunak \"PetrK39/SD-EXIF-Editor-v2\" dikembangkan oleh PetrK39 dan ditempatkan pada kategori 02. Desain, Video & Audio berdasarkan topik penelusuran \"image editor tool\".\n\nRingkasan fungsi dan catatan katalog: Tiny tool for viewing and editing image metadata associated with AUTOMATIC1111/stable-diffusion-webui generation parameters\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Web; lisensi: Open Source). Bahasa pemrograman utama tercatat C#. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:26.858Z",
+    "updated_at": "2026-12-19T09:45:41.995Z",
+    "id": "sw_614898107",
+    "name": "CamachoDejay/MyFavouriteBIAStool_NEUBIAS",
+    "developer": "CamachoDejay",
+    "category": "desain-video-audio",
+    "category_label": "02. Desain, Video & Audio",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "BSD 3-Clause \"New\" or \"Revised\" License",
+    "language": "Jupyter Notebook",
+    "stars": 4,
+    "topic_query": "image editor tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/4221906?v=4",
+    "info_url": "https://github.com/CamachoDejay/MyFavouriteBIAStool_NEUBIAS",
+    "official_url": "https://github.com/CamachoDejay/MyFavouriteBIAStool_NEUBIAS",
+    "raw_description": "Favorite imaging analysis tools of NEUBIAS members - editor Kota Miura",
+    "description": "Perangkat lunak \"CamachoDejay/MyFavouriteBIAStool_NEUBIAS\" dikembangkan oleh CamachoDejay dan ditempatkan pada kategori 02. Desain, Video & Audio berdasarkan topik penelusuran \"image editor tool\".\n\nRingkasan fungsi dan catatan katalog: Favorite imaging analysis tools of NEUBIAS members - editor Kota Miura\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: BSD 3-Clause \"New\" or \"Revised\" License). Bahasa pemrograman utama tercatat Jupyter Notebook. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T01:38:42.963Z",
+    "updated_at": "2026-12-19T03:14:02.399Z",
+    "id": "sw_1373569374",
+    "name": "EzioDEVio/SceneForge",
+    "developer": "EzioDEVio",
+    "category": "desain-video-audio",
+    "category_label": "02. Desain, Video & Audio",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "GNU General Public License v3.0",
+    "language": "Python",
+    "stars": 13,
+    "topic_query": "video editor open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/165057468?v=4",
+    "info_url": "https://github.com/EzioDEVio/SceneForge",
+    "official_url": "https://github.com/EzioDEVio/SceneForge",
+    "raw_description": "Free, open-source desktop editor for narrated documentary videos, image and video Ai generation, and more",
+    "description": "Perangkat lunak \"EzioDEVio/SceneForge\" dikembangkan oleh EzioDEVio dan ditempatkan pada kategori 02. Desain, Video & Audio berdasarkan topik penelusuran \"video editor open source\".\n\nRingkasan fungsi dan catatan katalog: Free, open-source desktop editor for narrated documentary videos, image and video Ai generation, and more\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: GNU General Public License v3.0). Bahasa pemrograman utama tercatat Python. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
     "added_at": "2026-12-07T01:38:42.963Z",
     "updated_at": "2026-12-19T03:14:02.399Z",
     "id": "sw_1345279184",
