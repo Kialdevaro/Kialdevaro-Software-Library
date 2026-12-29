@@ -1,5 +1,152 @@
 [
   {
+    "added_at": "2026-12-07T01:38:42.963Z",
+    "updated_at": "2026-12-19T03:14:02.399Z",
+    "id": "sw_1345279184",
+    "name": "MrFadiAi/kino-seedance-studio",
+    "developer": "MrFadiAi",
+    "category": "desain-video-audio",
+    "category_label": "02. Desain, Video & Audio",
+    "platforms": [
+      "Web"
+    ],
+    "license": "MIT License",
+    "language": "TypeScript",
+    "stars": 14,
+    "topic_query": "video editor open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/73393700?v=4",
+    "info_url": "https://github.com/MrFadiAi/kino-seedance-studio",
+    "official_url": "https://github.com/MrFadiAi/kino-seedance-studio",
+    "raw_description": "Open-source AI film studio: director agent + Seedance 2.5 (Atlas Cloud MCP / MuAPI) + CapCut-style timeline editor. Generate, QA, assemble, and export cinematic videos from your photos.",
+    "description": "Perangkat lunak \"MrFadiAi/kino-seedance-studio\" dikembangkan oleh MrFadiAi dan ditempatkan pada kategori 02. Desain, Video & Audio berdasarkan topik penelusuran \"video editor open source\".\n\nRingkasan fungsi dan catatan katalog: Open-source AI film studio: director agent + Seedance 2.5 (Atlas Cloud MCP / MuAPI) + CapCut-style timeline editor. Generate, QA, assemble, and export cinematic videos from your photos.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Web; lisensi: MIT License). Bahasa pemrograman utama tercatat TypeScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T01:38:42.963Z",
+    "updated_at": "2026-12-19T03:14:02.399Z",
+    "id": "sw_1070325414",
+    "name": "Refloow/Refloow-Video-Editor",
+    "developer": "Refloow",
+    "category": "desain-video-audio",
+    "category_label": "02. Desain, Video & Audio",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "GNU Affero General Public License v3.0",
+    "language": "JavaScript",
+    "stars": 13,
+    "topic_query": "video editor open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/59449926?v=4",
+    "info_url": "https://discord.gg/4enDY8yhuS",
+    "official_url": "https://discord.gg/4enDY8yhuS",
+    "raw_description": "❤️ Refloow Video Editor is an free open-source desktop video editor, no watermarks, no data collection, dark mode, intuitive interface, cutting and rendering of the videos all in one place",
+    "description": "Perangkat lunak \"Refloow/Refloow-Video-Editor\" dikembangkan oleh Refloow dan ditempatkan pada kategori 02. Desain, Video & Audio berdasarkan topik penelusuran \"video editor open source\".\n\nRingkasan fungsi dan catatan katalog: ❤️ Refloow Video Editor is an free open-source desktop video editor, no watermarks, no data collection, dark mode, intuitive interface, cutting and rendering of the videos all in one place\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: GNU Affero General Public License v3.0). Bahasa pemrograman utama tercatat JavaScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T01:38:41.321Z",
+    "updated_at": "2026-12-19T03:14:00.699Z",
+    "id": "sw_1442198625",
+    "name": "darronhartas-max/123todo-core",
+    "developer": "darronhartas-max",
+    "category": "produktivitas-catatan",
+    "category_label": "01. Produktivitas & Catatan",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "MIT License",
+    "language": "JavaScript",
+    "stars": 1,
+    "topic_query": "task manager open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/235560363?v=4",
+    "info_url": "https://github.com/darronhartas-max/123todo-core",
+    "official_url": "https://github.com/darronhartas-max/123todo-core",
+    "raw_description": "123 To Do (Community Core) — Fast, private, open-source task manager & voice notes with zero-knowledge AES-256-GCM encryption.",
+    "description": "Perangkat lunak \"darronhartas-max/123todo-core\" dikembangkan oleh darronhartas-max dan ditempatkan pada kategori 01. Produktivitas & Catatan berdasarkan topik penelusuran \"task manager open source\".\n\nRingkasan fungsi dan catatan katalog: 123 To Do (Community Core) — Fast, private, open-source task manager & voice notes with zero-knowledge AES-256-GCM encryption.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: MIT License). Bahasa pemrograman utama tercatat JavaScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T01:38:41.321Z",
+    "updated_at": "2026-12-19T03:14:00.699Z",
+    "id": "sw_1430939943",
+    "name": "MASELKO-95/AI-Multitool-Agents-Manager",
+    "developer": "MASELKO-95",
+    "category": "produktivitas-catatan",
+    "category_label": "01. Produktivitas & Catatan",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "MIT License",
+    "language": "C",
+    "stars": 1,
+    "topic_query": "task manager open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/66462274?v=4",
+    "info_url": "https://github.com/MASELKO-95/AI-Multitool-Agents-Manager",
+    "official_url": "https://github.com/MASELKO-95/AI-Multitool-Agents-Manager",
+    "raw_description": "Experimental AI agent manager designed to coordinate specialized local models instead of relying on one general model. Built in C with Ollama integration, task delegation, project access controls, and optional Codex support. Open source under the MIT license.",
+    "description": "Perangkat lunak \"MASELKO-95/AI-Multitool-Agents-Manager\" dikembangkan oleh MASELKO-95 dan ditempatkan pada kategori 01. Produktivitas & Catatan berdasarkan topik penelusuran \"task manager open source\".\n\nRingkasan fungsi dan catatan katalog: Experimental AI agent manager designed to coordinate specialized local models instead of relying on one general model. Built in C with Ollama integration, task delegation, project access controls, and optional Codex support. Open source under the MIT license.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: MIT License). Bahasa pemrograman utama tercatat C. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-18T17:09:52.365Z",
+    "updated_at": "2026-12-18T17:09:52.365Z",
+    "id": "sw_1501331913",
+    "name": "SymbolEagleSeek/n8n-cloud-automation-tool",
+    "developer": "SymbolEagleSeek",
+    "category": "developer-ai-otomasi",
+    "category_label": "03. Developer, AI & Otomasi",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "Open Source",
+    "language": "Python",
+    "stars": 39,
+    "topic_query": "workflow automation tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/363007236?v=4",
+    "info_url": "https://github.com/SymbolEagleSeek/n8n-cloud-automation-tool",
+    "official_url": "https://github.com/SymbolEagleSeek/n8n-cloud-automation-tool",
+    "raw_description": "n8n Cloud Automation Tool is a managed, node-based workflow platform that connects apps, APIs, and AI agents through a visual builder with optional JavaScript or Python code. Developers and technical teams use it to automate complex business processes, sync data, and deploy AI pipelines without managing server infrastructure.",
+    "description": "Perangkat lunak \"SymbolEagleSeek/n8n-cloud-automation-tool\" dikembangkan oleh SymbolEagleSeek dan ditempatkan pada kategori 03. Developer, AI & Otomasi berdasarkan topik penelusuran \"workflow automation tool\".\n\nRingkasan fungsi dan catatan katalog: n8n Cloud Automation Tool is a managed, node-based workflow platform that connects apps, APIs, and AI agents through a visual builder with optional JavaScript or Python code. Developers and technical teams use it to automate complex business processes, sync data, and deploy AI pipelines without managing server infrastructure.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Open Source). Bahasa pemrograman utama tercatat Python. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-18T17:09:50.062Z",
+    "updated_at": "2026-12-18T17:09:50.062Z",
+    "id": "sw_1422095378",
+    "name": "TailSwanCherish/MCP-Local-Filesystem-Server",
+    "developer": "TailSwanCherish",
+    "category": "developer-ai-otomasi",
+    "category_label": "03. Developer, AI & Otomasi",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "Open Source",
+    "language": "",
+    "stars": 100,
+    "topic_query": "ai assistant local",
+    "thumbnail": "https://avatars.githubusercontent.com/u/343514939?v=4",
+    "info_url": "https://github.com/TailSwanCherish/MCP-Local-Filesystem-Server",
+    "official_url": "https://github.com/TailSwanCherish/MCP-Local-Filesystem-Server",
+    "raw_description": "Model Context Protocol server giving AI assistants safe access to local folders",
+    "description": "Perangkat lunak \"TailSwanCherish/MCP-Local-Filesystem-Server\" dikembangkan oleh TailSwanCherish dan ditempatkan pada kategori 03. Developer, AI & Otomasi berdasarkan topik penelusuran \"ai assistant local\".\n\nRingkasan fungsi dan catatan katalog: Model Context Protocol server giving AI assistants safe access to local folders\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Open Source). Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-18T17:09:48.310Z",
+    "updated_at": "2026-12-18T17:09:48.310Z",
+    "id": "sw_1496343220",
+    "name": "acuens/synth",
+    "developer": "acuens",
+    "category": "desain-video-audio",
+    "category_label": "02. Desain, Video & Audio",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "MIT License",
+    "language": "C",
+    "stars": 0,
+    "topic_query": "audio synthesizer studio",
+    "thumbnail": "https://avatars.githubusercontent.com/u/367625276?v=4",
+    "info_url": "https://acuens.dev/synth/",
+    "official_url": "https://acuens.dev/synth/",
+    "raw_description": "A ~170 KB pure C99 zero-dependency procedural music, SFX & broadcast mastering engine + ~370 KB native 60 FPS studio — FFT reverb, BS.1770 loudness, bit-exact across compilers.",
+    "description": "Perangkat lunak \"acuens/synth\" dikembangkan oleh acuens dan ditempatkan pada kategori 02. Desain, Video & Audio berdasarkan topik penelusuran \"audio synthesizer studio\".\n\nRingkasan fungsi dan catatan katalog: A ~170 KB pure C99 zero-dependency procedural music, SFX & broadcast mastering engine + ~370 KB native 60 FPS studio — FFT reverb, BS.1770 loudness, bit-exact across compilers.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: MIT License). Bahasa pemrograman utama tercatat C. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
     "added_at": "2026-12-05T12:48:52.723Z",
     "updated_at": "2026-12-18T17:09:48.310Z",
     "id": "sw_1386750872",
