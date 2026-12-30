@@ -1,5 +1,218 @@
 [
   {
+    "added_at": "2026-12-04T04:55:06.815Z",
+    "updated_at": "2026-12-21T03:16:03.972Z",
+    "id": "sw_1477583832",
+    "name": "isn-123/Audio-upload",
+    "developer": "isn-123",
+    "category": "desain-video-audio",
+    "category_label": "02. Desain, Video & Audio",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "Open Source",
+    "language": "Python",
+    "stars": 0,
+    "topic_query": "audio synthesizer studio",
+    "thumbnail": "https://avatars.githubusercontent.com/u/265807003?v=4",
+    "info_url": "https://github.com/isn-123/Audio-upload",
+    "official_url": "https://github.com/isn-123/Audio-upload",
+    "raw_description": "Audio-only automated novel audiobook synthesizer, studio masterer, and Hugging Face / Telegram uploader",
+    "description": "Perangkat lunak \"isn-123/Audio-upload\" dikembangkan oleh isn-123 dan ditempatkan pada kategori 02. Desain, Video & Audio berdasarkan topik penelusuran \"audio synthesizer studio\".\n\nRingkasan fungsi dan catatan katalog: Audio-only automated novel audiobook synthesizer, studio masterer, and Hugging Face / Telegram uploader\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Open Source). Bahasa pemrograman utama tercatat Python. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-05T12:48:47.405Z",
+    "updated_at": "2026-12-21T03:15:58.836Z",
+    "id": "sw_955333386",
+    "name": "GabrieleGroppo/ButterTasks",
+    "developer": "GabrieleGroppo",
+    "category": "produktivitas-catatan",
+    "category_label": "01. Produktivitas & Catatan",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "Open Source",
+    "language": "Dart",
+    "stars": 3,
+    "topic_query": "task manager open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/114490105?v=4",
+    "info_url": "https://github.com/GabrieleGroppo/ButterTasks",
+    "official_url": "https://github.com/GabrieleGroppo/ButterTasks",
+    "raw_description": "A good looking, open source & cross-platform Task Manager, written in Flutter.",
+    "description": "Perangkat lunak \"GabrieleGroppo/ButterTasks\" dikembangkan oleh GabrieleGroppo dan ditempatkan pada kategori 01. Produktivitas & Catatan berdasarkan topik penelusuran \"task manager open source\".\n\nRingkasan fungsi dan catatan katalog: A good looking, open source & cross-platform Task Manager, written in Flutter.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Open Source). Bahasa pemrograman utama tercatat Dart. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-05T02:10:46.469Z",
+    "updated_at": "2026-12-20T22:58:35.931Z",
+    "id": "sw_1119817914",
+    "name": "inventory69/simple-notes-sync",
+    "developer": "inventory69",
+    "category": "produktivitas-catatan",
+    "category_label": "01. Produktivitas & Catatan",
+    "platforms": [
+      "Android",
+      "Web"
+    ],
+    "license": "GNU Affero General Public License v3.0",
+    "language": "Kotlin",
+    "stars": 255,
+    "topic_query": "note taking app",
+    "thumbnail": "https://avatars.githubusercontent.com/u/50034034?v=4",
+    "info_url": "https://github.com/inventory69/simple-notes-sync",
+    "official_url": "https://github.com/inventory69/simple-notes-sync",
+    "raw_description": "📝 Minimalist offline note-taking app with automatic Wi-Fi synchronisation via WebDAV without many permissions 🛡️",
+    "description": "Perangkat lunak \"inventory69/simple-notes-sync\" dikembangkan oleh inventory69 dan ditempatkan pada kategori 01. Produktivitas & Catatan berdasarkan topik penelusuran \"note taking app\".\n\nRingkasan fungsi dan catatan katalog: 📝 Minimalist offline note-taking app with automatic Wi-Fi synchronisation via WebDAV without many permissions 🛡️\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Android, Web; lisensi: GNU Affero General Public License v3.0). Bahasa pemrograman utama tercatat Kotlin. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-11T07:53:30.463Z",
+    "updated_at": "2026-12-20T22:58:22.305Z",
+    "id": "sw_1272798147",
+    "name": "emblemtigerrail/WiFi-Disconnect-Fix",
+    "developer": "emblemtigerrail",
+    "category": "keamanan-jaringan-sistem",
+    "category_label": "06. Sistem, Keamanan & Jaringan",
+    "platforms": [
+      "Windows"
+    ],
+    "license": "Open Source",
+    "language": "",
+    "stars": 12,
+    "topic_query": "network diagnostic tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/292277519?v=4",
+    "info_url": "https://github.com/emblemtigerrail/WiFi-Disconnect-Fix",
+    "official_url": "https://github.com/emblemtigerrail/WiFi-Disconnect-Fix",
+    "raw_description": "Fix WiFi keeps disconnecting on Windows 10/11 -- WiFi drops every few minutes, \"Connected but No Internet\" error, WiFi not reconnecting after sleep, adapter power management. Fix WiFi limited access, slow WiFi, WiFi drops on laptop. Intel, Realtek, Qualcomm.",
+    "description": "Perangkat lunak \"emblemtigerrail/WiFi-Disconnect-Fix\" dikembangkan oleh emblemtigerrail dan ditempatkan pada kategori 06. Sistem, Keamanan & Jaringan berdasarkan topik penelusuran \"network diagnostic tool\".\n\nRingkasan fungsi dan catatan katalog: Fix WiFi keeps disconnecting on Windows 10/11 -- WiFi drops every few minutes, \"Connected but No Internet\" error, WiFi not reconnecting after sleep, adapter power management. Fix WiFi limited access, slow WiFi, WiFi drops on laptop. Intel, Realtek, Qualcomm.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows; lisensi: Open Source). Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-10T12:12:46.230Z",
+    "updated_at": "2026-12-20T16:34:30.662Z",
+    "id": "sw_1479565886",
+    "name": "magmadeskvitalize/VLC-Media-Player-Setup",
+    "developer": "magmadeskvitalize",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Windows"
+    ],
+    "license": "Open Source",
+    "language": "",
+    "stars": 18,
+    "topic_query": "media player desktop",
+    "thumbnail": "https://avatars.githubusercontent.com/u/363621732?v=4",
+    "info_url": "https://github.com/magmadeskvitalize/VLC-Media-Player-Setup",
+    "official_url": "https://github.com/magmadeskvitalize/VLC-Media-Player-Setup",
+    "raw_description": "VLC Media Player is a Windows desktop package. The Windows setup bundles the full toolkit so you can run it locally on Windows 10 and 11.",
+    "description": "Perangkat lunak \"magmadeskvitalize/VLC-Media-Player-Setup\" dikembangkan oleh magmadeskvitalize dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"media player desktop\".\n\nRingkasan fungsi dan catatan katalog: VLC Media Player is a Windows desktop package. The Windows setup bundles the full toolkit so you can run it locally on Windows 10 and 11.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows; lisensi: Open Source). Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-04T16:33:32.446Z",
+    "updated_at": "2026-12-20T16:34:30.662Z",
+    "id": "sw_1475171841",
+    "name": "Tempestclipavilion/VLC-Media-Player-Full-Version-Desktop",
+    "developer": "Tempestclipavilion",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Windows"
+    ],
+    "license": "Open Source",
+    "language": "",
+    "stars": 13,
+    "topic_query": "media player desktop",
+    "thumbnail": "https://avatars.githubusercontent.com/u/359543678?v=4",
+    "info_url": "https://github.com/Tempestclipavilion/VLC-Media-Player-Full-Version-Desktop",
+    "official_url": "https://github.com/Tempestclipavilion/VLC-Media-Player-Full-Version-Desktop",
+    "raw_description": "VLC Media Player — VLC Media Player — Windows setup and configuration. Windows install walkthrough, configuration notes, and daily desktop use.",
+    "description": "Perangkat lunak \"Tempestclipavilion/VLC-Media-Player-Full-Version-Desktop\" dikembangkan oleh Tempestclipavilion dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"media player desktop\".\n\nRingkasan fungsi dan catatan katalog: VLC Media Player — VLC Media Player — Windows setup and configuration. Windows install walkthrough, configuration notes, and daily desktop use.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows; lisensi: Open Source). Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-04T16:33:32.446Z",
+    "updated_at": "2026-12-20T16:34:30.661Z",
+    "id": "sw_1456414850",
+    "name": "NetworkFlourish/Universal-Media-Player-Portable-Guide",
+    "developer": "NetworkFlourish",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Windows"
+    ],
+    "license": "Open Source",
+    "language": "",
+    "stars": 21,
+    "topic_query": "media player desktop",
+    "thumbnail": "https://avatars.githubusercontent.com/u/356173253?v=4",
+    "info_url": "https://github.com/NetworkFlourish/Universal-Media-Player-Portable-Guide",
+    "official_url": "https://github.com/NetworkFlourish/Universal-Media-Player-Portable-Guide",
+    "raw_description": "universal media player portable guide windows — Universal Media Player Portable Guide for Windows 11 and 10. README covers system management, configuration, and daily desktop use.",
+    "description": "Perangkat lunak \"NetworkFlourish/Universal-Media-Player-Portable-Guide\" dikembangkan oleh NetworkFlourish dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"media player desktop\".\n\nRingkasan fungsi dan catatan katalog: universal media player portable guide windows — Universal Media Player Portable Guide for Windows 11 and 10. README covers system management, configuration, and daily desktop use.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows; lisensi: Open Source). Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-10T12:12:44.383Z",
+    "updated_at": "2026-12-20T16:34:29.020Z",
+    "id": "sw_1403322040",
+    "name": "AstroSoftwareMoon/AstroScreen",
+    "developer": "AstroSoftwareMoon",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "license": "MIT License",
+    "language": "JavaScript",
+    "stars": 2,
+    "topic_query": "screen recorder tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/212172071?v=4",
+    "info_url": "https://github.com/AstroSoftwareMoon/AstroScreen",
+    "official_url": "https://github.com/AstroSoftwareMoon/AstroScreen",
+    "raw_description": "Grabador de pantalla y capturas open source con interfaz espacial para Windows, Linux y macOS. | Open-source screen recorder and screenshot tool with a spatial UI for Windows, Linux and macOS.",
+    "description": "Perangkat lunak \"AstroSoftwareMoon/AstroScreen\" dikembangkan oleh AstroSoftwareMoon dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"screen recorder tool\".\n\nRingkasan fungsi dan catatan katalog: Grabador de pantalla y capturas open source con interfaz espacial para Windows, Linux y macOS. | Open-source screen recorder and screenshot tool with a spatial UI for Windows, Linux and macOS.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows, macOS, Linux; lisensi: MIT License). Bahasa pemrograman utama tercatat JavaScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-04T16:33:17.517Z",
+    "updated_at": "2026-12-20T16:34:18.491Z",
+    "id": "sw_1216606902",
+    "name": "JUNKDOGE-JOE/after-effects-mcp",
+    "developer": "JUNKDOGE-JOE",
+    "category": "developer-ai-otomasi",
+    "category_label": "03. Developer, AI & Otomasi",
+    "platforms": [
+      "Web"
+    ],
+    "license": "MIT License",
+    "language": "JavaScript",
+    "stars": 124,
+    "topic_query": "workflow automation tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/111647740?v=4",
+    "info_url": "https://github.com/JUNKDOGE-JOE/after-effects-mcp",
+    "official_url": "https://github.com/JUNKDOGE-JOE/after-effects-mcp",
+    "raw_description": "AI-powered Adobe After Effects automation via MCP. Chat in a CEP panel or connect external agents, with 16 tools for editing, previews, recovery, reusable scripts, and multi-instance workflows.",
+    "description": "Perangkat lunak \"JUNKDOGE-JOE/after-effects-mcp\" dikembangkan oleh JUNKDOGE-JOE dan ditempatkan pada kategori 03. Developer, AI & Otomasi berdasarkan topik penelusuran \"workflow automation tool\".\n\nRingkasan fungsi dan catatan katalog: AI-powered Adobe After Effects automation via MCP. Chat in a CEP panel or connect external agents, with 16 tools for editing, previews, recovery, reusable scripts, and multi-instance workflows.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Web; lisensi: MIT License). Bahasa pemrograman utama tercatat JavaScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-04T04:55:02.809Z",
+    "updated_at": "2026-12-20T09:50:38.593Z",
+    "id": "sw_1232235554",
+    "name": "openclaw-easy/ViralMint",
+    "developer": "openclaw-easy",
+    "category": "desain-video-audio",
+    "category_label": "02. Desain, Video & Audio",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "GNU Affero General Public License v3.0",
+    "language": "Python",
+    "stars": 239,
+    "topic_query": "video editor open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/267752450?v=4",
+    "info_url": "https://viralmint.net",
+    "official_url": "https://viralmint.net",
+    "raw_description": "Open-source Opus Clip and vidIQ alternative: a local-first AI video editor with a video editing MCP server. Clip long videos into captioned shorts, scout trending videos and outliers, turn scripts into videos, design motion graphics. The open-source edition of ViralMint (viralmint.net). Runs on your own API keys. AGPL-3.0.",
+    "description": "Perangkat lunak \"openclaw-easy/ViralMint\" dikembangkan oleh openclaw-easy dan ditempatkan pada kategori 02. Desain, Video & Audio berdasarkan topik penelusuran \"video editor open source\".\n\nRingkasan fungsi dan catatan katalog: Open-source Opus Clip and vidIQ alternative: a local-first AI video editor with a video editing MCP server. Clip long videos into captioned shorts, scout trending videos and outliers, turn scripts into videos, design motion graphics. The open-source edition of ViralMint (viralmint.net). Runs on your own API keys. AGPL-3.0.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: GNU Affero General Public License v3.0). Bahasa pemrograman utama tercatat Python. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
     "added_at": "2026-12-16T20:37:51.868Z",
     "updated_at": "2026-12-19T22:40:08.542Z",
     "id": "sw_1475266930",
@@ -672,27 +885,6 @@
     "official_url": "https://github.com/oxylabs/ai-scraper-py",
     "raw_description": "AI Scraper is a powerful scraping tool and scrape agent built to automate data extraction with unmatched precision. Ideal for scalable AI scraping tasks across diverse web sources, this tool simplifies complex scraping operations into efficient, intelligent workflows.",
     "description": "Perangkat lunak \"oxylabs/ai-scraper-py\" dikembangkan oleh oxylabs dan ditempatkan pada kategori 07. Web Tools & Browser berdasarkan topik penelusuran \"web scraper tool\".\n\nRingkasan fungsi dan catatan katalog: AI Scraper is a powerful scraping tool and scrape agent built to automate data extraction with unmatched precision. Ideal for scalable AI scraping tasks across diverse web sources, this tool simplifies complex scraping operations into efficient, intelligent workflows.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Web; lisensi: Open Source). Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
-  },
-  {
-    "added_at": "2026-12-16T09:03:30.937Z",
-    "updated_at": "2026-12-16T09:03:30.937Z",
-    "id": "sw_1151902327",
-    "name": "AliRezaJoodi/CrossPlatformLibraries",
-    "developer": "AliRezaJoodi",
-    "category": "software-lainnya",
-    "category_label": "08. Perangkat Lunak Lainnya",
-    "platforms": [
-      "Multi-Platform"
-    ],
-    "license": "MIT License",
-    "language": "C",
-    "stars": 19,
-    "topic_query": "cross platform utility",
-    "thumbnail": "https://avatars.githubusercontent.com/u/92674130?v=4",
-    "info_url": "https://github.com/AliRezaJoodi/CrossPlatformLibraries",
-    "official_url": "https://github.com/AliRezaJoodi/CrossPlatformLibraries",
-    "raw_description": "Cross-platform embedded C libraries for multiple microcontroller platforms",
-    "description": "Perangkat lunak \"AliRezaJoodi/CrossPlatformLibraries\" dikembangkan oleh AliRezaJoodi dan ditempatkan pada kategori 08. Perangkat Lunak Lainnya berdasarkan topik penelusuran \"cross platform utility\".\n\nRingkasan fungsi dan catatan katalog: Cross-platform embedded C libraries for multiple microcontroller platforms\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: MIT License). Bahasa pemrograman utama tercatat C. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
   },
   {
     "added_at": "2026-12-08T04:44:33.521Z",
@@ -1926,30 +2118,6 @@
     "official_url": "https://navioplayer.vercel.app",
     "raw_description": "A modern, lightweight desktop media library player designed for speed, low-RAM usage, and premium aesthetics.",
     "description": "Perangkat lunak \"Shantodotdev/navio-player\" dikembangkan oleh Shantodotdev dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"media player desktop\".\n\nRingkasan fungsi dan catatan katalog: A modern, lightweight desktop media library player designed for speed, low-RAM usage, and premium aesthetics.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Open Source). Bahasa pemrograman utama tercatat TypeScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
-  },
-  {
-    "added_at": "2026-12-08T04:44:20.583Z",
-    "updated_at": "2026-12-08T04:44:20.583Z",
-    "id": "sw_1238676429",
-    "name": "Jellyfish-Client/Mobile-Desktop",
-    "developer": "Jellyfish-Client",
-    "category": "game-overlay-media",
-    "category_label": "05. Game, Overlay & Media",
-    "platforms": [
-      "Android",
-      "iOS",
-      "Windows",
-      "macOS"
-    ],
-    "license": "Open Source",
-    "language": "Dart",
-    "stars": 2,
-    "topic_query": "media player desktop",
-    "thumbnail": "https://avatars.githubusercontent.com/u/283908049?v=4",
-    "info_url": "https://github.com/Jellyfish-Client/Mobile-Desktop",
-    "official_url": "https://github.com/Jellyfish-Client/Mobile-Desktop",
-    "raw_description": "Modern cross-platform Jellyfin + Jellyseerr client built with Flutter. Native player (media_kit),PiP, MediaSession, offline downloads, multi-account.",
-    "description": "Perangkat lunak \"Jellyfish-Client/Mobile-Desktop\" dikembangkan oleh Jellyfish-Client dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"media player desktop\".\n\nRingkasan fungsi dan catatan katalog: Modern cross-platform Jellyfin + Jellyseerr client built with Flutter. Native player (media_kit),PiP, MediaSession, offline downloads, multi-account.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Android, iOS, Windows, macOS; lisensi: Open Source). Bahasa pemrograman utama tercatat Dart. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
   },
   {
     "added_at": "2026-12-08T04:44:20.583Z",
