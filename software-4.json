@@ -1,5 +1,195 @@
 [
   {
+    "added_at": "2026-12-16T20:37:51.868Z",
+    "updated_at": "2026-12-19T22:40:08.542Z",
+    "id": "sw_1475266930",
+    "name": "codeWithNitish01/OpenUltron",
+    "developer": "codeWithNitish01",
+    "category": "developer-ai-otomasi",
+    "category_label": "03. Developer, AI & Otomasi",
+    "platforms": [
+      "Windows",
+      "Web"
+    ],
+    "license": "Apache License 2.0",
+    "language": "Python",
+    "stars": 1949,
+    "topic_query": "ai assistant local",
+    "thumbnail": "https://avatars.githubusercontent.com/u/268613056?v=4",
+    "info_url": "https://github.com/codeWithNitish01/OpenUltron",
+    "official_url": "https://github.com/codeWithNitish01/OpenUltron",
+    "raw_description": "Your own voice AI assistant (\"Ultron\") for your PC, for $0. It knows your voice and answers only you, not the TV or a stranger. Live neural-orb HUD, offline wake word, free NVIDIA Nemotron/OpenRouter brain, local Ollama fallback. Built on Stanford's OpenJarvis.",
+    "description": "Perangkat lunak \"codeWithNitish01/OpenUltron\" dikembangkan oleh codeWithNitish01 dan ditempatkan pada kategori 03. Developer, AI & Otomasi berdasarkan topik penelusuran \"ai assistant local\".\n\nRingkasan fungsi dan catatan katalog: Your own voice AI assistant (\"Ultron\") for your PC, for $0. It knows your voice and answers only you, not the TV or a stranger. Live neural-orb HUD, offline wake word, free NVIDIA Nemotron/OpenRouter brain, local Ollama fallback. Built on Stanford's OpenJarvis.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows, Web; lisensi: Apache License 2.0). Bahasa pemrograman utama tercatat Python. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-08T04:44:29.907Z",
+    "updated_at": "2026-12-19T16:17:35.128Z",
+    "id": "sw_328500556",
+    "name": "ScratchAddons/DevtoolsExtension",
+    "developer": "ScratchAddons",
+    "category": "web-browser-ekstensi",
+    "category_label": "07. Web Tools & Browser",
+    "platforms": [
+      "Web"
+    ],
+    "license": "GNU General Public License v3.0",
+    "language": "JavaScript",
+    "stars": 11,
+    "topic_query": "browser extension tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/68296977?v=4",
+    "info_url": "https://chrome.google.com/webstore/detail/scratch-3-developer-tools/phacniajokfchdcamjhonkbhlcipplno",
+    "official_url": "https://chrome.google.com/webstore/detail/scratch-3-developer-tools/phacniajokfchdcamjhonkbhlcipplno",
+    "raw_description": "\"Scratch 3 Developer Tools\" as a standalone browser extension, based on the editor-devtools Scratch Addons addon.",
+    "description": "Perangkat lunak \"ScratchAddons/DevtoolsExtension\" dikembangkan oleh ScratchAddons dan ditempatkan pada kategori 07. Web Tools & Browser berdasarkan topik penelusuran \"browser extension tool\".\n\nRingkasan fungsi dan catatan katalog: \"Scratch 3 Developer Tools\" as a standalone browser extension, based on the editor-devtools Scratch Addons addon.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Web; lisensi: GNU General Public License v3.0). Bahasa pemrograman utama tercatat JavaScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-08T04:44:26.321Z",
+    "updated_at": "2026-12-19T16:17:31.624Z",
+    "id": "sw_1112212321",
+    "name": "emRival/PMJ-Secure",
+    "developer": "emRival",
+    "category": "keamanan-jaringan-sistem",
+    "category_label": "06. Sistem, Keamanan & Jaringan",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "Open Source",
+    "language": "Svelte",
+    "stars": 3,
+    "topic_query": "password manager open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/90138726?v=4",
+    "info_url": "https://secure.idnbogor.id",
+    "official_url": "https://secure.idnbogor.id",
+    "raw_description": "PMJ Secure is a modern, secure, and open-source password generator and manager built with SvelteKit and SQLite. It features military-grade encryption, a secure personal vault, and a clean, professional user interface.",
+    "description": "Perangkat lunak \"emRival/PMJ-Secure\" dikembangkan oleh emRival dan ditempatkan pada kategori 06. Sistem, Keamanan & Jaringan berdasarkan topik penelusuran \"password manager open source\".\n\nRingkasan fungsi dan catatan katalog: PMJ Secure is a modern, secure, and open-source password generator and manager built with SvelteKit and SQLite. It features military-grade encryption, a secure personal vault, and a clean, professional user interface.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Open Source). Bahasa pemrograman utama tercatat Svelte. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-08T04:44:24.455Z",
+    "updated_at": "2026-12-19T16:17:29.700Z",
+    "id": "sw_1468484783",
+    "name": "PinControlHuma/hardware-identity-control",
+    "developer": "PinControlHuma",
+    "category": "keamanan-jaringan-sistem",
+    "category_label": "06. Sistem, Keamanan & Jaringan",
+    "platforms": [
+      "Windows"
+    ],
+    "license": "MIT License",
+    "language": "C++",
+    "stars": 3,
+    "topic_query": "network diagnostic tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/360150900?v=4",
+    "info_url": "https://github.com/PinControlHuma/hardware-identity-control",
+    "official_url": "https://github.com/PinControlHuma/hardware-identity-control",
+    "raw_description": "🛡️ HWID Spoofer Full 2026 - Premium Windows PC Utility with Hardware ID Management, System Identifier Overview, Disk & Network Information, Device Diagnostics, One-Click Dashboard, Clean Interface and Advanced System Tools.",
+    "description": "Perangkat lunak \"PinControlHuma/hardware-identity-control\" dikembangkan oleh PinControlHuma dan ditempatkan pada kategori 06. Sistem, Keamanan & Jaringan berdasarkan topik penelusuran \"network diagnostic tool\".\n\nRingkasan fungsi dan catatan katalog: 🛡️ HWID Spoofer Full 2026 - Premium Windows PC Utility with Hardware ID Management, System Identifier Overview, Disk & Network Information, Device Diagnostics, One-Click Dashboard, Clean Interface and Advanced System Tools.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows; lisensi: MIT License). Bahasa pemrograman utama tercatat C++. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-15T17:44:53.491Z",
+    "updated_at": "2026-12-19T09:45:58.098Z",
+    "id": "sw_1491535530",
+    "name": "akashbiswas7074/screen-tool",
+    "developer": "akashbiswas7074",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "Open Source",
+    "language": "Python",
+    "stars": 0,
+    "topic_query": "screen recorder tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/132830479?v=4",
+    "info_url": "https://github.com/akashbiswas7074/screen-tool",
+    "official_url": "https://github.com/akashbiswas7074/screen-tool",
+    "raw_description": "Screenshot & Screen Recorder with Win+Shift+S/R hotkeys, region selection, auto clipboard copy",
+    "description": "Perangkat lunak \"akashbiswas7074/screen-tool\" dikembangkan oleh akashbiswas7074 dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"screen recorder tool\".\n\nRingkasan fungsi dan catatan katalog: Screenshot & Screen Recorder with Win+Shift+S/R hotkeys, region selection, auto clipboard copy\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Open Source). Bahasa pemrograman utama tercatat Python. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:45.119Z",
+    "updated_at": "2026-12-19T09:45:58.098Z",
+    "id": "sw_1198939852",
+    "name": "quicksparrow/win-screen-recording",
+    "developer": "quicksparrow",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Windows"
+    ],
+    "license": "Open Source",
+    "language": "TypeScript",
+    "stars": 0,
+    "topic_query": "screen recorder tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/206149536?v=4",
+    "info_url": "https://github.com/quicksparrow/win-screen-recording",
+    "official_url": "https://github.com/quicksparrow/win-screen-recording",
+    "raw_description": "Simple screen recorder tool for Windows",
+    "description": "Perangkat lunak \"quicksparrow/win-screen-recording\" dikembangkan oleh quicksparrow dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"screen recorder tool\".\n\nRingkasan fungsi dan catatan katalog: Simple screen recorder tool for Windows\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows; lisensi: Open Source). Bahasa pemrograman utama tercatat TypeScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:45.119Z",
+    "updated_at": "2026-12-19T09:45:58.098Z",
+    "id": "sw_788509330",
+    "name": "vxpen/screen_recorder",
+    "developer": "vxpen",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "BSD 3-Clause \"New\" or \"Revised\" License",
+    "language": "Objective-C",
+    "stars": 0,
+    "topic_query": "screen recorder tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/167106307?v=4",
+    "info_url": "https://github.com/vxpen/screen_recorder",
+    "official_url": "https://github.com/vxpen/screen_recorder",
+    "raw_description": "tools for recording screen to photo and video",
+    "description": "Perangkat lunak \"vxpen/screen_recorder\" dikembangkan oleh vxpen dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"screen recorder tool\".\n\nRingkasan fungsi dan catatan katalog: tools for recording screen to photo and video\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: BSD 3-Clause \"New\" or \"Revised\" License). Bahasa pemrograman utama tercatat Objective-C. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:45.119Z",
+    "updated_at": "2026-12-19T09:45:58.098Z",
+    "id": "sw_338797085",
+    "name": "ma-abdellaoui/Screenshot-Recorder",
+    "developer": "ma-abdellaoui",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Windows"
+    ],
+    "license": "Open Source",
+    "language": "Visual Basic .NET",
+    "stars": 0,
+    "topic_query": "screen recorder tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/68826312?v=4",
+    "info_url": "https://github.com/ma-abdellaoui/Screenshot-Recorder",
+    "official_url": "https://github.com/ma-abdellaoui/Screenshot-Recorder",
+    "raw_description": "A Tool for taking continuous screenshots of the screen.",
+    "description": "Perangkat lunak \"ma-abdellaoui/Screenshot-Recorder\" dikembangkan oleh ma-abdellaoui dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"screen recorder tool\".\n\nRingkasan fungsi dan catatan katalog: A Tool for taking continuous screenshots of the screen.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows; lisensi: Open Source). Bahasa pemrograman utama tercatat Visual Basic .NET. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:42.688Z",
+    "updated_at": "2026-12-19T09:45:56.025Z",
+    "id": "sw_1326494217",
+    "name": "kewuamigo/glint-overlay",
+    "developer": "kewuamigo",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Windows"
+    ],
+    "license": "MIT License",
+    "language": "C++",
+    "stars": 1,
+    "topic_query": "game launcher open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/74595548?v=4",
+    "info_url": "https://github.com/kewuamigo/glint-overlay",
+    "official_url": "https://github.com/kewuamigo/glint-overlay",
+    "raw_description": "Open-source Windows game overlay — launcher, CEF UI, app SDK, self-host cloud sync",
+    "description": "Perangkat lunak \"kewuamigo/glint-overlay\" dikembangkan oleh kewuamigo dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"game launcher open source\".\n\nRingkasan fungsi dan catatan katalog: Open-source Windows game overlay — launcher, CEF UI, app SDK, self-host cloud sync\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows; lisensi: MIT License). Bahasa pemrograman utama tercatat C++. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
     "added_at": "2026-12-07T14:29:42.688Z",
     "updated_at": "2026-12-19T09:45:56.025Z",
     "id": "sw_1227197199",
