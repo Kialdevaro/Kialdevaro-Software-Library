@@ -1,5 +1,195 @@
 [
   {
+    "added_at": "2026-12-06T16:44:09.107Z",
+    "updated_at": "2026-12-22T21:11:33.163Z",
+    "id": "sw_1466400091",
+    "name": "polygonprivatedome/FreshBooks-Invoicing-Manager",
+    "developer": "polygonprivatedome",
+    "category": "android-mobile-utility",
+    "category_label": "04. Aplikasi Mobile & Utilitas",
+    "platforms": [
+      "Windows"
+    ],
+    "license": "Open Source",
+    "language": "",
+    "stars": 14,
+    "topic_query": "file manager tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/359482077?v=4",
+    "info_url": "https://github.com/polygonprivatedome/FreshBooks-Invoicing-Manager",
+    "official_url": "https://github.com/polygonprivatedome/FreshBooks-Invoicing-Manager",
+    "raw_description": "FreshBooks Invoicing Manager Setup on Windows 10 and 11 — file-management, desktop-management, organization-tools.",
+    "description": "Perangkat lunak \"polygonprivatedome/FreshBooks-Invoicing-Manager\" dikembangkan oleh polygonprivatedome dan ditempatkan pada kategori 04. Aplikasi Mobile & Utilitas berdasarkan topik penelusuran \"file manager tool\".\n\nRingkasan fungsi dan catatan katalog: FreshBooks Invoicing Manager Setup on Windows 10 and 11 — file-management, desktop-management, organization-tools.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows; lisensi: Open Source). Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:36.076Z",
+    "updated_at": "2026-12-22T21:11:29.492Z",
+    "id": "sw_1100086968",
+    "name": "PankajGupta-dev/MagnetometerSensor",
+    "developer": "PankajGupta-dev",
+    "category": "android-mobile-utility",
+    "category_label": "04. Aplikasi Mobile & Utilitas",
+    "platforms": [
+      "Android"
+    ],
+    "license": "Open Source",
+    "language": "Kotlin",
+    "stars": 3,
+    "topic_query": "android utility tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/204332350?v=4",
+    "info_url": "https://github.com/PankajGupta-dev/MagnetometerSensor",
+    "official_url": "https://github.com/PankajGupta-dev/MagnetometerSensor",
+    "raw_description": "Whether you're navigating the outdoors or just need a reliable orientation tool, this compass is built to deliver accurate direction with minimal friction. It's lightweight, responsive, and compatible with approximately 98.6% of Android devices, making it a truly inclusive utility.",
+    "description": "Perangkat lunak \"PankajGupta-dev/MagnetometerSensor\" dikembangkan oleh PankajGupta-dev dan ditempatkan pada kategori 04. Aplikasi Mobile & Utilitas berdasarkan topik penelusuran \"android utility tool\".\n\nRingkasan fungsi dan catatan katalog: Whether you're navigating the outdoors or just need a reliable orientation tool, this compass is built to deliver accurate direction with minimal friction. It's lightweight, responsive, and compatible with approximately 98.6% of Android devices, making it a truly inclusive utility.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Android; lisensi: Open Source). Bahasa pemrograman utama tercatat Kotlin. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:33.837Z",
+    "updated_at": "2026-12-22T21:11:27.545Z",
+    "id": "sw_1291609179",
+    "name": "LunarWerxs/LunarWerxs",
+    "developer": "LunarWerxs",
+    "category": "developer-ai-otomasi",
+    "category_label": "03. Developer, AI & Otomasi",
+    "platforms": [
+      "iOS",
+      "Windows"
+    ],
+    "license": "Open Source",
+    "language": "Python",
+    "stars": 1,
+    "topic_query": "developer cli utility",
+    "thumbnail": "https://avatars.githubusercontent.com/u/245787895?v=4",
+    "info_url": "https://lunarwerx.com",
+    "official_url": "https://lunarwerx.com",
+    "raw_description": "Profile README for LunarWerx Studios. AI-powered tools and developer products: small sharp utilities plus larger platforms, all shipped.",
+    "description": "Perangkat lunak \"LunarWerxs/LunarWerxs\" dikembangkan oleh LunarWerxs dan ditempatkan pada kategori 03. Developer, AI & Otomasi berdasarkan topik penelusuran \"developer cli utility\".\n\nRingkasan fungsi dan catatan katalog: Profile README for LunarWerx Studios. AI-powered tools and developer products: small sharp utilities plus larger platforms, all shipped.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (iOS, Windows; lisensi: Open Source). Bahasa pemrograman utama tercatat Python. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-15T17:44:40.264Z",
+    "updated_at": "2026-12-22T21:11:25.720Z",
+    "id": "sw_1360328853",
+    "name": "duckmartians/G-Labs-Studio",
+    "developer": "duckmartians",
+    "category": "developer-ai-otomasi",
+    "category_label": "03. Developer, AI & Otomasi",
+    "platforms": [
+      "Web"
+    ],
+    "license": "Open Source",
+    "language": "",
+    "stars": 38,
+    "topic_query": "workflow automation tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/169267726?v=4",
+    "info_url": "https://duckspace.net/g-labs-studio/",
+    "official_url": "https://duckspace.net/g-labs-studio/",
+    "raw_description": "Desktop app for batch AI image & video generation with your own accounts - Google Flow (Veo 3.1, Omni Flash, Nano Banana), Google Vids, Google Pics, GPT Image, Meta Vibes, Meta Muse, Dreamina and Grok. Queue, parallel runs, workflows, video tools, MCP server for AI agents (Claude Code, Codex, Cursor) and REST API.",
+    "description": "Perangkat lunak \"duckmartians/G-Labs-Studio\" dikembangkan oleh duckmartians dan ditempatkan pada kategori 03. Developer, AI & Otomasi berdasarkan topik penelusuran \"workflow automation tool\".\n\nRingkasan fungsi dan catatan katalog: Desktop app for batch AI image & video generation with your own accounts - Google Flow (Veo 3.1, Omni Flash, Nano Banana), Google Vids, Google Pics, GPT Image, Meta Vibes, Meta Muse, Dreamina and Grok. Queue, parallel runs, workflows, video tools, MCP server for AI agents (Claude Code, Codex, Cursor) and REST API.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Web; lisensi: Open Source). Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:31.681Z",
+    "updated_at": "2026-12-22T21:11:25.720Z",
+    "id": "sw_1262822543",
+    "name": "M-Haziq-Iqbal/Forza-Horizon-6-Wheelspin-Macro",
+    "developer": "M-Haziq-Iqbal",
+    "category": "developer-ai-otomasi",
+    "category_label": "03. Developer, AI & Otomasi",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "MIT License",
+    "language": "AutoHotkey",
+    "stars": 28,
+    "topic_query": "workflow automation tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/90995186?v=4",
+    "info_url": "https://github.com/M-Haziq-Iqbal/Forza-Horizon-6-Wheelspin-Macro",
+    "official_url": "https://github.com/M-Haziq-Iqbal/Forza-Horizon-6-Wheelspin-Macro",
+    "raw_description": "AutoHotkey v2 automation tool for Forza Horizon 6 featuring a custom UI, session tracking, and workflow automation for efficient in-game progression.",
+    "description": "Perangkat lunak \"M-Haziq-Iqbal/Forza-Horizon-6-Wheelspin-Macro\" dikembangkan oleh M-Haziq-Iqbal dan ditempatkan pada kategori 03. Developer, AI & Otomasi berdasarkan topik penelusuran \"workflow automation tool\".\n\nRingkasan fungsi dan catatan katalog: AutoHotkey v2 automation tool for Forza Horizon 6 featuring a custom UI, session tracking, and workflow automation for efficient in-game progression.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: MIT License). Bahasa pemrograman utama tercatat AutoHotkey. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:31.681Z",
+    "updated_at": "2026-12-22T21:11:25.720Z",
+    "id": "sw_1168787190",
+    "name": "wulaosiji/skills",
+    "developer": "wulaosiji",
+    "category": "developer-ai-otomasi",
+    "category_label": "03. Developer, AI & Otomasi",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "Open Source",
+    "language": "Python",
+    "stars": 28,
+    "topic_query": "workflow automation tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/177007457?v=4",
+    "info_url": "https://uniqueclub.ai",
+    "official_url": "https://uniqueclub.ai",
+    "raw_description": "AI agent skills for workflow automation — Feishu integration, content generation, data processing, and media tools by UniqueClub",
+    "description": "Perangkat lunak \"wulaosiji/skills\" dikembangkan oleh wulaosiji dan ditempatkan pada kategori 03. Developer, AI & Otomasi berdasarkan topik penelusuran \"workflow automation tool\".\n\nRingkasan fungsi dan catatan katalog: AI agent skills for workflow automation — Feishu integration, content generation, data processing, and media tools by UniqueClub\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Open Source). Bahasa pemrograman utama tercatat Python. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:31.681Z",
+    "updated_at": "2026-12-22T21:11:25.720Z",
+    "id": "sw_965093547",
+    "name": "pratikjadhav2726/Unified-MCP-Tool-Graph",
+    "developer": "pratikjadhav2726",
+    "category": "developer-ai-otomasi",
+    "category_label": "03. Developer, AI & Otomasi",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "MIT License",
+    "language": "Python",
+    "stars": 28,
+    "topic_query": "workflow automation tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/44173994?v=4",
+    "info_url": "https://github.com/pratikjadhav2726/Unified-MCP-Tool-Graph",
+    "official_url": "https://github.com/pratikjadhav2726/Unified-MCP-Tool-Graph",
+    "raw_description": "Instead of dumping 1000+ tools into a model’s prompt and expecting it to choose wisely, the Unified MCP Tool Graph equips your LLM with structure, clarity, and relevance. It fixes tool confusion, prevents infinite loops, and enables modular, intelligent agent workflows.",
+    "description": "Perangkat lunak \"pratikjadhav2726/Unified-MCP-Tool-Graph\" dikembangkan oleh pratikjadhav2726 dan ditempatkan pada kategori 03. Developer, AI & Otomasi berdasarkan topik penelusuran \"workflow automation tool\".\n\nRingkasan fungsi dan catatan katalog: Instead of dumping 1000+ tools into a model’s prompt and expecting it to choose wisely, the Unified MCP Tool Graph equips your LLM with structure, clarity, and relevance. It fixes tool confusion, prevents infinite loops, and enables modular, intelligent agent workflows.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: MIT License). Bahasa pemrograman utama tercatat Python. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:29.824Z",
+    "updated_at": "2026-12-22T21:11:24.133Z",
+    "id": "sw_1257149881",
+    "name": "titechprabhasolutions/Brahma-AI---Lite",
+    "developer": "titechprabhasolutions",
+    "category": "developer-ai-otomasi",
+    "category_label": "03. Developer, AI & Otomasi",
+    "platforms": [
+      "Web"
+    ],
+    "license": "Open Source",
+    "language": "Python",
+    "stars": 78,
+    "topic_query": "ai assistant local",
+    "thumbnail": "https://avatars.githubusercontent.com/u/245424597?v=4",
+    "info_url": "https://github.com/titechprabhasolutions/Brahma-AI---Lite",
+    "official_url": "https://github.com/titechprabhasolutions/Brahma-AI---Lite",
+    "raw_description": "Brahma AI is a AI assistant with voice control, local task automation, with an cool dashboard. It supports multi‑step commands, browser automation, routines, and a modular backend.",
+    "description": "Perangkat lunak \"titechprabhasolutions/Brahma-AI---Lite\" dikembangkan oleh titechprabhasolutions dan ditempatkan pada kategori 03. Developer, AI & Otomasi berdasarkan topik penelusuran \"ai assistant local\".\n\nRingkasan fungsi dan catatan katalog: Brahma AI is a AI assistant with voice control, local task automation, with an cool dashboard. It supports multi‑step commands, browser automation, routines, and a modular backend.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Web; lisensi: Open Source). Bahasa pemrograman utama tercatat Python. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:29.824Z",
+    "updated_at": "2026-12-22T21:11:24.133Z",
+    "id": "sw_1231839648",
+    "name": "wangjc683/galley",
+    "developer": "wangjc683",
+    "category": "developer-ai-otomasi",
+    "category_label": "03. Developer, AI & Otomasi",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "MIT License",
+    "language": "TypeScript",
+    "stars": 75,
+    "topic_query": "ai assistant local",
+    "thumbnail": "https://avatars.githubusercontent.com/u/97655983?v=4",
+    "info_url": "https://github.com/wangjc683/galley",
+    "official_url": "https://github.com/wangjc683/galley",
+    "raw_description": "Less harness. More model. A lightweight local AI assistant. / 极简 harness 的本地全能 AI 助理。",
+    "description": "Perangkat lunak \"wangjc683/galley\" dikembangkan oleh wangjc683 dan ditempatkan pada kategori 03. Developer, AI & Otomasi berdasarkan topik penelusuran \"ai assistant local\".\n\nRingkasan fungsi dan catatan katalog: Less harness. More model. A lightweight local AI assistant. / 极简 harness 的本地全能 AI 助理。\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: MIT License). Bahasa pemrograman utama tercatat TypeScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
     "added_at": "2026-12-07T14:29:29.824Z",
     "updated_at": "2026-12-22T21:11:24.133Z",
     "id": "sw_1189682942",
