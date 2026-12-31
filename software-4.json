@@ -1,5 +1,173 @@
 [
   {
+    "added_at": "2026-12-08T04:44:20.583Z",
+    "updated_at": "2026-12-23T04:08:25.436Z",
+    "id": "sw_1233097625",
+    "name": "christliebdela/lieb-player",
+    "developer": "christliebdela",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "MIT License",
+    "language": "TypeScript",
+    "stars": 2,
+    "topic_query": "media player desktop",
+    "thumbnail": "https://avatars.githubusercontent.com/u/196244628?v=4",
+    "info_url": "https://github.com/christliebdela/lieb-player",
+    "official_url": "https://github.com/christliebdela/lieb-player",
+    "raw_description": "A clean, modern desktop media player with Lightweight, high-performance, intuitive UX, and elegant interface.",
+    "description": "Perangkat lunak \"christliebdela/lieb-player\" dikembangkan oleh christliebdela dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"media player desktop\".\n\nRingkasan fungsi dan catatan katalog: A clean, modern desktop media player with Lightweight, high-performance, intuitive UX, and elegant interface.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: MIT License). Bahasa pemrograman utama tercatat TypeScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:45.119Z",
+    "updated_at": "2026-12-22T21:11:36.817Z",
+    "id": "sw_1457860560",
+    "name": "jkahn24/screenshot-tool",
+    "developer": "jkahn24",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Windows"
+    ],
+    "license": "MIT License",
+    "language": "Python",
+    "stars": 0,
+    "topic_query": "screen recorder tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/178647479?v=4",
+    "info_url": "https://github.com/jkahn24/screenshot-tool",
+    "official_url": "https://github.com/jkahn24/screenshot-tool",
+    "raw_description": "Keyboard-first region capture, scrolling capture and screen recorder for Windows",
+    "description": "Perangkat lunak \"jkahn24/screenshot-tool\" dikembangkan oleh jkahn24 dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"screen recorder tool\".\n\nRingkasan fungsi dan catatan katalog: Keyboard-first region capture, scrolling capture and screen recorder for Windows\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows; lisensi: MIT License). Bahasa pemrograman utama tercatat Python. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:45.119Z",
+    "updated_at": "2026-12-22T21:11:36.817Z",
+    "id": "sw_1122514971",
+    "name": "yotsuda/ScreenRecorder",
+    "developer": "yotsuda",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Windows"
+    ],
+    "license": "MIT License",
+    "language": "PowerShell",
+    "stars": 0,
+    "topic_query": "screen recorder tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/6428198?v=4",
+    "info_url": "https://www.powershellgallery.com/packages/ScreenRecorder",
+    "official_url": "https://www.powershellgallery.com/packages/ScreenRecorder",
+    "raw_description": "Screen capture tool with clock overlay for debugging and log correlation. No external dependencies required.",
+    "description": "Perangkat lunak \"yotsuda/ScreenRecorder\" dikembangkan oleh yotsuda dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"screen recorder tool\".\n\nRingkasan fungsi dan catatan katalog: Screen capture tool with clock overlay for debugging and log correlation. No external dependencies required.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows; lisensi: MIT License). Bahasa pemrograman utama tercatat PowerShell. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:45.119Z",
+    "updated_at": "2026-12-22T21:11:36.817Z",
+    "id": "sw_1047986186",
+    "name": "follycake/WpfScreenRecorder",
+    "developer": "follycake",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "MIT License",
+    "language": "C#",
+    "stars": 0,
+    "topic_query": "screen recorder tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/60630557?v=4",
+    "info_url": "https://github.com/follycake/WpfScreenRecorder",
+    "official_url": "https://github.com/follycake/WpfScreenRecorder",
+    "raw_description": "A dead simple screen recording app",
+    "description": "Perangkat lunak \"follycake/WpfScreenRecorder\" dikembangkan oleh follycake dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"screen recorder tool\".\n\nRingkasan fungsi dan catatan katalog: A dead simple screen recording app\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: MIT License). Bahasa pemrograman utama tercatat C#. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:45.119Z",
+    "updated_at": "2026-12-22T21:11:36.817Z",
+    "id": "sw_877012247",
+    "name": "crjaracarter/screen-recorder_SAR-TOOL",
+    "developer": "crjaracarter",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "Open Source",
+    "language": "TypeScript",
+    "stars": 0,
+    "topic_query": "screen recorder tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/101837529?v=4",
+    "info_url": "https://screen-recorder-rho.vercel.app",
+    "official_url": "https://screen-recorder-rho.vercel.app",
+    "raw_description": "",
+    "description": "Perangkat lunak \"crjaracarter/screen-recorder_SAR-TOOL\" dikembangkan oleh crjaracarter dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"screen recorder tool\".\n\nRingkasan fungsi dan catatan katalog: Perangkat lunak \"crjaracarter/screen-recorder_SAR-TOOL\" dikembangkan oleh crjaracarter dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"screen recorder tool\". Ringkasan fungsi dan catatan katalog: Perangkat lunak \"crjaracarter/screen-recorder_SAR-TOOL\" dikembangkan oleh crjaracarter dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"screen recorder tool\". Ringkasan fungsi dan catatan katalog: Perangkat lunak \"crjaracarter/screen-recorder_SAR-TOOL\" dikembangkan oleh crjaracarter dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"screen recorder tool\". Entri ini dicatat sebagai informasi katalog perangkat lunak untuk membantu pengguna meninjau dukungan platform (Multi-Platform) serta status lisensi (Open Source). Katalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Open Source). Bahasa pemrograman utama tercatat TypeScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya. Katalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Open Source). Bahasa pemrograman utama tercatat TypeScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya. Katalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Open Source). Bahasa pemrograman utama tercatat TypeScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Open Source). Bahasa pemrograman utama tercatat TypeScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:45.119Z",
+    "updated_at": "2026-12-22T21:11:36.817Z",
+    "id": "sw_741173872",
+    "name": "andresalba/JsToolboxScreenRecorder",
+    "developer": "andresalba",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "Open Source",
+    "language": "HTML",
+    "stars": 0,
+    "topic_query": "screen recorder tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/7282390?v=4",
+    "info_url": "https://github.com/andresalba/JsToolboxScreenRecorder",
+    "official_url": "https://github.com/andresalba/JsToolboxScreenRecorder",
+    "raw_description": "",
+    "description": "Perangkat lunak \"andresalba/JsToolboxScreenRecorder\" dikembangkan oleh andresalba dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"screen recorder tool\".\n\nRingkasan fungsi dan catatan katalog: Perangkat lunak \"andresalba/JsToolboxScreenRecorder\" dikembangkan oleh andresalba dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"screen recorder tool\". Ringkasan fungsi dan catatan katalog: Perangkat lunak \"andresalba/JsToolboxScreenRecorder\" dikembangkan oleh andresalba dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"screen recorder tool\". Ringkasan fungsi dan catatan katalog: Perangkat lunak \"andresalba/JsToolboxScreenRecorder\" dikembangkan oleh andresalba dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"screen recorder tool\". Entri ini dicatat sebagai informasi katalog perangkat lunak untuk membantu pengguna meninjau dukungan platform (Multi-Platform) serta status lisensi (Open Source). Katalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Open Source). Bahasa pemrograman utama tercatat HTML. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya. Katalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Open Source). Bahasa pemrograman utama tercatat HTML. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya. Katalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Open Source). Bahasa pemrograman utama tercatat HTML. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Open Source). Bahasa pemrograman utama tercatat HTML. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:45.119Z",
+    "updated_at": "2026-12-22T21:11:36.817Z",
+    "id": "sw_446960814",
+    "name": "MiniCube11/screen-recorder",
+    "developer": "MiniCube11",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "Open Source",
+    "language": "Python",
+    "stars": 0,
+    "topic_query": "screen recorder tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/65782298?v=4",
+    "info_url": "https://github.com/MiniCube11/screen-recorder",
+    "official_url": "https://github.com/MiniCube11/screen-recorder",
+    "raw_description": "Command line tool for recording your screen",
+    "description": "Perangkat lunak \"MiniCube11/screen-recorder\" dikembangkan oleh MiniCube11 dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"screen recorder tool\".\n\nRingkasan fungsi dan catatan katalog: Command line tool for recording your screen\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Open Source). Bahasa pemrograman utama tercatat Python. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:45.119Z",
+    "updated_at": "2026-12-22T21:11:36.817Z",
+    "id": "sw_246166589",
+    "name": "rjw1428/screen-recorder",
+    "developer": "rjw1428",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "Open Source",
+    "language": "HTML",
+    "stars": 0,
+    "topic_query": "screen recorder tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/32346844?v=4",
+    "info_url": "https://github.com/rjw1428/screen-recorder",
+    "official_url": "https://github.com/rjw1428/screen-recorder",
+    "raw_description": "Screen recorder tool using electron & angular",
+    "description": "Perangkat lunak \"rjw1428/screen-recorder\" dikembangkan oleh rjw1428 dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"screen recorder tool\".\n\nRingkasan fungsi dan catatan katalog: Screen recorder tool using electron & angular\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Open Source). Bahasa pemrograman utama tercatat HTML. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
     "added_at": "2026-12-07T14:29:42.688Z",
     "updated_at": "2026-12-22T21:11:34.942Z",
     "id": "sw_1442864355",
@@ -739,27 +907,6 @@
     "official_url": "https://github.com/AstroSoftwareMoon/AstroScreen",
     "raw_description": "Grabador de pantalla y capturas open source con interfaz espacial para Windows, Linux y macOS. | Open-source screen recorder and screenshot tool with a spatial UI for Windows, Linux and macOS.",
     "description": "Perangkat lunak \"AstroSoftwareMoon/AstroScreen\" dikembangkan oleh AstroSoftwareMoon dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"screen recorder tool\".\n\nRingkasan fungsi dan catatan katalog: Grabador de pantalla y capturas open source con interfaz espacial para Windows, Linux y macOS. | Open-source screen recorder and screenshot tool with a spatial UI for Windows, Linux and macOS.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows, macOS, Linux; lisensi: MIT License). Bahasa pemrograman utama tercatat JavaScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
-  },
-  {
-    "added_at": "2026-12-04T16:33:17.517Z",
-    "updated_at": "2026-12-20T16:34:18.491Z",
-    "id": "sw_1216606902",
-    "name": "JUNKDOGE-JOE/after-effects-mcp",
-    "developer": "JUNKDOGE-JOE",
-    "category": "developer-ai-otomasi",
-    "category_label": "03. Developer, AI & Otomasi",
-    "platforms": [
-      "Web"
-    ],
-    "license": "MIT License",
-    "language": "JavaScript",
-    "stars": 124,
-    "topic_query": "workflow automation tool",
-    "thumbnail": "https://avatars.githubusercontent.com/u/111647740?v=4",
-    "info_url": "https://github.com/JUNKDOGE-JOE/after-effects-mcp",
-    "official_url": "https://github.com/JUNKDOGE-JOE/after-effects-mcp",
-    "raw_description": "AI-powered Adobe After Effects automation via MCP. Chat in a CEP panel or connect external agents, with 16 tools for editing, previews, recovery, reusable scripts, and multi-instance workflows.",
-    "description": "Perangkat lunak \"JUNKDOGE-JOE/after-effects-mcp\" dikembangkan oleh JUNKDOGE-JOE dan ditempatkan pada kategori 03. Developer, AI & Otomasi berdasarkan topik penelusuran \"workflow automation tool\".\n\nRingkasan fungsi dan catatan katalog: AI-powered Adobe After Effects automation via MCP. Chat in a CEP panel or connect external agents, with 16 tools for editing, previews, recovery, reusable scripts, and multi-instance workflows.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Web; lisensi: MIT License). Bahasa pemrograman utama tercatat JavaScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
   },
   {
     "added_at": "2026-12-04T04:55:02.809Z",
