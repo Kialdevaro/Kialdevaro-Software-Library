@@ -1,5 +1,131 @@
 [
   {
+    "added_at": "2026-12-07T14:29:42.688Z",
+    "updated_at": "2026-12-22T21:11:34.942Z",
+    "id": "sw_1442864355",
+    "name": "RubberDuckDebug316/retro-game-launchers",
+    "developer": "RubberDuckDebug316",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Windows"
+    ],
+    "license": "Open Source",
+    "language": "C#",
+    "stars": 1,
+    "topic_query": "game launcher open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/58527135?v=4",
+    "info_url": "https://github.com/RubberDuckDebug316/retro-game-launchers",
+    "official_url": "https://github.com/RubberDuckDebug316/retro-game-launchers",
+    "raw_description": "Open-source launchers and patches that make three classic Macromedia Director kids' games (Pettersson und Findus, Oscar der Ballonfahrer) run fullscreen on Windows 10/11. No gamefiles.",
+    "description": "Perangkat lunak \"RubberDuckDebug316/retro-game-launchers\" dikembangkan oleh RubberDuckDebug316 dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"game launcher open source\".\n\nRingkasan fungsi dan catatan katalog: Open-source launchers and patches that make three classic Macromedia Director kids' games (Pettersson und Findus, Oscar der Ballonfahrer) run fullscreen on Windows 10/11. No gamefiles.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows; lisensi: Open Source). Bahasa pemrograman utama tercatat C#. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:42.688Z",
+    "updated_at": "2026-12-22T21:11:34.942Z",
+    "id": "sw_1410958153",
+    "name": "mihailinl/astra-game-launcher",
+    "developer": "mihailinl",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "Mozilla Public License 2.0",
+    "language": "Rust",
+    "stars": 1,
+    "topic_query": "game launcher open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/193032699?v=4",
+    "info_url": "https://github.com/mihailinl/astra-game-launcher",
+    "official_url": "https://github.com/mihailinl/astra-game-launcher",
+    "raw_description": "Minimal open-source game-integration launcher: fetch a GitHub release, verify, place into a profile and beside the game, launch through Steam. Used by Astra. MPL-2.0.",
+    "description": "Perangkat lunak \"mihailinl/astra-game-launcher\" dikembangkan oleh mihailinl dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"game launcher open source\".\n\nRingkasan fungsi dan catatan katalog: Minimal open-source game-integration launcher: fetch a GitHub release, verify, place into a profile and beside the game, launch through Steam. Used by Astra. MPL-2.0.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Mozilla Public License 2.0). Bahasa pemrograman utama tercatat Rust. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:42.688Z",
+    "updated_at": "2026-12-22T21:11:34.942Z",
+    "id": "sw_1289521350",
+    "name": "666subaru/kizuna-launcher",
+    "developer": "666subaru",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "Open Source",
+    "language": "",
+    "stars": 1,
+    "topic_query": "game launcher open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/219191296?v=4",
+    "info_url": "https://github.com/666subaru/kizuna-launcher",
+    "official_url": "https://github.com/666subaru/kizuna-launcher",
+    "raw_description": "🎮 Play any game in YOUR language — one click, fully automatic. Free & open-source game translation launcher. Coming soon.",
+    "description": "Perangkat lunak \"666subaru/kizuna-launcher\" dikembangkan oleh 666subaru dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"game launcher open source\".\n\nRingkasan fungsi dan catatan katalog: 🎮 Play any game in YOUR language — one click, fully automatic. Free & open-source game translation launcher. Coming soon.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Open Source). Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:42.688Z",
+    "updated_at": "2026-12-22T21:11:34.942Z",
+    "id": "sw_1281189224",
+    "name": "BXn4/SeeGO-Launcher",
+    "developer": "BXn4",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "MIT License",
+    "language": "Svelte",
+    "stars": 1,
+    "topic_query": "game launcher open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/78733248?v=4",
+    "info_url": "https://github.com/BXn4/SeeGO-Launcher",
+    "official_url": "https://github.com/BXn4/SeeGO-Launcher",
+    "raw_description": "Custom, open-source SeeRPG launcher. Written in Go (WIP). The repo does not include any source from the See-Game.",
+    "description": "Perangkat lunak \"BXn4/SeeGO-Launcher\" dikembangkan oleh BXn4 dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"game launcher open source\".\n\nRingkasan fungsi dan catatan katalog: Custom, open-source SeeRPG launcher. Written in Go (WIP). The repo does not include any source from the See-Game.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: MIT License). Bahasa pemrograman utama tercatat Svelte. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T14:29:42.688Z",
+    "updated_at": "2026-12-22T21:11:34.942Z",
+    "id": "sw_743761450",
+    "name": "Oreboat/Gizoid-Launcher",
+    "developer": "Oreboat",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "Open Source",
+    "language": "",
+    "stars": 1,
+    "topic_query": "game launcher open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/111535650?v=4",
+    "info_url": "https://github.com/Oreboat/Gizoid-Launcher",
+    "official_url": "https://github.com/Oreboat/Gizoid-Launcher",
+    "raw_description": "An open source game launcher created for usage in Sonic Battle Lost Memories",
+    "description": "Perangkat lunak \"Oreboat/Gizoid-Launcher\" dikembangkan oleh Oreboat dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"game launcher open source\".\n\nRingkasan fungsi dan catatan katalog: An open source game launcher created for usage in Sonic Battle Lost Memories\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Open Source). Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-22T21:11:34.941Z",
+    "updated_at": "2026-12-22T21:11:34.941Z",
+    "id": "sw_1501626213",
+    "name": "zinpod/Fireball",
+    "developer": "zinpod",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Windows"
+    ],
+    "license": "GNU General Public License v3.0",
+    "language": "HLSL",
+    "stars": 2,
+    "topic_query": "game launcher open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/370580000?v=4",
+    "info_url": "https://zinpod.github.io/Fireball/",
+    "official_url": "https://zinpod.github.io/Fireball/",
+    "raw_description": "Fireball: free, open-source Windows PC launcher and runtime for the Xbox Series version of the game, using your own copy. DirectX 12, NVIDIA RTX with DLSS and frame generation, hardware ray tracing, experimental AMD Radeon (FSR), and a low-end mode for 8 GB cards. GPL-3.0.",
+    "description": "Perangkat lunak \"zinpod/Fireball\" dikembangkan oleh zinpod dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"game launcher open source\".\n\nRingkasan fungsi dan catatan katalog: Fireball: free, open-source Windows PC launcher and runtime for the Xbox Series version of the game, using your own copy. DirectX 12, NVIDIA RTX with DLSS and frame generation, hardware ray tracing, experimental AMD Radeon (FSR), and a low-end mode for 8 GB cards. GPL-3.0.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows; lisensi: GNU General Public License v3.0). Bahasa pemrograman utama tercatat HLSL. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
     "added_at": "2026-12-06T16:44:09.107Z",
     "updated_at": "2026-12-22T21:11:33.163Z",
     "id": "sw_1466400091",
