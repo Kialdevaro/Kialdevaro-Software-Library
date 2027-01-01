@@ -1,5 +1,198 @@
 [
   {
+    "added_at": "2026-12-18T23:15:05.334Z",
+    "updated_at": "2026-12-25T23:38:21.313Z",
+    "id": "sw_1467565176",
+    "name": "DhruvilGovani/Glimpse",
+    "developer": "DhruvilGovani",
+    "category": "android-mobile-utility",
+    "category_label": "04. Aplikasi Mobile & Utilitas",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "MIT License",
+    "language": "Kotlin",
+    "stars": 14,
+    "topic_query": "file manager tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/291475780?v=4",
+    "info_url": "https://github.com/DhruvilGovani/Glimpse",
+    "official_url": "https://github.com/DhruvilGovani/Glimpse",
+    "raw_description": "Glassmorphic file manager with power tools",
+    "description": "Perangkat lunak \"DhruvilGovani/Glimpse\" dikembangkan oleh DhruvilGovani dan ditempatkan pada kategori 04. Aplikasi Mobile & Utilitas berdasarkan topik penelusuran \"file manager tool\".\n\nRingkasan fungsi dan catatan katalog: Glassmorphic file manager with power tools\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: MIT License). Bahasa pemrograman utama tercatat Kotlin. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-06T04:58:36.683Z",
+    "updated_at": "2026-12-25T18:07:26.673Z",
+    "id": "sw_964078137",
+    "name": "taresh18/conversify",
+    "developer": "taresh18",
+    "category": "developer-ai-otomasi",
+    "category_label": "03. Developer, AI & Otomasi",
+    "platforms": [
+      "Web"
+    ],
+    "license": "Apache License 2.0",
+    "language": "Python",
+    "stars": 111,
+    "topic_query": "ai assistant local",
+    "thumbnail": "https://avatars.githubusercontent.com/u/58368119?v=4",
+    "info_url": "https://github.com/taresh18/conversify",
+    "official_url": "https://github.com/taresh18/conversify",
+    "raw_description": "🗣️ Real‑time, low‑latency voice, vision, and conversational‑memory AI assistant built on LiveKit and local LLMs",
+    "description": "Perangkat lunak \"taresh18/conversify\" dikembangkan oleh taresh18 dan ditempatkan pada kategori 03. Developer, AI & Otomasi berdasarkan topik penelusuran \"ai assistant local\".\n\nRingkasan fungsi dan catatan katalog: 🗣️ Real‑time, low‑latency voice, vision, and conversational‑memory AI assistant built on LiveKit and local LLMs\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Web; lisensi: Apache License 2.0). Bahasa pemrograman utama tercatat Python. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-05T12:48:54.326Z",
+    "updated_at": "2026-12-25T18:07:26.672Z",
+    "id": "sw_1290112926",
+    "name": "subev/libratory",
+    "developer": "subev",
+    "category": "developer-ai-otomasi",
+    "category_label": "03. Developer, AI & Otomasi",
+    "platforms": [
+      "Linux"
+    ],
+    "license": "Open Source",
+    "language": "TypeScript",
+    "stars": 156,
+    "topic_query": "ai assistant local",
+    "thumbnail": "https://avatars.githubusercontent.com/u/1330872?v=4",
+    "info_url": "https://libratory.dev",
+    "official_url": "https://libratory.dev",
+    "raw_description": "Your free book and audiobook laboratory. Turn the PDFs you own into chapter-marked M4B audiobooks, read-along books and bilingual editions, on your own machine. Local TTS, AI cleanup and translations, an assistant that runs the library, chat with cited sources. Apple Silicon Mac, Linux, or one Docker container on a headless server.",
+    "description": "Perangkat lunak \"subev/libratory\" dikembangkan oleh subev dan ditempatkan pada kategori 03. Developer, AI & Otomasi berdasarkan topik penelusuran \"ai assistant local\".\n\nRingkasan fungsi dan catatan katalog: Your free book and audiobook laboratory. Turn the PDFs you own into chapter-marked M4B audiobooks, read-along books and bilingual editions, on your own machine. Local TTS, AI cleanup and translations, an assistant that runs the library, chat with cited sources. Apple Silicon Mac, Linux, or one Docker container on a headless server.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Linux; lisensi: Open Source). Bahasa pemrograman utama tercatat TypeScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-05T12:48:54.326Z",
+    "updated_at": "2026-12-25T18:07:26.672Z",
+    "id": "sw_1202385077",
+    "name": "youngbryan97/aura",
+    "developer": "youngbryan97",
+    "category": "developer-ai-otomasi",
+    "category_label": "03. Developer, AI & Otomasi",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "Open Source",
+    "language": "Python",
+    "stars": 155,
+    "topic_query": "ai assistant local",
+    "thumbnail": "https://avatars.githubusercontent.com/u/273851701?v=4",
+    "info_url": "https://github.com/youngbryan97/aura",
+    "official_url": "https://github.com/youngbryan97/aura",
+    "raw_description": "Local AI desktop assistant and cognitive architecture for Apple Silicon Macs. Aura uses voice and screen, builds and tests programs, keeps work across restarts, and learns from examples and games.",
+    "description": "Perangkat lunak \"youngbryan97/aura\" dikembangkan oleh youngbryan97 dan ditempatkan pada kategori 03. Developer, AI & Otomasi berdasarkan topik penelusuran \"ai assistant local\".\n\nRingkasan fungsi dan catatan katalog: Local AI desktop assistant and cognitive architecture for Apple Silicon Macs. Aura uses voice and screen, builds and tests programs, keeps work across restarts, and learns from examples and games.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Open Source). Bahasa pemrograman utama tercatat Python. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-06T04:58:31.584Z",
+    "updated_at": "2026-12-25T18:07:21.679Z",
+    "id": "sw_1217455640",
+    "name": "vorniches/cutstorm",
+    "developer": "vorniches",
+    "category": "desain-video-audio",
+    "category_label": "02. Desain, Video & Audio",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "MIT License",
+    "language": "Python",
+    "stars": 25,
+    "topic_query": "video editor open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/12908045?v=4",
+    "info_url": "https://github.com/vorniches/cutstorm",
+    "official_url": "https://github.com/vorniches/cutstorm",
+    "raw_description": "Open-source video editor with local Whisper captions.",
+    "description": "Perangkat lunak \"vorniches/cutstorm\" dikembangkan oleh vorniches dan ditempatkan pada kategori 02. Desain, Video & Audio berdasarkan topik penelusuran \"video editor open source\".\n\nRingkasan fungsi dan catatan katalog: Open-source video editor with local Whisper captions.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: MIT License). Bahasa pemrograman utama tercatat Python. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-06T04:58:23.235Z",
+    "updated_at": "2026-12-25T18:07:13.141Z",
+    "id": "sw_225547305",
+    "name": "amov-lab/Prometheus",
+    "developer": "amov-lab",
+    "category": "software-lainnya",
+    "category_label": "08. Perangkat Lunak Lainnya",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "Apache License 2.0",
+    "language": "C++",
+    "stars": 3315,
+    "topic_query": "open source software",
+    "thumbnail": "https://avatars.githubusercontent.com/u/48793847?v=4",
+    "info_url": "https://github.com/amov-lab/Prometheus",
+    "official_url": "https://github.com/amov-lab/Prometheus",
+    "raw_description": "Open source software for autonomous drones.",
+    "description": "Perangkat lunak \"amov-lab/Prometheus\" dikembangkan oleh amov-lab dan ditempatkan pada kategori 08. Perangkat Lunak Lainnya berdasarkan topik penelusuran \"open source software\".\n\nRingkasan fungsi dan catatan katalog: Open source software for autonomous drones.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Apache License 2.0). Bahasa pemrograman utama tercatat C++. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-04T16:33:32.446Z",
+    "updated_at": "2026-12-24T15:17:08.174Z",
+    "id": "sw_1237540019",
+    "name": "AreChen/OpenPlayer",
+    "developer": "AreChen",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "Web"
+    ],
+    "license": "GNU General Public License v3.0",
+    "language": "Rust",
+    "stars": 27,
+    "topic_query": "media player desktop",
+    "thumbnail": "https://avatars.githubusercontent.com/u/20765464?v=4",
+    "info_url": "https://player.playones.com/",
+    "official_url": "https://player.playones.com/",
+    "raw_description": "Open-source desktop media player built with Rust, GPUI Fast and libmpv for Windows, macOS and Linux.",
+    "description": "Perangkat lunak \"AreChen/OpenPlayer\" dikembangkan oleh AreChen dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"media player desktop\".\n\nRingkasan fungsi dan catatan katalog: Open-source desktop media player built with Rust, GPUI Fast and libmpv for Windows, macOS and Linux.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows, macOS, Linux, Web; lisensi: GNU General Public License v3.0). Bahasa pemrograman utama tercatat Rust. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-24T15:16:55.535Z",
+    "updated_at": "2026-12-24T15:16:55.535Z",
+    "id": "sw_1507837502",
+    "name": "alexeyjenkins/crewai",
+    "developer": "alexeyjenkins",
+    "category": "developer-ai-otomasi",
+    "category_label": "03. Developer, AI & Otomasi",
+    "platforms": [
+      "Windows",
+      "Web"
+    ],
+    "license": "Open Source",
+    "language": "Rust",
+    "stars": 162,
+    "topic_query": "workflow automation tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/371964907?v=4",
+    "info_url": "https://alexeyjenkins.github.io/crewai/",
+    "official_url": "https://alexeyjenkins.github.io/crewai/",
+    "raw_description": "Crewai gives developers a framework for orchestrating role-based AI agents, with task delegation and crew collaboration tools, and runs on Windows for multi-agent workflow automation.",
+    "description": "Perangkat lunak \"alexeyjenkins/crewai\" dikembangkan oleh alexeyjenkins dan ditempatkan pada kategori 03. Developer, AI & Otomasi berdasarkan topik penelusuran \"workflow automation tool\".\n\nRingkasan fungsi dan catatan katalog: Crewai gives developers a framework for orchestrating role-based AI agents, with task delegation and crew collaboration tools, and runs on Windows for multi-agent workflow automation.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows, Web; lisensi: Open Source). Bahasa pemrograman utama tercatat Rust. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-04T01:00:03.888Z",
+    "updated_at": "2026-12-23T20:58:56.534Z",
+    "id": "sw_1380591708",
+    "name": "donta44/proton-trainer-bridge",
+    "developer": "donta44",
+    "category": "game-overlay-media",
+    "category_label": "05. Game, Overlay & Media",
+    "platforms": [
+      "Linux"
+    ],
+    "license": "Open Source",
+    "language": "HTML",
+    "stars": 54,
+    "topic_query": "game launcher open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/143228862?v=4",
+    "info_url": "https://github.com/donta44/proton-trainer-bridge",
+    "official_url": "https://github.com/donta44/proton-trainer-bridge",
+    "raw_description": "Best Open Source Game Trainer Launcher for Linux Proton 2026",
+    "description": "Perangkat lunak \"donta44/proton-trainer-bridge\" dikembangkan oleh donta44 dan ditempatkan pada kategori 05. Game, Overlay & Media berdasarkan topik penelusuran \"game launcher open source\".\n\nRingkasan fungsi dan catatan katalog: Best Open Source Game Trainer Launcher for Linux Proton 2026\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Linux; lisensi: Open Source). Bahasa pemrograman utama tercatat HTML. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
     "added_at": "2026-12-05T12:49:02.890Z",
     "updated_at": "2026-12-23T20:58:54.674Z",
     "id": "sw_1446159586",
