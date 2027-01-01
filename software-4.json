@@ -1,5 +1,69 @@
 [
   {
+    "added_at": "2026-12-08T04:44:26.321Z",
+    "updated_at": "2026-12-23T04:08:30.961Z",
+    "id": "sw_1276029887",
+    "name": "mHamzaIqbal1998/VaultPeer-Desktop",
+    "developer": "mHamzaIqbal1998",
+    "category": "keamanan-jaringan-sistem",
+    "category_label": "06. Sistem, Keamanan & Jaringan",
+    "platforms": [
+      "Windows",
+      "Web"
+    ],
+    "license": "Apache License 2.0",
+    "language": "TypeScript",
+    "stars": 3,
+    "topic_query": "password manager open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/81909579?v=4",
+    "info_url": "https://mhamzaiqbal1998.github.io/VaultPeer/",
+    "official_url": "https://mhamzaiqbal1998.github.io/VaultPeer/",
+    "raw_description": "Open-source KeePass-compatible password manager for Windows. KDBX vaults, WebRTC sync via VaultPeer-Phonebook, Windows Hello, auto-type, and no cloud dependency.",
+    "description": "Perangkat lunak \"mHamzaIqbal1998/VaultPeer-Desktop\" dikembangkan oleh mHamzaIqbal1998 dan ditempatkan pada kategori 06. Sistem, Keamanan & Jaringan berdasarkan topik penelusuran \"password manager open source\".\n\nRingkasan fungsi dan catatan katalog: Open-source KeePass-compatible password manager for Windows. KDBX vaults, WebRTC sync via VaultPeer-Phonebook, Windows Hello, auto-type, and no cloud dependency.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows, Web; lisensi: Apache License 2.0). Bahasa pemrograman utama tercatat TypeScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-08T04:44:24.455Z",
+    "updated_at": "2026-12-23T04:08:29.145Z",
+    "id": "sw_1157359820",
+    "name": "prodirt-llc/NetworkSpeedTest",
+    "developer": "prodirt-llc",
+    "category": "keamanan-jaringan-sistem",
+    "category_label": "06. Sistem, Keamanan & Jaringan",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "Open Source",
+    "language": "C#",
+    "stars": 3,
+    "topic_query": "network diagnostic tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/256008057?v=4",
+    "info_url": "https://prodirt-llc.github.io/",
+    "official_url": "https://prodirt-llc.github.io/",
+    "raw_description": "Professional network diagnostic tool with throughput testing, latency/jitter measurement, and asymmetry detection. Perfect for MSPs and IT professionals.",
+    "description": "Perangkat lunak \"prodirt-llc/NetworkSpeedTest\" dikembangkan oleh prodirt-llc dan ditempatkan pada kategori 06. Sistem, Keamanan & Jaringan berdasarkan topik penelusuran \"network diagnostic tool\".\n\nRingkasan fungsi dan catatan katalog: Professional network diagnostic tool with throughput testing, latency/jitter measurement, and asymmetry detection. Perfect for MSPs and IT professionals.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Open Source). Bahasa pemrograman utama tercatat C#. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-08T04:44:24.455Z",
+    "updated_at": "2026-12-23T04:08:29.145Z",
+    "id": "sw_958639285",
+    "name": "no1annn/ping-pulse",
+    "developer": "no1annn",
+    "category": "keamanan-jaringan-sistem",
+    "category_label": "06. Sistem, Keamanan & Jaringan",
+    "platforms": [
+      "macOS"
+    ],
+    "license": "MIT License",
+    "language": "Shell",
+    "stars": 3,
+    "topic_query": "network diagnostic tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/173102489?v=4",
+    "info_url": "https://github.com/no1annn/ping-pulse",
+    "official_url": "https://github.com/no1annn/ping-pulse",
+    "raw_description": "A lightweight macOS network diagnostic tool using layered troubleshooting.",
+    "description": "Perangkat lunak \"no1annn/ping-pulse\" dikembangkan oleh no1annn dan ditempatkan pada kategori 06. Sistem, Keamanan & Jaringan berdasarkan topik penelusuran \"network diagnostic tool\".\n\nRingkasan fungsi dan catatan katalog: A lightweight macOS network diagnostic tool using layered troubleshooting.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (macOS; lisensi: MIT License). Bahasa pemrograman utama tercatat Shell. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
     "added_at": "2026-12-08T04:44:20.583Z",
     "updated_at": "2026-12-23T04:08:25.436Z",
     "id": "sw_1233097625",
@@ -800,27 +864,6 @@
     "official_url": "https://github.com/inventory69/simple-notes-sync",
     "raw_description": "📝 Minimalist offline note-taking app with automatic Wi-Fi synchronisation via WebDAV without many permissions 🛡️",
     "description": "Perangkat lunak \"inventory69/simple-notes-sync\" dikembangkan oleh inventory69 dan ditempatkan pada kategori 01. Produktivitas & Catatan berdasarkan topik penelusuran \"note taking app\".\n\nRingkasan fungsi dan catatan katalog: 📝 Minimalist offline note-taking app with automatic Wi-Fi synchronisation via WebDAV without many permissions 🛡️\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Android, Web; lisensi: GNU Affero General Public License v3.0). Bahasa pemrograman utama tercatat Kotlin. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
-  },
-  {
-    "added_at": "2026-12-11T07:53:30.463Z",
-    "updated_at": "2026-12-20T22:58:22.305Z",
-    "id": "sw_1272798147",
-    "name": "emblemtigerrail/WiFi-Disconnect-Fix",
-    "developer": "emblemtigerrail",
-    "category": "keamanan-jaringan-sistem",
-    "category_label": "06. Sistem, Keamanan & Jaringan",
-    "platforms": [
-      "Windows"
-    ],
-    "license": "Open Source",
-    "language": "",
-    "stars": 12,
-    "topic_query": "network diagnostic tool",
-    "thumbnail": "https://avatars.githubusercontent.com/u/292277519?v=4",
-    "info_url": "https://github.com/emblemtigerrail/WiFi-Disconnect-Fix",
-    "official_url": "https://github.com/emblemtigerrail/WiFi-Disconnect-Fix",
-    "raw_description": "Fix WiFi keeps disconnecting on Windows 10/11 -- WiFi drops every few minutes, \"Connected but No Internet\" error, WiFi not reconnecting after sleep, adapter power management. Fix WiFi limited access, slow WiFi, WiFi drops on laptop. Intel, Realtek, Qualcomm.",
-    "description": "Perangkat lunak \"emblemtigerrail/WiFi-Disconnect-Fix\" dikembangkan oleh emblemtigerrail dan ditempatkan pada kategori 06. Sistem, Keamanan & Jaringan berdasarkan topik penelusuran \"network diagnostic tool\".\n\nRingkasan fungsi dan catatan katalog: Fix WiFi keeps disconnecting on Windows 10/11 -- WiFi drops every few minutes, \"Connected but No Internet\" error, WiFi not reconnecting after sleep, adapter power management. Fix WiFi limited access, slow WiFi, WiFi drops on laptop. Intel, Realtek, Qualcomm.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows; lisensi: Open Source). Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
   },
   {
     "added_at": "2026-12-10T12:12:46.230Z",
