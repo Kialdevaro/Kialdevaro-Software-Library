@@ -1,5 +1,114 @@
 [
   {
+    "added_at": "2026-12-05T12:49:02.890Z",
+    "updated_at": "2026-12-23T20:58:54.674Z",
+    "id": "sw_1446159586",
+    "name": "Avithegod2010/TV-Tools",
+    "developer": "Avithegod2010",
+    "category": "android-mobile-utility",
+    "category_label": "04. Aplikasi Mobile & Utilitas",
+    "platforms": [
+      "Android"
+    ],
+    "license": "MIT License",
+    "language": "Kotlin",
+    "stars": 94,
+    "topic_query": "file manager tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/258314859?v=4",
+    "info_url": "https://github.com/Avithegod2010/TV-Tools",
+    "official_url": "https://github.com/Avithegod2010/TV-Tools",
+    "raw_description": "Control Android TV, Google TV, Xiaomi TV and Fire TV over Wi-Fi with ADB - no root. Full remote, app manager, debloat with CleanYourTV lists, screen mirroring, file transfer, screenshots, macros and device health. No accounts, ads or telemetry. star and fork the repository if you like.",
+    "description": "Perangkat lunak \"Avithegod2010/TV-Tools\" dikembangkan oleh Avithegod2010 dan ditempatkan pada kategori 04. Aplikasi Mobile & Utilitas berdasarkan topik penelusuran \"file manager tool\".\n\nRingkasan fungsi dan catatan katalog: Control Android TV, Google TV, Xiaomi TV and Fire TV over Wi-Fi with ADB - no root. Full remote, app manager, debloat with CleanYourTV lists, screen mirroring, file transfer, screenshots, macros and device health. No accounts, ads or telemetry. star and fork the repository if you like.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Android; lisensi: MIT License). Bahasa pemrograman utama tercatat Kotlin. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-16T20:37:55.757Z",
+    "updated_at": "2026-12-23T15:23:11.333Z",
+    "id": "sw_1499252355",
+    "name": "divinetradesmanbound/apachebench-http-load-testing-tool",
+    "developer": "divinetradesmanbound",
+    "category": "developer-ai-otomasi",
+    "category_label": "03. Developer, AI & Otomasi",
+    "platforms": [
+      "Web"
+    ],
+    "license": "Open Source",
+    "language": "Python",
+    "stars": 41,
+    "topic_query": "developer cli utility",
+    "thumbnail": "https://avatars.githubusercontent.com/u/362979945?v=4",
+    "info_url": "https://github.com/divinetradesmanbound/apachebench-http-load-testing-tool",
+    "official_url": "https://github.com/divinetradesmanbound/apachebench-http-load-testing-tool",
+    "raw_description": "ApacheBench HTTP Load Testing Tool is a command-line benchmarking utility that sends concurrent HTTP requests to a web server and reports throughput, latency, and error metrics. Developers and system administrators use it to measure endpoint performance, test server capacity under load, and spot bottlenecks before production releases.",
+    "description": "Perangkat lunak \"divinetradesmanbound/apachebench-http-load-testing-tool\" dikembangkan oleh divinetradesmanbound dan ditempatkan pada kategori 03. Developer, AI & Otomasi berdasarkan topik penelusuran \"developer cli utility\".\n\nRingkasan fungsi dan catatan katalog: ApacheBench HTTP Load Testing Tool is a command-line benchmarking utility that sends concurrent HTTP requests to a web server and reports throughput, latency, and error metrics. Developers and system administrators use it to measure endpoint performance, test server capacity under load, and spot bottlenecks before production releases.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Web; lisensi: Open Source). Bahasa pemrograman utama tercatat Python. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-19T22:40:11.876Z",
+    "updated_at": "2026-12-23T15:23:11.333Z",
+    "id": "sw_1422131992",
+    "name": "Naturalzurbarrow/EVM-ABI-Calldata-Decoder-CLI",
+    "developer": "Naturalzurbarrow",
+    "category": "developer-ai-otomasi",
+    "category_label": "03. Developer, AI & Otomasi",
+    "platforms": [
+      "Android",
+      "Linux"
+    ],
+    "license": "Open Source",
+    "language": "",
+    "stars": 66,
+    "topic_query": "developer cli utility",
+    "thumbnail": "https://avatars.githubusercontent.com/u/343527256?v=4",
+    "info_url": "https://github.com/Naturalzurbarrow/EVM-ABI-Calldata-Decoder-CLI",
+    "official_url": "https://github.com/Naturalzurbarrow/EVM-ABI-Calldata-Decoder-CLI",
+    "raw_description": "Developer and trader utility decoding raw Ethereum transaction calldata and Uniswap router logs",
+    "description": "Perangkat lunak \"Naturalzurbarrow/EVM-ABI-Calldata-Decoder-CLI\" dikembangkan oleh Naturalzurbarrow dan ditempatkan pada kategori 03. Developer, AI & Otomasi berdasarkan topik penelusuran \"developer cli utility\".\n\nRingkasan fungsi dan catatan katalog: Developer and trader utility decoding raw Ethereum transaction calldata and Uniswap router logs\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Android, Linux; lisensi: Open Source). Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-08T04:44:28.087Z",
+    "updated_at": "2026-12-23T04:08:32.762Z",
+    "id": "sw_107968920",
+    "name": "wellcometrust/wsf-web-scraper",
+    "developer": "wellcometrust",
+    "category": "web-browser-ekstensi",
+    "category_label": "07. Web Tools & Browser",
+    "platforms": [
+      "Web"
+    ],
+    "license": "Open Source",
+    "language": "Python",
+    "stars": 5,
+    "topic_query": "web scraper tool",
+    "thumbnail": "https://avatars.githubusercontent.com/u/2814213?v=4",
+    "info_url": "https://github.com/wellcometrust/wsf-web-scraper",
+    "official_url": "https://github.com/wellcometrust/wsf-web-scraper",
+    "raw_description": "A web scraper tool to get data for evaluating Wellcome impact.",
+    "description": "Perangkat lunak \"wellcometrust/wsf-web-scraper\" dikembangkan oleh wellcometrust dan ditempatkan pada kategori 07. Web Tools & Browser berdasarkan topik penelusuran \"web scraper tool\".\n\nRingkasan fungsi dan catatan katalog: A web scraper tool to get data for evaluating Wellcome impact.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Web; lisensi: Open Source). Bahasa pemrograman utama tercatat Python. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-08T04:44:26.321Z",
+    "updated_at": "2026-12-23T04:08:30.961Z",
+    "id": "sw_1391058188",
+    "name": "NODEPY/vault",
+    "developer": "NODEPY",
+    "category": "keamanan-jaringan-sistem",
+    "category_label": "06. Sistem, Keamanan & Jaringan",
+    "platforms": [
+      "Android",
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "license": "MIT License",
+    "language": "HTML",
+    "stars": 3,
+    "topic_query": "password manager open source",
+    "thumbnail": "https://avatars.githubusercontent.com/u/148005323?v=4",
+    "info_url": "https://github.com/NODEPY/vault",
+    "official_url": "https://github.com/NODEPY/vault",
+    "raw_description": "Local password manager for macOS, Windows, Linux and Android. Encrypted backups, five themes and languages, and a Chrome companion. Open-source beta.",
+    "description": "Perangkat lunak \"NODEPY/vault\" dikembangkan oleh NODEPY dan ditempatkan pada kategori 06. Sistem, Keamanan & Jaringan berdasarkan topik penelusuran \"password manager open source\".\n\nRingkasan fungsi dan catatan katalog: Local password manager for macOS, Windows, Linux and Android. Encrypted backups, five themes and languages, and a Chrome companion. Open-source beta.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Android, Windows, macOS, Linux; lisensi: MIT License). Bahasa pemrograman utama tercatat HTML. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
     "added_at": "2026-12-08T04:44:26.321Z",
     "updated_at": "2026-12-23T04:08:30.961Z",
     "id": "sw_1276029887",
