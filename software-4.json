@@ -1,5 +1,110 @@
 [
   {
+    "added_at": "2026-12-14T20:15:19.179Z",
+    "updated_at": "2026-12-26T03:55:15.760Z",
+    "id": "sw_1131834914",
+    "name": "newcharacteryigit/fastspaces",
+    "developer": "newcharacteryigit",
+    "category": "produktivitas-catatan",
+    "category_label": "01. Produktivitas & Catatan",
+    "platforms": [
+      "Windows"
+    ],
+    "license": "MIT License",
+    "language": "Python",
+    "stars": 2,
+    "topic_query": "productivity tool desktop",
+    "thumbnail": "https://avatars.githubusercontent.com/u/54471461?v=4",
+    "info_url": "https://github.com/newcharacteryigit/fastspaces",
+    "official_url": "https://github.com/newcharacteryigit/fastspaces",
+    "raw_description": "A desktop automation tool for Windows that allows you to organize your applications into productivity \"Spaces\" and launch them with global hotkeys.",
+    "description": "Perangkat lunak \"newcharacteryigit/fastspaces\" dikembangkan oleh newcharacteryigit dan ditempatkan pada kategori 01. Produktivitas & Catatan berdasarkan topik penelusuran \"productivity tool desktop\".\n\nRingkasan fungsi dan catatan katalog: A desktop automation tool for Windows that allows you to organize your applications into productivity \"Spaces\" and launch them with global hotkeys.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows; lisensi: MIT License). Bahasa pemrograman utama tercatat Python. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T01:38:39.501Z",
+    "updated_at": "2026-12-26T03:55:15.760Z",
+    "id": "sw_1057620642",
+    "name": "lemonpyhub/lemonpyhub.github.io",
+    "developer": "lemonpyhub",
+    "category": "produktivitas-catatan",
+    "category_label": "01. Produktivitas & Catatan",
+    "platforms": [
+      "Windows"
+    ],
+    "license": "Open Source",
+    "language": "HTML",
+    "stars": 2,
+    "topic_query": "productivity tool desktop",
+    "thumbnail": "https://avatars.githubusercontent.com/u/134615071?v=4",
+    "info_url": "https://lemonpyhub.github.io",
+    "official_url": "https://lemonpyhub.github.io",
+    "raw_description": "Free Python Windows Tools — LemonPyHub: Windows Maintenance Tool, Windows Optimizer, DNS Manager, Winget Tool, Dockers. Lightweight, safe, portable, Python-powered apps for optimization, productivity, system management, networking, and desktop customization.",
+    "description": "Perangkat lunak \"lemonpyhub/lemonpyhub.github.io\" dikembangkan oleh lemonpyhub dan ditempatkan pada kategori 01. Produktivitas & Catatan berdasarkan topik penelusuran \"productivity tool desktop\".\n\nRingkasan fungsi dan catatan katalog: Free Python Windows Tools — LemonPyHub: Windows Maintenance Tool, Windows Optimizer, DNS Manager, Winget Tool, Dockers. Lightweight, safe, portable, Python-powered apps for optimization, productivity, system management, networking, and desktop customization.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Windows; lisensi: Open Source). Bahasa pemrograman utama tercatat HTML. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T01:38:37.526Z",
+    "updated_at": "2026-12-26T03:55:14.120Z",
+    "id": "sw_403463945",
+    "name": "nikki93/gx",
+    "developer": "nikki93",
+    "category": "produktivitas-catatan",
+    "category_label": "01. Produktivitas & Catatan",
+    "platforms": [
+      "Web"
+    ],
+    "license": "Open Source",
+    "language": "Go",
+    "stars": 97,
+    "topic_query": "note taking app",
+    "thumbnail": "https://avatars.githubusercontent.com/u/49151?v=4",
+    "info_url": "https://github.com/nikki93/gx",
+    "official_url": "https://github.com/nikki93/gx",
+    "raw_description": "A Go->C++transpiler meant for data-oriented gameplay and application programming especially for WebAssembly. Using this mostly in the context of specific personal projects and heavily focusing the feature set on those. Used in my Raylib gamejam project: https://github.com/nikki93/raylib-5k -- also being used to develop a private longer term game project and a note-taking app.",
+    "description": "Perangkat lunak \"nikki93/gx\" dikembangkan oleh nikki93 dan ditempatkan pada kategori 01. Produktivitas & Catatan berdasarkan topik penelusuran \"note taking app\".\n\nRingkasan fungsi dan catatan katalog: A Go->C++transpiler meant for data-oriented gameplay and application programming especially for WebAssembly. Using this mostly in the context of specific personal projects and heavily focusing the feature set on those. Used in my Raylib gamejam project: https://github.com/nikki93/raylib-5k -- also being used to develop a private longer term game project and a note-taking app.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Web; lisensi: Open Source). Bahasa pemrograman utama tercatat Go. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T01:38:37.526Z",
+    "updated_at": "2026-12-26T03:55:14.120Z",
+    "id": "sw_216282724",
+    "name": "cross-solutions/smart-notes",
+    "developer": "cross-solutions",
+    "category": "produktivitas-catatan",
+    "category_label": "01. Produktivitas & Catatan",
+    "platforms": [
+      "Multi-Platform"
+    ],
+    "license": "MIT License",
+    "language": "Dart",
+    "stars": 96,
+    "topic_query": "note taking app",
+    "thumbnail": "https://avatars.githubusercontent.com/u/56006538?v=4",
+    "info_url": "https://github.com/cross-solutions/smart-notes",
+    "official_url": "https://github.com/cross-solutions/smart-notes",
+    "raw_description": "A note-taking app powered by Google services such as Google Sign In, Google Drive, and Firebase ML Vision.",
+    "description": "Perangkat lunak \"cross-solutions/smart-notes\" dikembangkan oleh cross-solutions dan ditempatkan pada kategori 01. Produktivitas & Catatan berdasarkan topik penelusuran \"note taking app\".\n\nRingkasan fungsi dan catatan katalog: A note-taking app powered by Google services such as Google Sign In, Google Drive, and Firebase ML Vision.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: MIT License). Bahasa pemrograman utama tercatat Dart. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
+    "added_at": "2026-12-07T01:38:34.067Z",
+    "updated_at": "2026-12-26T03:55:11.002Z",
+    "id": "sw_1315384578",
+    "name": "HaD0Yun/CozyClay",
+    "developer": "HaD0Yun",
+    "category": "software-lainnya",
+    "category_label": "08. Perangkat Lunak Lainnya",
+    "platforms": [
+      "Web"
+    ],
+    "license": "GNU Affero General Public License v3.0",
+    "language": "JavaScript",
+    "stars": 1777,
+    "topic_query": "open source software",
+    "thumbnail": "https://avatars.githubusercontent.com/u/102889891?v=4",
+    "info_url": "https://cozyclay.org",
+    "official_url": "https://cozyclay.org",
+    "raw_description": "Open source previs software in the browser: block a scene, pose characters, author camera moves and cuts, then take the same shots to an AI video model. CozyClay Desktop (Mac app) is a separate product: questions on Discord.",
+    "description": "Perangkat lunak \"HaD0Yun/CozyClay\" dikembangkan oleh HaD0Yun dan ditempatkan pada kategori 08. Perangkat Lunak Lainnya berdasarkan topik penelusuran \"open source software\".\n\nRingkasan fungsi dan catatan katalog: Open source previs software in the browser: block a scene, pose characters, author camera moves and cuts, then take the same shots to an AI video model. CozyClay Desktop (Mac app) is a separate product: questions on Discord.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Web; lisensi: GNU Affero General Public License v3.0). Bahasa pemrograman utama tercatat JavaScript. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
+  },
+  {
     "added_at": "2026-12-07T01:38:32.360Z",
     "updated_at": "2026-12-26T03:55:09.362Z",
     "id": "sw_1185395853",
@@ -82,48 +187,6 @@
     "official_url": "https://github.com/logchange/hofund",
     "raw_description": "🗡️💥 hofund is a tool set to monitor applications, connections and discover current state of components of the system 💥🗡️",
     "description": "Perangkat lunak \"logchange/hofund\" dikembangkan oleh logchange dan ditempatkan pada kategori 06. Sistem, Keamanan & Jaringan berdasarkan topik penelusuran \"system monitor tool\".\n\nRingkasan fungsi dan catatan katalog: 🗡️💥 hofund is a tool set to monitor applications, connections and discover current state of components of the system 💥🗡️\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: Apache License 2.0). Bahasa pemrograman utama tercatat Java. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
-  },
-  {
-    "added_at": "2026-12-22T21:11:33.163Z",
-    "updated_at": "2026-12-25T23:38:21.313Z",
-    "id": "sw_1500492256",
-    "name": "emirfaruktopal/whirl",
-    "developer": "emirfaruktopal",
-    "category": "android-mobile-utility",
-    "category_label": "04. Aplikasi Mobile & Utilitas",
-    "platforms": [
-      "Linux"
-    ],
-    "license": "MIT License",
-    "language": "Python",
-    "stars": 14,
-    "topic_query": "file manager tool",
-    "thumbnail": "https://avatars.githubusercontent.com/u/367860496?v=4",
-    "info_url": "https://whirlweb.vercel.app/",
-    "official_url": "https://whirlweb.vercel.app/",
-    "raw_description": "Radial file converter and action wheel for Linux. Select files in any file manager, tap Shift, Ctrl or Alt, and pick a format, tool or action. 40+ formats, runs locally, Wayland and X11.",
-    "description": "Perangkat lunak \"emirfaruktopal/whirl\" dikembangkan oleh emirfaruktopal dan ditempatkan pada kategori 04. Aplikasi Mobile & Utilitas berdasarkan topik penelusuran \"file manager tool\".\n\nRingkasan fungsi dan catatan katalog: Radial file converter and action wheel for Linux. Select files in any file manager, tap Shift, Ctrl or Alt, and pick a format, tool or action. 40+ formats, runs locally, Wayland and X11.\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Linux; lisensi: MIT License). Bahasa pemrograman utama tercatat Python. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
-  },
-  {
-    "added_at": "2026-12-18T23:15:05.334Z",
-    "updated_at": "2026-12-25T23:38:21.313Z",
-    "id": "sw_1467565176",
-    "name": "DhruvilGovani/Glimpse",
-    "developer": "DhruvilGovani",
-    "category": "android-mobile-utility",
-    "category_label": "04. Aplikasi Mobile & Utilitas",
-    "platforms": [
-      "Multi-Platform"
-    ],
-    "license": "MIT License",
-    "language": "Kotlin",
-    "stars": 14,
-    "topic_query": "file manager tool",
-    "thumbnail": "https://avatars.githubusercontent.com/u/291475780?v=4",
-    "info_url": "https://github.com/DhruvilGovani/Glimpse",
-    "official_url": "https://github.com/DhruvilGovani/Glimpse",
-    "raw_description": "Glassmorphic file manager with power tools",
-    "description": "Perangkat lunak \"DhruvilGovani/Glimpse\" dikembangkan oleh DhruvilGovani dan ditempatkan pada kategori 04. Aplikasi Mobile & Utilitas berdasarkan topik penelusuran \"file manager tool\".\n\nRingkasan fungsi dan catatan katalog: Glassmorphic file manager with power tools\n\nKatalog perangkat lunak ini berfungsi sebagai sarana informasi dan rujukan tautan resmi (Multi-Platform; lisensi: MIT License). Bahasa pemrograman utama tercatat Kotlin. Seluruh merek dagang, nama produk, logo, dan hak cipta sepenuhnya milik pengembang atau pemilik resminya."
   },
   {
     "added_at": "2026-12-05T12:48:54.326Z",
